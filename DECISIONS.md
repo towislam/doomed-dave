@@ -28,5 +28,13 @@
 - Check demand and facts before making each one. The joke is Dave's bad plan, never real victims.
 - Avoid black holes and gravity switching off: @DoomedDaveShow has done both.
 
-## 5. Script structure and humour
+## 5. Script structure and humour (agreed 25 Dec 2026)
+- Shorts, 30-45 seconds: 0-2 danger already happening and "you" in the first line, no intro; 2-8 clock starts; 8-15 "Dave has a plan"; 15-32 worse in 2-3 steps, each with a real fact; last 5 a surprise. Loop the last line into the first where it fits.
+- Long, 8-10 minutes: 5-6 problems, each costing clock time. The clock can go up when Dave gets something right. Each part ends on a new problem. End with Dave's time and "Would you beat Dave?"
+- Callum stays calm and serious while Dave falls apart. Short sentences, simple words.
+- At least one joke per Short, about one every 20-30 seconds in long videos. No gore; cut to a funny ending.
+- Dave survives about 1 time in 5.
+- Every claim has a saved source; estimates are called estimates.
+
+## 6. Thumbnails, titles and channel art
 - Proposed, waiting for the owner
