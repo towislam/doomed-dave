@@ -1,0 +1,27 @@
+{
+  "title": "How Long Would You Last at the Bottom of the Ocean?",
+  "format": "short",
+  "topic": "bottom of the ocean without a suit",
+  "accent": "#3FE0FF",
+  "music": { "seed": 3, "bpm": 96, "root": 43, "mood": "sneaky" },
+  "clockWord": "LEFT",
+  "daveSurvives": false,
+  "clock": [
+    { "line": "clock", "on": "sixty", "v": 60 },
+    { "line": "tube", "on": "end", "v": 41, "hit": true, "label": "-12 S" },
+    { "line": "verdict", "on": "one", "v": 1, "hit": true, "label": "OUCH" },
+    { "line": "fish", "v": 0.4 },
+    { "line": "end", "v": 0 }
+  ],
+  "lines": [
+    { "id": "hook", "say": "You are at the *bottom* of the ocean. And you have *one* breath.", "claims": [] },
+    { "id": "clock", "say": "It's pitch *black*, just above *freezing*, and almost *eleven* kilometres down. Let's call it *sixty* seconds.", "claims": ["depth", "temp", "dark"], "estimate": true },
+    { "id": "plan", "say": "But Dave has a *plan*. Dave brought a *snorkel*.", "claims": [] },
+    { "id": "tube", "say": "It's missing about *eleven* kilometres of tube.", "claims": ["depth"] },
+    { "id": "pressure", "say": "Then there's the *pressure*. More than a *thousand* times what you feel at sea level.", "claims": ["pressure"] },
+    { "id": "lungs", "say": "Water hardly squashes. *Air* does. So your *lungs* fold up like a juice carton.", "claims": ["lungs"] },
+    { "id": "verdict", "say": "So it was never sixty seconds. Our best guess is *one*.", "claims": [], "estimate": true },
+    { "id": "fish", "say": "Dave looks for a *fish* to help. But the deepest fish ever filmed was over two kilometres *above* him.", "claims": ["fish", "depth"] },
+    { "id": "end", "say": "Even the fish think this is a *bad* idea. And nobody hears Dave scream, because...", "claims": [] }
+  ]
+}
