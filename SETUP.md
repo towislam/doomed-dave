@@ -78,7 +78,7 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 - [x] Facebook Page "Doomed Dave" made (owner's report)
 - [x] Facebook Page connected through Meta's official API, read-only test passed 25 Dec 2026, long-lived Page token saved
 - [x] Privacy page published: https://towislam.github.io/dave-publisher-privacy/ (public repository towislam/dave-publisher-privacy)
-- [ ] Facebook app "Dave Publisher" set to Live. Until then its posts are visible only to the owner
+- [x] Facebook app "Dave Publisher" set to Live (owner's report; confirm with the first post that the public can see it)
 - [ ] Facebook data access ends 25 Mar 2027: renew before then
 - [x] Free Buffer account made, Instagram and TikTok connected (owner's report)
 - [x] Buffer API key saved in .env
