@@ -1,15 +1,14 @@
 {
- "script": "c6c62a86b24c5b93",
+ "script": "7fa209b6600e426b",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "c7: 'First you shiver. Then you get confused.' puts the symptoms in a strict order. The evidence says mild hypothermia has shivering and confusion together, and that confusion increases later. It is close enough to pass, but safer wording is: 'You shiver, and you can start to get confused.'",
-  "c3: 'in the middle of' an ice age that lasted about 100,000 years. 40,000 years ago is in the later half of the 115,000 to 11,700 year period, not the middle. 'In the middle of an ice age' or 'deep in one' would be more exact.",
-  "m3: 'Probably not alone' has no direct evidence. It is hedged and reasonable, so it passes. 'People really did hunt mammoths. And definitely not with a spoon.' would need no support.",
-  "k4: 600 kg is the top of the evidence's average range for males (350 to 600 kg). 'Could weigh' is fair, but 'up to about six hundred kilos' is slightly more exact.",
-  "c9: 'Real people here dressed much better' is general and is backed only by the scraper and needle evidence. It passes.",
-  "The description is accurate: it flags the survival times as estimates, warns against eating wild plants, and lists a source for every evidence item. It does not mention the wolves or the people, but that is not misleading."
+  "k4: 'A big male could weigh six hundred kilos' sits at the top of the source's average range (350 to 600 kg). That is fair for 'a big male', but 'up to about six hundred kilos' would be more exact.",
+  "i4/i5: The source says the earliest evidence of fire-making is a Neanderthal site in England, about 400,000 years ago, with iron pyrite found beside flint. 'Somebody hit flint against pyrite' is a fair reading, though it is an inference from the finds. 'Probably' would make it safer, but this is not a failure.",
+  "f3 and the YouTube description both warn against eating wild plants, and e5 warns against petting the mammoth. The danger-copying risk is handled well.",
+  "c9: The needle evidence covers 45,000 to 25,000 years ago, so 'around this time' fits a 40,000-year-ago setting.",
+  "h3 and e2 are both presented as guesses ('our best guess', 'by our count'), as required."
  ]
 }

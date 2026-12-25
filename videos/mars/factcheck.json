@@ -1,15 +1,15 @@
 {
- "script": "58c3cbaa8731e0e0",
+ "script": "8756630d1c36d5c7",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "Line 'test': 'The man was fine' is slightly stronger than the source, which says he recovered with an earache and no permanent damage. 'The man recovered' would be more exact, but it is not a failure.",
-  "Line 'swell': 'Then he stretches. Your body can puff up...' switches from Dave to 'you' mid-line, and 'he stretches' is ambiguous after the previous line about his lungs stretching. Consider 'Then he swells. Your body can puff up to twice its normal size.'",
-  "Line 'warm': 'you won't freeze straight away' is backed only by the NASA page ('You do not freeze'), not by the temperature source listed for this line. It is fine as it stands. The 20 degrees is a summer daytime high near the equator, and the video does not claim Mars is warm in general.",
-  "Line 'breath': the source says holding your breath is 'likely to damage your lungs'. 'Stretches his lungs' is softer, and 'Terrible' makes clear it is a mistake, so nobody should copy it. Keep the visuals from making the breath-holding look like a smart trick.",
-  "Facebook caption: 'If the trip to Mars was free' should strictly be 'were free' (subjunctive). 'Before you even found your keys' is a clear joke but implies spit boils almost instantly, which fits the roughly 14-second account.",
-  "Line 'test' describes the real suit-test subject without naming or showing him, which is fine."
+  "Every real-world claim matches its evidence. Mars pressure is about 0.6%, said as 'less than one percent'. Saliva boiling, the 14 seconds (framed as 'We'd guess'), the lungs, swelling to twice its size, not rupturing, 20 °C near the equator and the NASA suit test are all supported. The test man is not named.",
+  "Line 'warm': 'you won't freeze straight away' is tagged only with the 'warm' evidence, which covers the 20 °C figure. The NASA page in the 'breath' evidence says 'You do not freeze', so it is supported. Consider adding that evidence ID to the line's claims so the support is on record.",
+  "Line 'breath': 'that breath stretches his lungs' is stronger on mechanism than the source, which says holding your breath is 'likely to damage your lungs'. A safer wording is 'that breath could damage his lungs'.",
+  "Line 'swell': 'Then he stretches' follows 'that breath stretches his lungs' and reads oddly. 'Then he swells' would be clearer and matches the source's 'bloat'.",
+  "Facebook caption: 'If the trip to Mars was free' is more correctly 'were free' (subjunctive). 'Was' is common in casual speech, so this is optional.",
+  "Facebook caption: 'before you even found your keys' is a clear joke, and the video's 14-second guess is consistent with it. The source says the man felt his saliva bubble just before he passed out, within about 14 seconds."
  ]
 }

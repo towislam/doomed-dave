@@ -1,15 +1,17 @@
 {
- "script": "ff59a4513c1e4cfc",
+ "script": "1bc689ec0042a6da",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The eighteen hours comes from Wikipedia. The BBC source says the eruption began in the morning and the first deadly surge came around midnight, which is shorter. The clock line is marked as an estimate, and the description says the countdown is based on the first phase, so this is acceptable.",
-  "'Most people probably got away' is hedged and matches the Wikipedia wording. Wikipedia also says this is supported by only about 1,150 bodies being found.",
-  "The three metres of pumice is the BBC figure. Wikipedia gives 4 to 6 m for all the layers combined. 'About three metres' is fine for the stone phase.",
-  "The 250 degrees Celsius figure is from a study of flows 10 km from the vent. The line makes no distance claim, so it is acceptable.",
-  "The Pliny pillow account is about Stabiae and the people with him. 'People nearby' and 'near the volcano' are loose but fair.",
-  "The Facebook caption, 'Dave beat a volcano by accident... the donkey', matches the final line of the script. Please make sure the donkey is actually shown in the video."
+  "Every real-world claim matches its evidence: about 18 hours of pumice rain, about 3 m of fall, roof collapse, pillows tied on heads, flows at 200 mph or more, at least 250 °C, and those who fled at once having a chance.",
+  "'Most people probably got away' is hedged with 'probably', which fits the Wikipedia wording ('allowing most inhabitants to escape'). The BBC page says the share of deaths is impossible to tell, so keep the hedge.",
+  "The 200 mph figure comes from a general NPS page on pyroclastic flows, not from Vesuvius in 79 AD. The BBC page puts these flows at '100 km/hour or more'. 'Can move at' keeps the line accurate. Optionally say 'over two hundred' or 'up to'.",
+  "'A burning cloud' is loose, because pyroclastic flows are very hot gas and ash rather than flames. It is acceptable as spoken shorthand; 'a scorching cloud' would be more exact.",
+  "'You have about eighteen hours' is flagged as an estimate and uses 'about', so it passes. The 18 hours is the length of the pumice-rain phase, and the evidence only says the flows began 'at some time in the night or early the next day'.",
+  "The pillow in Pliny's letter was at Stabiae, not Pompeii, and was worn in the fields. 'People nearby did that' is fair, and the Instagram caption's 'near the volcano' is fine.",
+  "The 250 °C line jokes about Dave's pillow, not the victims, so it does not mock real victims. Keep the tone as it is.",
+  "The titles and captions match what the video shows (the escape question, Dave's pillow and the donkey). Spelling and grammar are fine, with British 'metres'."
  ]
 }

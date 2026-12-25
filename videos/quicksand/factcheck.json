@@ -1,16 +1,16 @@
 {
- "script": "3a5d28cd88fb0c94",
+ "script": "562b6cfc4c4f8873",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "tide: \"The sand isn't the real danger. That is. The tide.\" Nat Geo only has Bonn *suggesting* the tide is the trouble, and Wikipedia also lists exposure, dehydration, hypothermia and animals. It is acceptable as a punchy line, but \"The real danger is the tide\" could be softened to \"The bigger danger is the tide.\" The fragment \"That is.\" is also slightly confusing; \"The tide is.\" or \"The real danger is the tide.\" would read more clearly.",
-  "trick: \"The trick is to wriggle your legs slowly... and lie back\" is supported by Bonn (Nat Geo) and Wikipedia, but it rests on one researcher's suggestion. Consider \"One expert's trick is...\" or \"Scientists suggest...\" so it is not presented as guaranteed. The Nat Geo caveat \"slowly and progressively\" is already kept in the line.",
-  "hook: \"the deeper you go\" is supported (movement makes a trapped body sink), but depth is capped at about the waist. The \"stops\" line corrects this straight away, so it is fine as a hook.",
-  "stuck: the car-force figure comes from a 1 cm per second pull and a medium-size car. \"Even slowly... about the force to lift a car\" is hedged with \"could\" and \"about\", so it passes. \"A medium-size car\" would be more exact. \"So he's safe!\" is a joke, and the sources do say pressure on the chest is not serious.",
-  "clock: \"Films are wrong\" is backed by the Wikipedia passage that film depictions of quicksand are unrealistic. The two-minute figure is a joke about films, not a claim.",
-  "YouTube description: \"You float in it\" matches Nat Geo (\"humans float in the stuff\") but you sit in up to the waist. \"You can't sink all the way\" would match the video more closely.",
-  "Instagram: \"check the sea\" is a little vague but not misleading, since the video does show the tide."
+  "stuck: the source says a medium-size car, at 1 cm per second. 'A car' is a fair simplification, but 'about the force to lift a car, even pulling slowly' or 'a medium car' would be closer.",
+  "stops: the source says you sink to about waist level (a little deeper, per Bonn). The line 'You can't sink all the way' is supported. Saying 'only up to your waist' would be more exact and would help the 'he's safe' beat.",
+  "hook: 'the more you kick, the deeper you go' is a slight stretch, since the source says movement makes you sink faster but never past about the waist. The next lines correct it, so it is acceptable.",
+  "trick and end: the advice is backed by Bonn (NatGeo) and Wikipedia, and the source adds 'slowly and progressively'. The video already says slowly. 'It works!' is fine as a cartoon beat, but if you want to be safer, add something like 'and call for help' or 'and watch the tide'.",
+  "tide: 'That is. The tide.' is an intentional fragment, so it is not a grammar error. It reads slightly oddly, so 'The real danger is the tide.' would be clearer.",
+  "YouTube description says 'You float in it'. This matches the NatGeo wording and the Wikipedia 'float in the supine position', so it is fine.",
+  "TikTok caption is a light joke with no factual claim, and the Facebook and Instagram captions match what the video shows."
  ]
 }

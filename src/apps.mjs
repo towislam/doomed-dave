@@ -42,6 +42,8 @@ export const status = {
   instagram: id => buffered(id), tiktok: id => buffered(id),
 };
 async function buffered(id) { const p = (await gql(get, "query($id: PostId!) { post(input: { id: $id }) { status externalLink } }", { id })).post; return p.status === "sent" ? "public" : p.status === "error" ? "failed" : "waiting"; }
+// Public web address of a post, for the Telegram message
+export const link = async (app, id) => app === "youtube" ? "https://youtu.be/" + id : app === "facebook" ? `https://www.facebook.com/reel/${id}/` : (await gql(get, "query($id: PostId!) { post(input: { id: $id }) { externalLink } }", { id })).post.externalLink;
 export const takeBack = { // YouTube cannot be undone with the access the owner gave (upload and read only)
   async facebook(id) { const f = secret("facebook_page.json"); await okJson(await undo(FB + id, { method: "DELETE", headers: { authorization: "Bearer " + f.page_token } }), "Facebook delete"); },
   instagram: id => unbuffer(id), tiktok: id => unbuffer(id),

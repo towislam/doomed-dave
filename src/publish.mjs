@@ -4,7 +4,7 @@
 //   node src/publish.mjs dry <id>       shows the exact text and settings for one video
 import { closeSync, existsSync, openSync, rmSync, statSync } from "node:fs";
 import { at, read, save, posts, note, stopped, isLive, london, londonDate, weekday } from "./state.mjs";
-import { describe, send, status } from "./apps.mjs";
+import { describe, send, status, link } from "./apps.mjs";
 import { Blocked } from "./net.mjs";
 import { alert } from "./alert.mjs";
 import { cleanUp } from "./cleanup.mjs";
@@ -61,13 +61,23 @@ async function run({ live, now, say, log, cfg }) {
       const r = await status[app](p.id); if (r === "public") { note(id, app, { state: "public" }); say(`${app}: "${id}" is public`); } if (r === "failed") { note(id, app, { state: "rejected" }); await alert(`${app}: "${id}" was not published by the app`, { live }); }
       if (r === "waiting" && now - Date.parse(p.when) > 2 * 3600e3 && !p.warned) { note(id, app, { warned: true }); await alert(`${app}: "${id}" is still not public after 2 hours`, { live }); }
     } catch (e) { say(`${app}: status not available (${e.message})`); }
+    await tell(id, live);
     const c = cleanUp(id); if (c.deleted?.length) say(`"${id}" is public everywhere, ${c.deleted.length} large files deleted`);
   }
   return log;
 }
+// One Telegram message per video when every app is finished: the links, then the sources, which never go into the posts.
+export async function tell(id, live) {
+  const told = read("records/told.json", []), p = posts()[id], need = APPS[loadScript(id).format]; if (told.includes(id)) return;
+  const over = a => ["public", "rejected", "unclear", "missed", "taken back"].includes(p[a]?.state) || (p[a]?.state === "failed" && p[a].tries >= MAX_TRIES), up = need.filter(a => p[a]?.state === "public"); if (!need.every(over) || !up.length) return;
+  const links = []; for (const a of up) links.push(`${a}: ${p[a].link ?? await link(a, p[a].id).catch(() => null) ?? "public, link not available"}`);
+  const urls = [...new Set(readJson(`videos/${id}/sources.json`).map(s => s.url))], lines = [`"${loadScript(id).title}" is live!`, "", ...links, ...(urls.length ? ["", "Sources (only for you):", ...urls.map(u => "- " + u)] : [])], parts = [""];
+  for (const l of lines) { if ((parts.at(-1) + l).length > 3500) parts.push(""); parts[parts.length - 1] += l + "\n"; } // Telegram allows 4096 characters
+  let ok = true; for (const t of parts) ok = await alert(t.trim(), { live }) && ok; if (ok) save("records/told.json", [...told, id]);
+}
 if (process.argv[1]?.endsWith("publish.mjs")) { const [cmd, x] = process.argv.slice(2), live = process.argv.includes("--live"), uk = d => new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(d);
-  if (cmd === "plan") { const n = +(x ?? 3), plans = {}; const real = read("records/plan.json", {}); console.log(stopped() ? "Stop switch: ON, nothing will be posted" : "Stop switch: off", isLive() ? "| Live mode: ON" : "| Live mode: off"); const used = new Set(); for (let i = 0; i < n; i++) { const date = londonDate(new Date(Date.now() + i * 864e5)); const day = real[date] ?? previewDay(date, used); for (const s of slots(date)) console.log(`${uk(s.when)}  ${s.app.padEnd(9)} ${s.kind} ${s.n}: ${day[s.kind + s.n] ?? "(no video ready)"}`); } }
+  if (cmd === "plan") { const n = +(x ?? 3), plans = {}; const real = read("records/plan.json", {}); console.log(stopped() ? "Stop switch: ON, nothing will be posted" : "Stop switch: off", isLive() ? "| Live mode: ON" : "| Live mode: off"); const used = new Set(); for (let i = 0; i < n; i++) { const date = londonDate(new Date(Date.now() + i * 864e5)); const day = previewDay(date, used, { ...real[date] }); for (const s of slots(date)) console.log(`${uk(s.when)}  ${s.app.padEnd(9)} ${s.kind} ${s.n}: ${day[s.kind + s.n] ?? "(no video ready)"}`); } }
   else if (cmd === "tick") await tick({ live });
   else if (cmd === "dry") { console.log(`Quality pass valid: ${passed(x)}`); for (const app of APPS[loadScript(x).format]) { const v = content(x, app); console.log(`\n=== ${app} (dry run, nothing sent)`); console.log(JSON.stringify(describe(app, v, new Date(Date.now() + 36e5)), null, 1)); } }
   else console.log("Use: plan [days] | tick [--live] | dry <id>"); }
-function previewDay(date, used) { const order = read("records/ready.json", []), done = new Set([...Object.values(read("records/plan.json", {})).flatMap(d => Object.values(d)), ...used]), day = {}; for (const s of slots(date)) { const k = s.kind + s.n; if (day[k]) continue; const id = order.find(x => !done.has(x) && loadScript(x).format === s.kind && passed(x) && (s.kind !== "clip" || loadScript(x).from === day.long1)); if (id) { day[k] = id; done.add(id); used.add(id); } } return day; }
+function previewDay(date, used, day) { const order = read("records/ready.json", []), done = new Set([...Object.values(read("records/plan.json", {})).flatMap(d => Object.values(d)), ...used]); for (const s of slots(date)) { const k = s.kind + s.n; if (day[k]) continue; const id = order.find(x => !done.has(x) && loadScript(x).format === s.kind && passed(x) && (s.kind !== "clip" || loadScript(x).from === day.long1)); if (id) { day[k] = id; done.add(id); used.add(id); } } return day; }

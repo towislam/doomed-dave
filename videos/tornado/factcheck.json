@@ -1,15 +1,14 @@
 {
- "script": "ab28bd76ecd5969b",
+ "script": "4c8d51180915802a",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The 'calm' line is hedged with 'may', which fits the source ('mounting evidence... most tornadoes have a clear, calm center'). The source is Wikipedia, so a NOAA or research source would be stronger if one is easy to find.",
-  "The 'gone' line says winds 'passed three hundred miles an hour'. The source gives 321 mph as the Doppler on Wheels record, so this is accurate. 'Just over three hundred' would be slightly more exact.",
-  "The bridge line is well supported. The wind-speed-up claim is correctly hedged ('might even'), matching the NWS wording that it is 'at least a possibility', and the SPC page says overpasses 'have proved to be deadly'.",
-  "The 'wall' line (the other side of the eye arriving) is a cartoon joke with no direct evidence, and it is fine as one.",
-  "The YouTube description mentions a sofa, which is not in the spoken lines but is shown on screen, so it is not misleading.",
-  "The description and the closing basement line give safe, sourced advice and do not encourage copying anything dangerous."
+  "Every real-world claim is supported by the evidence. \"Most tornadoes last less than ten minutes\" matches the SPC page. The 321 mph record supports \"passed three hundred miles an hour\". The calm centre is hedged with \"may\", which is fair given the \"mounting evidence\" wording.",
+  "\"One of the worst places to be\" (bridge) is a little stronger than NOAA's \"offer no extra protection and have proved to be deadly\". It is still fair, since NOAA also cites higher wind speeds and more flying debris under overpasses. The faster-wind claim is correctly hedged with \"might\".",
+  "The \"one minute\" survival time is flagged as an estimate and framed as a guess (\"We'd give you one minute\"), and the on-screen countdown covers it.",
+  "The ending and the YouTube description both give correct safety advice (basement or inside room). The bridge is clearly shown as a bad idea, so nothing here encourages copying something dangerous.",
+  "Titles and captions match what the video shows. The umbrella, bridge, sofa and fridge all appear, and the \"Wait for the fridge\" hook pays off. Spelling and grammar are fine."
  ]
 }

@@ -87,7 +87,7 @@ All times are UK time (Europe/London, so they follow the clock changes).
 
 ## 11. Captions and hashtags (agreed 25 Dec 2026)
 - Dave writes the text for every video, separately for each app. No copy-paste between apps.
-- YouTube: title, description with sources, a few hashtags. Shorts that match a long video point to it.
+- YouTube: title, short description, a few hashtags. No sources, links or "our estimate" notes in any post (owner, 25 Dec 2026). The sources stay on file and go to the owner on Telegram with the links. Short safety lines stay. Shorts that match a long video point to it.
 - Instagram, TikTok, Facebook: a short, funny caption that starts with a hook, one question for comments, 3-5 hashtags that really fit the video.
 - No misleading hashtags, no begging for likes, no repeated hashtag block on every post.
 - The quality gate checks spelling, length limits, facts and required AI labels.

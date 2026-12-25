@@ -12,6 +12,8 @@ Fail the script if:
 
 Known and correct, do not mention: the YouTube AI label is off on purpose (its rules exempt clearly animated videos), and "shown_on_screen" lists things the pictures show. A survival countdown clock is on screen in every video.
 
+Posts leave out sources and "our estimate" notes on purpose; the video itself must still say when a time is a guess.
+
 Do not fail it for obvious cartoon jokes about Dave, or for style. Put small remarks in "notes".
 
 Answer with JSON only:
