@@ -52,6 +52,14 @@
 Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want to review them, and every Short is posted to YouTube, Instagram and TikTok together. Replaces the handover's private week and its YouTube-first order.
 1. Build the character, animation, voice and quality gate. Check a 20-second sample against the gate first, before spending more credits.
 2. Make the first videos: 5 Shorts (ocean, Mars, Pompeii, tornado, quicksand) and 1 long video (caveman).
-3. Connect Instagram and TikTok.
+3. Connect Instagram and TikTok through Buffer's free plan (see below).
 4. A video is published only if it passes every quality check. A failed video is retried, then skipped, never posted.
 5. Stop switch, Telegram alerts and clean-up are working before the first public post.
+
+## 8. Instagram and TikTok route (checked 25 Dec 2026)
+- TikTok refuses apps made only for someone's own account, and posts from unapproved apps stay private. So use Buffer, an already approved service.
+- Buffer free plan: $0, 3 channels, 10 queued posts per channel, API access for own scripts. We need 2 channels and about 2 posts a day each.
+- Its API has an AI-generated label for both TikTok and Instagram. Always set it: the labels are required there.
+- Instagram must be a Creator or business account for automatic Reels.
+- To test: automatic posting to a personal TikTok account. Buffer's own pages disagree on this.
+- Same publish time everywhere: YouTube scheduled publishing plus Buffer's scheduled time.
