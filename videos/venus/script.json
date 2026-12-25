@@ -1,0 +1,122 @@
+{
+ "title": "One Minute on Venus Is Too Long",
+ "format": "short",
+ "daveSurvives": false,
+ "topic": "one minute on Venus",
+ "accent": "#FF8F6B",
+ "music": {
+  "seed": 118,
+  "bpm": 94,
+  "root": 39,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "Venus's yellow sky",
+  "Dave with an umbrella",
+  "a lander testing its own lens cap"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "ten",
+   "v": 10,
+   "rate": 0.12
+  },
+  {
+   "line": "hot",
+   "on": "lead",
+   "v": 8,
+   "hit": true,
+   "rate": 0.12
+  },
+  {
+   "line": "rain",
+   "on": "acid",
+   "v": 6,
+   "hit": true,
+   "rate": 0.12
+  },
+  {
+   "line": "heavy",
+   "on": "nine",
+   "v": 4,
+   "hit": true,
+   "rate": 0.12
+  },
+  {
+   "line": "day",
+   "v": 3
+  },
+  {
+   "line": "cap",
+   "v": 2
+  },
+  {
+   "line": "end",
+   "on": "dave",
+   "v": 0
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Venus looks lovely from *far* away. You are *not* far away.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "A tough Soviet robot lasted about *two hours* here. You're not a *robot*. We'd guess *ten* seconds.",
+   "claims": [
+    "robot"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "hot",
+   "say": "It's around *four hundred and seventy* degrees. That's hot enough to melt *lead*.",
+   "claims": [
+    "hot"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He'll cool down in the *rain*.",
+   "claims": []
+  },
+  {
+   "id": "rain",
+   "say": "Except the rain is *acid*. And it dries up in the heat before it even *lands*.",
+   "claims": [
+    "rain"
+   ]
+  },
+  {
+   "id": "heavy",
+   "say": "The air is so thick that it squeezes like over *nine hundred* metres of *water*.",
+   "claims": [
+    "heavy"
+   ]
+  },
+  {
+   "id": "day",
+   "say": "Is tomorrow *better*? One spin of Venus takes longer than its *year*.",
+   "claims": [
+    "day"
+   ]
+  },
+  {
+   "id": "cap",
+   "say": "Another robot came to test the *ground*. Its lens cap fell in the way. So it tested the *cap*.",
+   "claims": [
+    "cap",
+    "fell"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "That was the *silliest* thing on Venus. Then came *Dave*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

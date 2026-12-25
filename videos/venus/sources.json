@@ -1,0 +1,44 @@
+[
+ {
+  "id": "robot",
+  "claim": "Venera 13 worked for at least 127 minutes",
+  "url": "https://en.wikipedia.org/wiki/Venera_13",
+  "quote": "it continued to operate for at least 127 minutes"
+ },
+ {
+  "id": "hot",
+  "claim": "The surface is hot enough to melt lead, about 467 C",
+  "url": "https://science.nasa.gov/venus/venus-facts/",
+  "quote": "surface temperatures hot enough to melt lead - about 872 degrees Fahrenheit (467 Celsius)"
+ },
+ {
+  "id": "rain",
+  "claim": "Acid rain on Venus evaporates before it reaches the ground",
+  "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Venus",
+  "quote": "Venus's sulfuric acid rain never reaches the ground, but is evaporated by the heat"
+ },
+ {
+  "id": "heavy",
+  "claim": "The pressure is like being 930 metres under the sea",
+  "url": "https://science.nasa.gov/venus/venus-facts/",
+  "quote": "being more than 3,000 feet underwater on Earth (930 meters)"
+ },
+ {
+  "id": "day",
+  "claim": "One spin of Venus takes 243 Earth days, longer than its year",
+  "url": "https://science.nasa.gov/venus/venus-facts/",
+  "quote": "243 Earth days long - longer even than a Venus year"
+ },
+ {
+  "id": "fell",
+  "claim": "The lens caps came to rest where the probe was due to test the soil",
+  "url": "https://en.wikipedia.org/wiki/Venera_14",
+  "quote": "the lens caps came to rest at the exact point the probe was due to enter and analyse the soil"
+ },
+ {
+  "id": "cap",
+  "claim": "Venera 14 measured its own lens cap instead of the soil",
+  "url": "https://en.wikipedia.org/wiki/Venera_14",
+  "quote": "instead of the soil, the probe measured the compressibility of the Venera 14 lens cap"
+ }
+]

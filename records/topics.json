@@ -9,14 +9,14 @@
  { "topic": "Lost in the Sahara for a week", "format": "long", "status": "open" },
  { "topic": "First night alone on Mars", "format": "long", "status": "open", "note": "must differ clearly from the Mars Short" },
  { "topic": "Falling into Jupiter", "format": "short", "id": "jupiter", "status": "made" },
- { "topic": "One minute on Venus", "format": "short", "status": "open" },
+ { "topic": "One minute on Venus", "format": "short", "id": "venus", "status": "made" },
  { "topic": "The Titanic's icy water", "format": "short", "status": "open", "note": "never joke about the victims" },
  { "topic": "A river full of piranhas", "format": "short", "id": "piranha", "status": "made" },
  { "topic": "Antarctica in pyjamas", "format": "short", "id": "antarctica", "status": "made" },
  { "topic": "Top of Everest in a T-shirt", "format": "short", "id": "everest", "status": "made" },
  { "topic": "A Roman gladiator fight", "format": "short", "id": "gladiator", "status": "made" },
  { "topic": "London in the Black Death", "format": "short", "status": "open", "note": "never joke about the victims" },
- { "topic": "A week on a pirate ship", "format": "short", "status": "open" },
+ { "topic": "A week on a pirate ship", "format": "short", "id": "pirates", "status": "made" },
  { "topic": "Caught in an avalanche", "format": "short", "status": "open" },
  { "topic": "The day the dinosaurs died", "format": "short", "id": "dinosaurs", "status": "made" }
 ]

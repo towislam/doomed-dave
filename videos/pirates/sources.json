@@ -1,0 +1,44 @@
+[
+ {
+  "id": "sign",
+  "claim": "Crew members signed the ship's articles",
+  "url": "https://en.wikipedia.org/wiki/Pirate_code",
+  "quote": "Each crew member was asked to sign or make his mark on the articles"
+ },
+ {
+  "id": "bed",
+  "claim": "Bartholomew Roberts' rules: lights out at eight o'clock",
+  "url": "https://en.wikipedia.org/wiki/Pirate_code",
+  "quote": "The lights and candles to be put out at eight o'clock at night"
+ },
+ {
+  "id": "vote",
+  "claim": "Signing generally gave a pirate a vote for officers",
+  "url": "https://en.wikipedia.org/wiki/Pirate_code",
+  "quote": "generally entitling him to vote for officers"
+ },
+ {
+  "id": "weevil",
+  "claim": "Weevil larvae were common in stored hardtack biscuits",
+  "url": "https://en.wikipedia.org/wiki/Hardtack",
+  "quote": "the insects, mostly weevil larvae, would float to the top"
+ },
+ {
+  "id": "scurvy",
+  "claim": "Scurvy needs at least a month without vitamin C, and causes gum disease",
+  "url": "https://en.wikipedia.org/wiki/Scurvy",
+  "quote": "It takes at least a month of little to no vitamin C in the diet before symptoms occur"
+ },
+ {
+  "id": "leg",
+  "claim": "Roberts' articles paid 800 pieces of eight for a lost limb",
+  "url": "https://en.wikipedia.org/wiki/Pirate_code",
+  "quote": "Roberts' articles awarded 800 pieces of eight from the common fund to any man who lost a limb"
+ },
+ {
+  "id": "plank",
+  "claim": "Few real cases of walking the plank are documented",
+  "url": "https://en.wikipedia.org/wiki/Walking_the_plank",
+  "quote": "few instances are documented"
+ }
+]

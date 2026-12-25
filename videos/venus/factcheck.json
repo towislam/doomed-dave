@@ -1,0 +1,14 @@
+{
+ "script": "30fee5cf237be8ea",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "hot: the line says 'degrees' without a unit. The evidence is 467 °C, and 'around four hundred and seventy' is fair rounding. Saying 'degrees Celsius' would avoid any doubt for viewers who think in Fahrenheit.",
+  "heavy: 'squeezes like over nine hundred metres of water' is a little awkward. NASA says more than 3,000 feet (930 m), so the claim is supported. A smoother wording would be 'squeezes as hard as being under nine hundred metres of water'.",
+  "clock: 'about two hours' matches Venera 13 (at least 127 minutes) and NASA's 'longest survivor lasted two hours'. 'We'd guess ten seconds' is clearly marked as a guess.",
+  "cap: 'fell in the way' is a fair paraphrase of the lens caps coming to rest at the exact spot where the soil probe was due to enter. Calling it 'another robot' is correct, since it is Venera 14 after Venera 13.",
+  "Title and captions: 'One Minute on Venus Is Too Long' is a clear exaggeration joke, and the posts do not promise anything the video does not show. 'Zero stars, and it's not even a star' is true, because Venus is a planet."
+ ]
+}

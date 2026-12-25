@@ -1,0 +1,130 @@
+{
+ "title": "Could You Survive a Week on a Pirate Ship?",
+ "format": "short",
+ "daveSurvives": false,
+ "topic": "a week on a pirate ship",
+ "tempo": 1.21,
+ "accent": "#4BE3A0",
+ "music": {
+  "seed": 107,
+  "bpm": 126,
+  "root": 45,
+  "mood": "silly"
+ },
+ "screen": [
+  "a pirate ship",
+  "a parrot",
+  "a navy ship"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "seven",
+   "v": 648000
+  },
+  {
+   "line": "bed",
+   "on": "eight",
+   "v": 561600
+  },
+  {
+   "line": "vote",
+   "on": "one",
+   "v": 475200,
+   "hit": true,
+   "label": "-1 DAY"
+  },
+  {
+   "line": "food",
+   "on": "weevils",
+   "v": 388800,
+   "hit": true,
+   "label": "YUCK"
+  },
+  {
+   "line": "scurvy",
+   "on": "gums",
+   "v": 302400
+  },
+  {
+   "line": "leg",
+   "on": "eight",
+   "v": 216000
+  },
+  {
+   "line": "end",
+   "on": "navy",
+   "v": 20000,
+   "hit": true,
+   "label": "UH-OH"
+  },
+  {
+   "line": "end",
+   "on": "hat",
+   "v": 0
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You just joined a *pirate* crew. Sorry, no *refunds*.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "You need to last *seven* days. And first, you have to *sign* the *rules*.",
+   "claims": [
+    "sign"
+   ],
+   "joke": true
+  },
+  {
+   "id": "bed",
+   "say": "On one famous ship, lights went out at *eight o'clock*. That crew had a *bedtime*.",
+   "claims": [
+    "bed"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He's going to be *captain*.",
+   "claims": []
+  },
+  {
+   "id": "vote",
+   "say": "And he *can*! Pirate crews often *voted*. Dave gets exactly *one* vote. From the *parrot*.",
+   "claims": [
+    "vote"
+   ],
+   "joke": true
+  },
+  {
+   "id": "food",
+   "say": "Dinner is a rock-hard biscuit, with free *weevils*.",
+   "claims": [
+    "weevil"
+   ]
+  },
+  {
+   "id": "scurvy",
+   "say": "Eat only that for a month or more, and you can get *scurvy*. Bad for *sailors*. Very bad for *gums*.",
+   "claims": [
+    "scurvy"
+   ]
+  },
+  {
+   "id": "leg",
+   "say": "Lost a leg? That ship paid *eight hundred* silver coins. Dave would rather keep the *leg*.",
+   "claims": [
+    "leg"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "And walking the *plank*? Mostly a *story*. The *navy*, though, is real. And guess who's wearing the captain's *hat*.",
+   "claims": [
+    "plank"
+   ]
+  }
+ ]
+}

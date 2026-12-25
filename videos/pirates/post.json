@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Could You Survive a Week on a Pirate Ship?",
+  "description": "Rules, voting, and on one famous ship, lights out at eight. Pirate life could be a lot like school, with worse biscuits.",
+  "hashtags": [
+   "#Shorts",
+   "#pirates",
+   "#history"
+  ],
+  "tags": [
+   "pirate ship",
+   "pirate life",
+   "pirate code",
+   "scurvy",
+   "walking the plank",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Pirate captain election results: Dave got exactly one vote. Thank you, parrot.\n\nWhat would your pirate name be?",
+  "hashtags": [
+   "#pirates",
+   "#pirateship",
+   "#historyfacts",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "One famous pirate ship had a bedtime. Would you still sign up?",
+  "hashtags": [
+   "#pirate",
+   "#historytok",
+   "#didyouknow",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "The captain's hat looked great on Dave. The timing did not.\n\nCook, captain or lookout: which job would you take?",
+  "hashtags": [
+   "#pirates",
+   "#sailing",
+   "#funhistory"
+  ]
+ }
+}

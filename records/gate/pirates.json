@@ -1,0 +1,20 @@
+{
+ "id": "pirates",
+ "pass": true,
+ "checked": "2026-12-25T05:19:49.666Z",
+ "problems": [],
+ "info": {
+  "seconds": 45.4,
+  "mb": 10.8,
+  "longestShot": 3,
+  "averageShot": 1.7,
+  "firstSecondMovement": 74.3,
+  "loudness": -14.3,
+  "peak": -2.4,
+  "wordsHeard": 0.984,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.27
+ },
+ "video": "8f3cfe81f83453223e512077",
+ "text": "d51e43000c737e1e"
+}

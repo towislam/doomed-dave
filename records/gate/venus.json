@@ -1,0 +1,20 @@
+{
+ "id": "venus",
+ "pass": true,
+ "checked": "2026-12-25T05:20:05.218Z",
+ "problems": [],
+ "info": {
+  "seconds": 43.7,
+  "mb": 10.5,
+  "longestShot": 3,
+  "averageShot": 1.6,
+  "firstSecondMovement": 19.8,
+  "loudness": -14.2,
+  "peak": -2.2,
+  "wordsHeard": 0.992,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.25
+ },
+ "video": "64c666a065e46f1a788cb6d1",
+ "text": "30fee5cf237be8ea"
+}

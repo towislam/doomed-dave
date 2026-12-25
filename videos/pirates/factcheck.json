@@ -1,0 +1,14 @@
+{
+ "script": "d51e43000c737e1e",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "food: the weevil evidence comes from a page about American Civil War army and navy hardtack, not pirates. Hardtack with weevils on ships is widely known and it is a joke line, so this passes. A source about ship biscuit would be safer.",
+  "bed and leg: both rules come from Bartholomew Roberts' articles. The bed line says 'one famous ship' and the leg line says 'that ship', so the wording is accurate. Naming Roberts' ship in the script would remove any doubt.",
+  "scurvy: 'Eat only that' relies on the common knowledge that biscuit has no vitamin C. 'A month or more' matches the source's 'at least a month'.",
+  "end: 'Mostly a story' is fair, since the source says few instances are documented. 'Rarely documented' would be slightly closer to the source.",
+  "Title: the video sets up a seven-day challenge but ends on a joke about the navy and the captain's hat, so it never shows whether Dave survives the week. That is acceptable for a comedy short, but do not add any claim that he does."
+ ]
+}

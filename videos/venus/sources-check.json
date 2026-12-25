@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-25",
+ "sources": "d7f61ee9083c7c2a",
+ "results": {
+  "robot": "found",
+  "hot": "found",
+  "rain": "found",
+  "heavy": "found",
+  "day": "found",
+  "fell": "found",
+  "cap": "found"
+ }
+}

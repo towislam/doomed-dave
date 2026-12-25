@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "One Minute on Venus Is Too Long",
+  "description": "Heat, acid, crushing air and one very unlucky lens cap. Venus is not on Dave's list for next summer.",
+  "hashtags": [
+   "#Shorts",
+   "#venus",
+   "#space"
+  ],
+  "tags": [
+   "venus",
+   "surface of venus",
+   "hottest planet",
+   "venera 14",
+   "space facts",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Venus review: too hot, too heavy, and the umbrella didn't help. Zero stars, and it's not even a star.\n\nWhat's the hottest place you've ever been?",
+  "hashtags": [
+   "#venus",
+   "#hottestplanet",
+   "#spacefacts",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "A robot flew all the way to Venus and measured its own lens cap. Is that the unluckiest landing ever?",
+  "hashtags": [
+   "#venus",
+   "#spacetok",
+   "#spacehistory",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave went to Venus for the sunshine. Dave got all of it.\n\nBeach, mountains or a planet that melts lead?",
+  "hashtags": [
+   "#venus",
+   "#planets",
+   "#astronomy"
+  ]
+ }
+}
