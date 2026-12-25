@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { speak, cost, cached, MODELS } from "./voice.mjs";
-export const ROOT = fileURLToPath(new URL("../", import.meta.url));
+export const ROOT = process.env.DAVE_ROOT ? process.env.DAVE_ROOT.replace(/\/?$/, "/") : fileURLToPath(new URL("../", import.meta.url)); // DAVE_ROOT: only for tests
 export const SIZE = { short: [1080, 1920], long: [1920, 1080], clip: [1080, 1920] };
 export const readJson = p => JSON.parse(readFileSync(ROOT + p, "utf8"));
 export const spoken = s => s.replace(/\*/g, "");
