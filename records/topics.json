@@ -14,7 +14,7 @@
  { "topic": "A river full of piranhas", "format": "short", "id": "piranha", "status": "made" },
  { "topic": "Antarctica in pyjamas", "format": "short", "status": "open" },
  { "topic": "Top of Everest in a T-shirt", "format": "short", "id": "everest", "status": "made" },
- { "topic": "A Roman gladiator fight", "format": "short", "status": "open" },
+ { "topic": "A Roman gladiator fight", "format": "short", "id": "gladiator", "status": "made" },
  { "topic": "London in the Black Death", "format": "short", "status": "open", "note": "never joke about the victims" },
  { "topic": "A week on a pirate ship", "format": "short", "status": "open" },
  { "topic": "Caught in an avalanche", "format": "short", "status": "open" },

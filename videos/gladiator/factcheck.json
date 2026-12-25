@@ -1,0 +1,17 @@
+{
+ "script": "b2a19a7fb6b92a29",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Line \"odds\": the evidence says one in five fights ended with the loser's death, and it comes from fight results painted on Pompeii's walls. \"About one in five\" is fair.",
+  "Line \"crowd\": the evidence says the editor's decision \"would usually rest on the crowd's response\". The line is fine as a short summary, but \"usually\" would be more exact, e.g. \"And the boss of the games decides if you live, usually with the crowd's help.\"",
+  "Line \"ref\": the source says \"rest, refreshment and a rub-down\". \"A drink\" is a fair everyday reading of refreshment.",
+  "Line \"clock\": \"about sixty seconds\" with the estimate flag is acceptable as a guess. Make sure the voice or on-screen text sounds like a guess, which \"Let's give you...\" does.",
+  "YouTube tag \"colosseum\": the video is set in Pompeii and shows only \"a Roman arena\", not the Colosseum. It is harmless as a search tag, but consider swapping it for \"pompeii\".",
+  "TikTok caption: \"opened the gate\" is not in the list of things shown on screen. It reads as a joke, so it is not a problem.",
+  "Facebook caption: \"Gladiator fights had referees and breaks\" is a little firmer than the source, where referees \"could\" pause fights. It is acceptable, but \"could have\" would be exact.",
+  "Line \"plan\": Dave eating ash is a cartoon gag, but it is sourced. No fix is needed, though you may want to avoid anything that looks like a recipe or a tip."
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Your First Day as a Gladiator",
+ "format": "short",
+ "daveSurvives": true,
+ "topic": "Roman gladiator fight",
+ "accent": "#FF4D4D",
+ "music": {
+  "seed": 72,
+  "bpm": 110,
+  "root": 41,
+  "mood": "epic"
+ },
+ "screen": [
+  "a Roman arena",
+  "Dave with a net",
+  "a referee with a long stick"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "sixty",
+   "v": 60
+  },
+  {
+   "line": "net",
+   "on": "net",
+   "v": 35,
+   "hit": true
+  },
+  {
+   "line": "ref",
+   "on": "pause",
+   "v": 50,
+   "gain": true
+  },
+  {
+   "line": "finger",
+   "on": "finger",
+   "v": 12,
+   "hit": true
+  },
+  {
+   "line": "crowd",
+   "v": 9
+  },
+  {
+   "line": "crowd",
+   "on": "live",
+   "v": 3
+  },
+  {
+   "line": "end",
+   "on": "lives",
+   "v": 60,
+   "gain": true,
+   "label": "PHEW!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're a *gladiator*. That big man is *not* here to talk.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "Let's give you about *sixty* seconds. But here's the *surprise*.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "odds",
+   "say": "In first-century *Pompeii*, only about *one* in *five* fights ended with a *death*.",
+   "claims": [
+    "five"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "So Dave has a *plan*. He eats like a real gladiator. *Barley*, beans... and *ash*.",
+   "claims": [
+    "food"
+   ]
+  },
+  {
+   "id": "net",
+   "say": "Then he gets his weapon. It's a *net*. Really. Some of them fought like *fishermen*.",
+   "claims": [
+    "net"
+   ]
+  },
+  {
+   "id": "ref",
+   "say": "There's even a *referee*. He could *pause* a fight, for a drink and a *rub-down*.",
+   "claims": [
+    "ref"
+   ]
+  },
+  {
+   "id": "finger",
+   "say": "And if you're losing? Lift one *finger*. It means: I give *up*.",
+   "claims": [
+    "finger"
+   ]
+  },
+  {
+   "id": "crowd",
+   "say": "Now the crowd *shouts*. And the boss of the games decides if you *live*.",
+   "claims": [
+    "finger"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "And Dave... *lives*! They *love* him. So he's fighting again on *Tuesday*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

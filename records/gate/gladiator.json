@@ -1,0 +1,20 @@
+{
+ "id": "gladiator",
+ "pass": true,
+ "checked": "2026-12-25T05:13:24.281Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.3,
+  "mb": 22,
+  "longestShot": 3.8,
+  "averageShot": 1.7,
+  "firstSecondMovement": 91.2,
+  "loudness": -14.3,
+  "peak": -2.2,
+  "wordsHeard": 0.992,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.24
+ },
+ "video": "516b0f31f1a1786a55e20215",
+ "text": "b2a19a7fb6b92a29"
+}

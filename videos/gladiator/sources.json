@@ -1,0 +1,32 @@
+[
+ {
+  "id": "five",
+  "claim": "In 1st century Pompeii one in five fights ended with the death of the loser",
+  "url": "https://www.livescience.com/archaeology/romans/did-roman-gladiators-really-fight-to-the-death",
+  "quote": "out of 5 fights, one ended with the death of the loser"
+ },
+ {
+  "id": "food",
+  "claim": "Gladiators ate barley, beans, oatmeal, ash and dried fruit",
+  "url": "https://en.wikipedia.org/wiki/Gladiator",
+  "quote": "vegetarian diet consisted of barley, boiled beans, oatmeal, ash and dried fruit"
+ },
+ {
+  "id": "net",
+  "claim": "One type of gladiator fought with a net, like a fisherman",
+  "url": "https://en.wikipedia.org/wiki/Retiarius",
+  "quote": "a Roman gladiator who fought with equipment styled on that of a fisherman: a weighted net"
+ },
+ {
+  "id": "ref",
+  "claim": "Referees could stop fights or pause them for rest, refreshment and a rub-down",
+  "url": "https://en.wikipedia.org/wiki/Gladiator",
+  "quote": "they could stop bouts entirely, or pause them to allow the combatants rest, refreshment and a rub-down"
+ },
+ {
+  "id": "finger",
+  "claim": "A gladiator could give up by raising a finger; the editor of the games decided, usually after the crowd's response",
+  "url": "https://en.wikipedia.org/wiki/Gladiator",
+  "quote": "A gladiator could acknowledge defeat by raising a finger (ad digitum), in appeal to the referee to stop the combat and refer to the editor, whose decision would usually rest on the crowd's response"
+ }
+]

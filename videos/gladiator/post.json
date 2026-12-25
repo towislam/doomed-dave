@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Your First Day as a Gladiator",
+  "description": "Breakfast: ash. Weapon: a net. Break: a rub-down. Ancient Rome had a very odd idea of a day at work.",
+  "hashtags": [
+   "#Shorts",
+   "#gladiator",
+   "#ancientrome"
+  ],
+  "tags": [
+   "gladiator",
+   "roman gladiator facts",
+   "ancient rome",
+   "colosseum",
+   "retiarius",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Lift one finger to give up. Dave has been practising all morning.\n\nWhat would your gladiator name be?",
+  "hashtags": [
+   "#gladiator",
+   "#ancientrome",
+   "#romanhistory",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "They gave Dave a fishing net and opened the gate. Are you fighting, running or giving up?",
+  "hashtags": [
+   "#gladiators",
+   "#historytok",
+   "#rome",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "Gladiator fights had referees and breaks. Dave mostly enjoyed the breaks.\n\nWho in your family would last longest?",
+  "hashtags": [
+   "#gladiator",
+   "#romanempire",
+   "#historyfacts"
+  ]
+ }
+}
