@@ -50,7 +50,7 @@
 
 ## 4.6 Where it runs
 - [x] This Mac (free). It may be locked, but must stay on, awake, logged in and with the Claude app open
-- [ ] Email alerts: Gmail API with send-only access (no app password). One test email received
+- [x] Alerts by Telegram: bot @doomeddave_alerts_bot connected, test message sent 25 Dec 2026
 
 ## Owner's rule: keep this Mac's storage free
 The Mac is also used for ORVELL Studio, which needs lots of space.
@@ -69,3 +69,6 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 ## Backup
 - [x] Private GitHub repository towislam/doomed-dave: code, checklist and notes only
 - Never backed up there: .env, secrets/ and finished videos
+
+## Stage
+- Stage A (accounts) finished 25 Dec 2026. Now in stage B (discuss). No scripts, voices, animation or videos until the owner types START BUILDING.
