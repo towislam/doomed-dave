@@ -1,0 +1,16 @@
+{
+ "script": "a230fd20129061ad",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Every real-world claim matches the NASA pages: no true surface, mostly gas and liquid, 58 minutes of probe data, a parachute entry, winds up to 335 mph, a storm bigger than Earth, 22.7 atmospheres, an ocean of hydrogen, and spacecraft being crushed and melted.",
+  "The 58-minute survival time is clearly framed as a guess with \"Let's guess you get the same.\"",
+  "\"Wider than Earth\" for the Great Red Spot is safe. NASA says it is about twice as wide as Earth, so the line understates it.",
+  "\"The probe went silent\" at over twenty-two times our air pressure is fair. NASA says the transmitter failed, evidently due to the pressure.",
+  "\"Three hundred miles an hour\" is a fair rounding of up to 335 mph. \"Can pass\" is safe wording because NASA says some winds reach that speed at the equator.",
+  "The Facebook caption asks about a \"really good suit\". The video does not show one, but it is only a question and promises nothing, so it is not misleading.",
+  "The YouTube description, \"It just has nowhere to take you\", fits the video: the parachute works, but there is no ground."
+ ]
+}

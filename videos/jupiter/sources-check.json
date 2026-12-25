@@ -1,0 +1,15 @@
+{
+ "checked": "2026-12-25",
+ "sources": "ed0e18f852aecd44",
+ "results": {
+  "ground": "found",
+  "mix": "found",
+  "probe": "found",
+  "chute": "found",
+  "wind": "found",
+  "spot": "found",
+  "press": "found",
+  "ocean": "found",
+  "melt": "found"
+ }
+}

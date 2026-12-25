@@ -1,0 +1,56 @@
+[
+ {
+  "id": "ground",
+  "claim": "Jupiter is a gas giant without a true surface",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "As a gas giant, Jupiter doesn't have a true surface"
+ },
+ {
+  "id": "mix",
+  "claim": "Jupiter is mostly gases and liquids",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "The planet is mostly swirling gases and liquids"
+ },
+ {
+  "id": "probe",
+  "claim": "NASA's Galileo probe returned data for 58 minutes",
+  "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+  "quote": "The probe returned valuable data for 58 minutes"
+ },
+ {
+  "id": "chute",
+  "claim": "The probe went down by parachute",
+  "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+  "quote": "entered the Jovian atmosphere by parachute"
+ },
+ {
+  "id": "wind",
+  "claim": "Winds reach up to 335 mph at the equator",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "some reaching up to 335 miles per hour"
+ },
+ {
+  "id": "spot",
+  "claim": "The Great Red Spot is a storm bigger than Earth",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "Great Red Spot is a giant storm bigger than Earth"
+ },
+ {
+  "id": "press",
+  "claim": "The probe's transmitter failed at 22.7 atmospheres",
+  "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+  "quote": "evidently due to the enormous pressure (22.7 atmospheres)"
+ },
+ {
+  "id": "ocean",
+  "claim": "Deep down, hydrogen gas becomes liquid: an ocean of hydrogen",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "an ocean made of hydrogen instead of water"
+ },
+ {
+  "id": "melt",
+  "claim": "Deep inside, pressure and heat crush, melt and vaporize spacecraft",
+  "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "quote": "crush, melt, and vaporize spacecraft trying to fly into the planet"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "cold",
+  "claim": "The lowest natural temperature ever directly recorded at ground level on Earth, -89.2 C, was at Vostok Station in Antarctica",
+  "url": "https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth",
+  "quote": "The lowest natural temperature ever directly recorded at ground level on Earth is -89.2 °C"
+ },
+ {
+  "id": "night",
+  "claim": "At the South Pole it is dark for about six months",
+  "url": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+  "quote": "it is then continuously dark for the next six months"
+ },
+ {
+  "id": "desert",
+  "claim": "Antarctica is a polar desert with little precipitation",
+  "url": "https://en.wikipedia.org/wiki/Antarctica",
+  "quote": "Antarctica is a polar desert with little precipitation"
+ },
+ {
+  "id": "bears",
+  "claim": "Polar bears live in and around the Arctic",
+  "url": "https://en.wikipedia.org/wiki/Polar_bear",
+  "quote": "is a large bear native to the Arctic and nearby areas"
+ },
+ {
+  "id": "huddle",
+  "claim": "Emperor penguins huddle and take turns in the middle",
+  "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+  "quote": "the males huddle together, taking turns in the middle of the huddle"
+ },
+ {
+  "id": "warm",
+  "claim": "Temperatures inside a huddle went up to 37.5 C",
+  "url": "https://arxiv.org/abs/q-bio/0701051",
+  "quote": "Ambient temperatures increased up to 37.5 degrees C"
+ }
+]

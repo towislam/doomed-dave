@@ -1,0 +1,16 @@
+{
+ "script": "339ee86e0fc6c46f",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "\"clock\": the -89.2 °C record was set at Vostok Station, a single place in Antarctica. \"Was here\" is fine for a cartoon, and \"minus eighty-nine\" is a normal rounding of -89.2. The \"ten minutes\" is clearly marked as a guess (\"We'd guess\"), which is correct.",
+  "\"huddle\" and \"warm\": the evidence describes male emperor penguins huddling during the winter breeding season, and the 37.5 °C figure is the peak inside tight huddles. \"It can reach thirty-seven degrees\" is accurately hedged by \"can\". If you want to be more precise, you could say \"the winter huddle\".",
+  "\"bears\": the evidence says polar bears are native to the Arctic and nearby areas. \"No polar bears in Antarctica\" is general knowledge, so this is fine.",
+  "Instagram: \"Four thousand penguins\" matches the on-screen joke of Dave being number 4,012 in the queue. It is clearly a joke and not a real count.",
+  "Facebook: \"share the warm spot fairly\" is supported by the arXiv abstract, which describes equal access to the warm interior for all breeders.",
+  "TikTok: the first sentence is a little awkward but is not a grammar error. Optional smoother wording: \"Checking your keys before you close the door: free. Not checking in Antarctica: ask Dave.\"",
+  "YouTube: the safety line (\"dress warmly and stay close to shelter\") is sensible and not medical advice."
+ ]
+}

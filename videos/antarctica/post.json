@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Locked Out in Antarctica in Your Pyjamas",
+  "description": "Inside a penguin huddle it can get properly warm. Sadly, there's a queue.\n\nIn real cold, dress warmly and stay close to shelter.",
+  "hashtags": [
+   "#Shorts",
+   "#antarctica",
+   "#penguins"
+  ],
+  "tags": [
+   "antarctica",
+   "emperor penguins",
+   "penguin huddle",
+   "coldest place on earth",
+   "survival",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Dave found a lovely warm huddle in Antarctica. Four thousand penguins found it first.\n\nWhat do you wear to bed, and would it survive this?",
+  "hashtags": [
+   "#antarctica",
+   "#penguins",
+   "#coldweather",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "Checking your keys before you close the door: free. Not checking in Antarctica: ask Dave. Ever locked yourself out?",
+  "hashtags": [
+   "#antarctica",
+   "#penguin",
+   "#lockedout",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "Penguins share the warm spot fairly. Could your family do that with one blanket?",
+  "hashtags": [
+   "#emperorpenguin",
+   "#antarctica",
+   "#winter"
+  ]
+ }
+}

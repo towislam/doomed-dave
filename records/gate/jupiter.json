@@ -1,0 +1,20 @@
+{
+ "id": "jupiter",
+ "pass": true,
+ "checked": "2026-12-25T05:16:17.488Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.4,
+  "mb": 17.1,
+  "longestShot": 2.9,
+  "averageShot": 1.9,
+  "firstSecondMovement": 57.5,
+  "loudness": -14.4,
+  "peak": -2.3,
+  "wordsHeard": 0.974,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.26
+ },
+ "video": "c0c22ed903c8e5aa54d43fae",
+ "text": "a230fd20129061ad"
+}

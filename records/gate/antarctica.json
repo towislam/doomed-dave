@@ -1,0 +1,20 @@
+{
+ "id": "antarctica",
+ "pass": true,
+ "checked": "2026-12-25T05:16:34.099Z",
+ "problems": [],
+ "info": {
+  "seconds": 43,
+  "mb": 13.5,
+  "longestShot": 3.3,
+  "averageShot": 1.8,
+  "firstSecondMovement": 62.4,
+  "loudness": -14.6,
+  "peak": -2.3,
+  "wordsHeard": 0.927,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.24
+ },
+ "video": "f2200cfe95e9bf2069095789",
+ "text": "339ee86e0fc6c46f"
+}

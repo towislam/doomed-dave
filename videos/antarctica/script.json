@@ -1,0 +1,125 @@
+{
+ "title": "Locked Out in Antarctica in Your Pyjamas",
+ "format": "short",
+ "daveSurvives": false,
+ "topic": "Antarctica in pyjamas",
+ "accent": "#C7B5FF",
+ "music": {
+  "seed": 96,
+  "bpm": 102,
+  "root": 48,
+  "mood": "silly"
+ },
+ "screen": [
+  "Dave in striped pyjamas",
+  "penguins in a huddle"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "ten",
+   "v": 600
+  },
+  {
+   "line": "sun",
+   "on": "six",
+   "v": 420,
+   "hit": true
+  },
+  {
+   "line": "desert",
+   "on": "desert",
+   "v": 300
+  },
+  {
+   "line": "bears",
+   "on": "bears",
+   "v": 200
+  },
+  {
+   "line": "huddle",
+   "on": "huddle",
+   "v": 120
+  },
+  {
+   "line": "warm",
+   "on": "reach",
+   "v": 900,
+   "gain": true
+  },
+  {
+   "line": "end",
+   "on": "queue",
+   "v": 300,
+   "hit": true
+  },
+  {
+   "line": "end",
+   "on": "twelve",
+   "v": 0,
+   "hit": true,
+   "label": "BRRR"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The door just *locked* behind you. You're in *Antarctica*. In your *pyjamas*.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "The coldest air ever measured on the ground was *here*. Minus *eighty-nine*. We'd guess you have *ten* minutes.",
+   "claims": [
+    "cold"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He'll wait for the *sun*.",
+   "claims": []
+  },
+  {
+   "id": "sun",
+   "say": "At the South Pole, night lasts about *six months*. So that's quite a *wait*.",
+   "claims": [
+    "night"
+   ]
+  },
+  {
+   "id": "desert",
+   "say": "He could build a *snowman*. But it snows so little here, it counts as a *desert*.",
+   "claims": [
+    "desert"
+   ]
+  },
+  {
+   "id": "bears",
+   "say": "At least there are no *polar bears*. They live at the *other* end.",
+   "claims": [
+    "bears"
+   ]
+  },
+  {
+   "id": "huddle",
+   "say": "But there are *emperor penguins*. They stand in one big *huddle*, and take turns in the *middle*.",
+   "claims": [
+    "huddle"
+   ]
+  },
+  {
+   "id": "warm",
+   "say": "In there, it can reach *thirty-seven* degrees. Basically a *beach holiday*.",
+   "claims": [
+    "warm"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So Dave joins the *queue*. He is number *four thousand and twelve*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

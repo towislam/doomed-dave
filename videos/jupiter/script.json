@@ -1,0 +1,124 @@
+{
+ "title": "What Happens if You Jump Into Jupiter?",
+ "format": "short",
+ "daveSurvives": false,
+ "topic": "falling into Jupiter",
+ "accent": "#FF9EC4",
+ "music": {
+  "seed": 85,
+  "bpm": 90,
+  "root": 44,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "Jupiter's cloud bands",
+  "Dave with a parachute",
+  "the Great Red Spot"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "fiftyeight",
+   "v": 3480
+  },
+  {
+   "line": "para",
+   "on": "works",
+   "v": 3000
+  },
+  {
+   "line": "wind",
+   "on": "three",
+   "v": 2400,
+   "hit": true
+  },
+  {
+   "line": "spot",
+   "on": "storm",
+   "v": 1800
+  },
+  {
+   "line": "squeeze",
+   "on": "silent",
+   "v": 240,
+   "hit": true
+  },
+  {
+   "line": "ocean",
+   "on": "hydrogen",
+   "v": 40,
+   "hit": true
+  },
+  {
+   "line": "end",
+   "on": "joined",
+   "v": 0
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You just jumped into *Jupiter*. Small problem: there's no *ground*.",
+   "claims": [
+    "ground"
+   ]
+  },
+  {
+   "id": "clock",
+   "say": "It's mostly *gas* and liquid. A NASA probe sent data for *fifty-eight* minutes. Let's guess you get the *same*.",
+   "claims": [
+    "ground",
+    "probe",
+    "mix"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. Dave brought a *parachute*.",
+   "claims": []
+  },
+  {
+   "id": "para",
+   "say": "And it *works*! The probe used one *too*.",
+   "claims": [
+    "chute"
+   ]
+  },
+  {
+   "id": "wind",
+   "say": "But the wind can pass *three hundred* miles an hour. Dave is falling *sideways*.",
+   "claims": [
+    "wind"
+   ]
+  },
+  {
+   "id": "spot",
+   "say": "That red spot? It's a *storm*, wider than *Earth*.",
+   "claims": [
+    "spot"
+   ]
+  },
+  {
+   "id": "squeeze",
+   "say": "The deeper you go, the more it *squeezes*. At over *twenty-two* times our air pressure, the probe went *silent*.",
+   "claims": [
+    "press"
+   ]
+  },
+  {
+   "id": "ocean",
+   "say": "Even deeper, the gas becomes an *ocean*. Of *hydrogen*.",
+   "claims": [
+    "ocean"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "Down there, a whole spaceship would *melt*. So Dave never landed on Jupiter. He *joined* it.",
+   "claims": [
+    "melt"
+   ]
+  }
+ ]
+}
