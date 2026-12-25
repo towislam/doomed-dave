@@ -36,5 +36,21 @@
 - Dave survives about 1 time in 5.
 - Every claim has a saved source; estimates are called estimates.
 
-## 6. Thumbnails, titles and channel art
-- Proposed, waiting for the owner
+## 6. Thumbnails, titles and channel art (agreed 25 Dec 2026)
+- Thumbnail: Dave's panicked face on one side, the danger huge on the other, the survival time in large numbers with the red clock ring. Only a time that really appears in the video.
+- Titles: short, about the viewer, with several styles in rotation.
+- Banner: Dave walking happily with his umbrella, a shark, volcano, tornado and T. rex behind him. "How long would YOU survive?"
+- Bio: "How long would YOU survive? Dave has a plan. It's a bad plan." Give the owner the banner and bio together during the build.
+
+## 7. Monthly cost
+- Until about 25 Mar 2027: $0 extra. After that: ElevenLabs $22 a month if kept.
+- Claude: normal Pro price, plus at most $20 a month in usage credits if limits are passed.
+- YouTube, Google Cloud, Telegram, GitHub and this Mac: free.
+- Any paid tool needs the owner's yes first.
+
+## Build plan (starts only when the owner types START BUILDING)
+1. A 20-second sample of Dave and Callum (about 350 credits). Stop for the owner's opinion.
+2. Pilot: 5 Shorts (ocean, Mars, Pompeii, tornado, quicksand) and 1 long video (caveman), with sources, titles, descriptions and thumbnail. About 9,000-12,000 credits plus retakes. Nothing uploaded.
+3. Owner reviews the pilot. Fix what they don't like.
+4. Automation with quality gate, stop switch, Telegram alerts and clean-up; private uploads for 7 days.
+5. Go live only when the owner says so. Then Instagram, then TikTok.
