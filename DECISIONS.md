@@ -49,7 +49,7 @@
 - Any paid tool needs the owner's yes first.
 
 ## Build plan (starts only when the owner types START BUILDING)
-Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want to review them, and every Short is posted to YouTube, Instagram and TikTok together. Replaces the handover's private week and its YouTube-first order.
+Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want to review them, and every Short is posted to YouTube, Instagram, TikTok and Facebook (times in section 10). Replaces the handover's private week and its YouTube-first order.
 1. Build the character, animation, voice and quality gate. Check a 20-second sample against the gate first, before spending more credits.
 2. Make the first videos: 5 Shorts (ocean, Mars, Pompeii, tornado, quicksand) and 1 long video (caveman).
 3. Connect Instagram and TikTok through Buffer's free plan (see below).
@@ -68,3 +68,18 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 - Every Short also goes to a Doomed Dave Facebook Page at the same time as the other apps.
 - Do not rely on Instagram's auto-share: it is not confirmed to work for videos posted by a program. Keep it off, to avoid double posts.
 - Buffer can post Reels to a Page, but its API has no AI label for Facebook. Meta's own API does (is_ai_generated), so plan to use that. Not tested yet; check access rules and that posts are public.
+
+## 10. Posting times (owner's decision, 25 Dec 2026; replaces "all apps at the same time")
+All times are UK time (Europe/London, so they follow the clock changes).
+
+| App | Short 1 | Short 2 |
+|---|---|---|
+| Instagram | 12 PM | 7 PM |
+| Facebook | 1 PM | 6 PM |
+| YouTube | 4 PM | 7 PM |
+| TikTok | 4 PM | 7 PM |
+
+- Long videos: YouTube and Facebook, Sunday 10 AM and Thursday 6 PM.
+- Thursday 6 PM clashes on Facebook with Short 2. Suggested: move that one Short to 8 PM on Thursdays.
+- Dave may change the times himself if other times get more views and followers. Suggested limits: use the owner's times for the first 4 weeks, then change one time at a time, only on real results, between 8 AM and 10 PM, and tell the owner on Telegram.
+- Everything must be finished and checked before its first posting time.
