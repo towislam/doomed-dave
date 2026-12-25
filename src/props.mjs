@@ -26,7 +26,18 @@ export const PROPS = {
   meat: c => { line(c, [[0, 40], [0, -30]], 30); line(c, [[0, 38], [0, -30]], 14, WHITE); oval(c, 0, -80, 58, 66, "#C8553D", 13); shape(c, "M-20 -116C-34 -100 -36 -84 -32 -70", null, 8, "#F2A38F"); },
 };
 PROPS.umbrella.behind = PROPS.kite.behind = PROPS.ladder.behind = true;
+Object.assign(PROPS, {
+  bone: c => { line(c, [[0, 60], [0, -90]], 46); for (const y of [66, -96]) for (const x of [-20, 20]) oval(c, x, y, 25, 25, "#FFF3DC", 12); line(c, [[0, 64], [0, -94]], 24, "#FFF3DC"); },
+  flute: c => { line(c, [[-10, 30], [90, -70]], 32); line(c, [[-10, 30], [90, -70]], 14, "#FFF3DC"); for (const k of [.35, .55, .75]) oval(c, -10 + 100 * k, 30 - 100 * k, 5, 5, INK, 0); },
+  carrot: c => { for (const k of [-1, 0, 1]) { line(c, [[0, -30], [k * 46, -130]], 13, "#3E8E3A"); for (const [x, y] of [[-14, 0], [14, 0], [0, -14], [0, 12]]) oval(c, k * 46 + x, -138 + y, 13, 13, WHITE, 6); } poly(c, [[-30, -34], [30, -34], [4, 90]], "#F3E3B8", 13); line(c, [[-14, 0], [8, 2]], 6); },
+  notes: c => { box(c, -80, -110, 160, 200, 8, "#FFF3C9", 12); for (const y of [-70, -36, -2, 32]) line(c, [[-52, y], [y === 32 ? 10 : 52, y]], 8, "#8C7F5A"); },
+});
 export const WEAR = {
+  coat: { body: (c, t, { sh, hipY }) => { shape(c, `M-100 ${sh - 70}L100 ${sh - 70}L150 ${hipY + 110}L90 ${hipY + 90}L40 ${hipY + 124}L-10 ${hipY + 92}L-70 ${hipY + 122}L-150 ${hipY + 104}Z`, "#8D6B4F", 26); line(c, [[0, sh - 60], [0, hipY + 96]], 16); for (let i = -3; i <= 3; i++) oval(c, i * 34, sh - 74 + Math.abs(i) * -4, 34, 32, "#F4E6CF", 13); } },
+  oldfur: { body: (c, t, { sh, hipY }) => { shape(c, `M-120 ${sh - 80}L120 ${sh - 80}L170 ${hipY + 60}L110 ${hipY + 30}L70 ${hipY + 100}L10 ${hipY + 40}L-60 ${hipY + 110}L-100 ${hipY + 36}L-170 ${hipY + 70}Z`, "#7B6F5C", 26); for (const [x, y] of [[-60, 30], [50, 70], [-30, 130], [80, 170]]) line(c, [[x, sh + y], [x + 14, sh + y + 34]], 13, "#4E4538"); } },
+  beard: { head: c => shape(c, "M-190 60C-190 260 -70 330 0 330C70 330 190 260 190 60C120 130 90 110 0 110C-90 110 -120 130 -190 60Z", "#6B3E22", 22) },
+  hair: { head: c => shape(c, "M-262 40C-330 -160 -190 -330 0 -330C190 -330 330 -160 262 40C240 -60 190 -130 110 -150C20 -110 -110 -110 -170 -150C-220 -100 -250 -40 -262 40Z", "#3B2418", 22) },
+  bun: { head: c => { oval(c, 0, -330, 92, 80, "#A5512B", 22); shape(c, "M-250 -20C-260 -200 -120 -268 0 -268C120 -268 260 -200 250 -20C190 -130 90 -170 0 -170C-90 -170 -190 -130 -250 -20Z", "#A5512B", 22); line(c, [[-120, -380], [120, -300]], 20, "#FFF3DC"); } },
   fur: { body: (c, t, { sh, hipY }) => { shape(c, `M-96 ${sh - 60}L30 ${sh - 90}L110 ${hipY + 40}L70 ${hipY + 10}L36 ${hipY + 66}L0 ${hipY + 20}L-40 ${hipY + 70}L-70 ${hipY + 14}L-112 ${hipY + 50}Z`, "#E08A2E", 26); for (const [x, y] of [[-30, 40], [40, 110], [-50, 150], [10, 190]]) oval(c, x, sh + y, 16, 12, "#7A3E12", 0); } },
   helmet: { head: c => { c.globalAlpha = .28; oval(c, 0, 0, 330, 320, "#BFEFFF", 0); c.globalAlpha = 1; oval(c, 0, 0, 330, 320, null, 26); } },
   snorkel: { head: c => { c.globalAlpha = .45; box(c, -204, -132, 396, 196, 70, "#8FE0FF", 0); c.globalAlpha = 1; box(c, -204, -132, 396, 196, 70, null, 22, RED); shape(c, "M236 120C330 110 300 -60 306 -330", null, 48); shape(c, "M236 120C330 110 300 -60 306 -330", null, 22, YELLOW); } },

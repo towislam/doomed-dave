@@ -93,7 +93,7 @@ export function face(c, f, t, seed = 0) {
 }
 const mouth = c => { shape(c, "M-88 132C-66 86 -32 108 0 92C34 108 68 86 90 132C100 182 54 196 1 196C-54 196 -100 182 -88 132Z", INK, 22); shape(c, "M-46 176C-30 152 32 152 48 176C34 186 -32 186 -46 176Z", RED, 0); };
 
-export function headAt(o) { return [o.x, o.y + HEAD_Y * (o.s ?? .5)]; }
+export function headAt(o) { const p = typeof o.pose === "object" ? o.pose : POSES[o.pose ?? "stand"](o.t ?? 0); return [o.x, o.y + (HEAD_Y + (p.dy ?? 0)) * (o.s ?? .5)]; }
 // o: x, y, s, pose, face, t, flip, hold (item in right hand), holdL, wear [..], rot, tint, sunk (hide below this many units)
 export function dave(c, o) {
   const { x, y, s = .5, t = 0, flip = false } = o;
@@ -128,6 +128,6 @@ export function dave(c, o) {
   if (headFront) drawHead();
   if (!headFront) { hand(p.hl, p.el); }
   if (!isBack(o.hold)) prop(o.hold, hr); if (!isBack(o.holdL)) prop(o.holdL, hl);
-  for (const q of [hl, hr]) oval(c, q[0], q[1], 44, 44, WHITE, 26 * k);
+  for (const q of [hl, hr]) oval(c, q[0], q[1], 44, 44, o.tint ?? WHITE, 26 * k);
   c.restore();
 }

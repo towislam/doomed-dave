@@ -1,0 +1,22 @@
+[
+ { "topic": "Bottom of the ocean", "format": "short", "id": "ocean", "status": "made" },
+ { "topic": "Mars without a suit", "format": "short", "id": "mars", "status": "made" },
+ { "topic": "Pompeii in 79 AD", "format": "short", "id": "pompeii", "status": "made" },
+ { "topic": "Inside a tornado", "format": "short", "id": "tornado", "status": "made" },
+ { "topic": "Stuck in quicksand", "format": "short", "id": "quicksand", "status": "made" },
+ { "topic": "One day as a caveman", "format": "long", "id": "caveman", "clip": "caveman-clip", "status": "made" },
+ { "topic": "The Titanic's last night", "format": "long", "status": "open", "note": "never joke about the victims" },
+ { "topic": "Lost in the Sahara for a week", "format": "long", "status": "open" },
+ { "topic": "First night alone on Mars", "format": "long", "status": "open", "note": "must differ clearly from the Mars Short" },
+ { "topic": "Falling into Jupiter", "format": "short", "status": "open" },
+ { "topic": "One minute on Venus", "format": "short", "status": "open" },
+ { "topic": "The Titanic's icy water", "format": "short", "status": "open", "note": "never joke about the victims" },
+ { "topic": "A river full of piranhas", "format": "short", "status": "open" },
+ { "topic": "Antarctica in pyjamas", "format": "short", "status": "open" },
+ { "topic": "Top of Everest in a T-shirt", "format": "short", "status": "open" },
+ { "topic": "A Roman gladiator fight", "format": "short", "status": "open" },
+ { "topic": "London in the Black Death", "format": "short", "status": "open", "note": "never joke about the victims" },
+ { "topic": "A week on a pirate ship", "format": "short", "status": "open" },
+ { "topic": "Caught in an avalanche", "format": "short", "status": "open" },
+ { "topic": "The day the dinosaurs died", "format": "short", "status": "open" }
+]

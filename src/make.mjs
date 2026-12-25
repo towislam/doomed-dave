@@ -8,13 +8,14 @@ import { verify } from "./sources.mjs";
 import { factcheck } from "./brain.mjs";
 import { gate, scriptHash, sha } from "./gate.mjs";
 import { render } from "./render.mjs";
+import { thumbnail } from "./thumbnail.mjs";
 export async function make(id, { budget = 400, log = console.log } = {}) {
   const src = readJson(`videos/${id}/sources.json`), sc = `videos/${id}/sources-check.json`, fc = `videos/${id}/factcheck.json`, old = existsSync(ROOT + sc) ? readJson(sc) : null;
   if (!old || old.sources !== sha(JSON.stringify(src)) || Object.values(old.results).some(v => v !== "found")) { const bad = Object.entries(await verify(id)).filter(([, v]) => v !== "found"); if (bad.length) { log(`${id}: sources FAIL ${JSON.stringify(bad)}`); return { id, pass: false, step: "sources", problems: bad }; } }
   let f = existsSync(ROOT + fc) ? readJson(fc) : null; if (f?.script !== scriptHash(id)) f = await factcheck(id);
   if (!f.pass) { log(`${id}: fact check FAIL`); for (const p of f.problems) log(`  - ${p.line}: ${p.problem}\n    fix: ${p.fix}`); return { id, pass: false, step: "factcheck", problems: f.problems }; }
   const need = voiceCost(loadScript(id)); if (need > budget) return { id, pass: false, step: "budget", problems: [`voice needs ${need} credits, allowed ${budget}`] };
-  await render(id, { budget }); const g = await gate(id); log(`${id}: ${g.pass ? "PASS" : "FAIL"}, new voice about ${need} credits, ${JSON.stringify(g.info)}`); for (const b of g.problems) log("  - " + b); return { ...g, step: "gate" };
+  await render(id, { budget }); if (loadScript(id).format === "long") await thumbnail(id); const g = await gate(id); log(`${id}: ${g.pass ? "PASS" : "FAIL"}, new voice about ${need} credits, ${JSON.stringify(g.info)}`); for (const b of g.problems) log("  - " + b); return { ...g, step: "gate" };
 }
 // After 3 failed versions of the text or video, the topic is skipped. A pass puts the video in the queue (records/ready.json).
 export async function makeAndCount(id, o = {}) {

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mam1",
+  "claim": "Western European males averaged 2.99-3.31 m tall",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "with adult males estimated to be on average 2.99-3.31 m"
+ },
+ {
+  "id": "mam2",
+  "claim": "and 5.2-6.9 t",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "tall and 5.2-6.9 t"
+ },
+ {
+  "id": "mam3",
+  "claim": "People hunted mammoths and used bones and tusks for art, tools and dwellings",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "who hunted the species for food, and used its bones and tusks for making art, tools, and dwellings"
+ },
+ {
+  "id": "tusk",
+  "claim": "Tusks were for handling objects, fighting and foraging",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "it used its tusks and trunk for manipulating objects, fighting, and foraging"
+ },
+ {
+  "id": "bear1",
+  "claim": "Cave bear males weighed 350 to 600 kg",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "The average weight for males was 350 to 600 kg"
+ },
+ {
+  "id": "bear2",
+  "claim": "Cave bears often hibernated in caves",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "frequently using them to hibernate during the winter months"
+ },
+ {
+  "id": "bear3",
+  "claim": "Cave bears are thought to have eaten almost only plants",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "cave bears are thought to have been almost entirely or exclusively herbivorous"
+ }
+]

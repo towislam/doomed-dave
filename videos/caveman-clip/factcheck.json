@@ -1,0 +1,16 @@
+{
+ "script": "173e15487eb54209",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "m1: The figures match the Western European males in the evidence (2.99-3.31 m, 5.2-6.9 t). Siberian males were smaller. \"A big male here\" is fine, but \"in Western Europe\" would be more exact.",
+  "m3: \"Probably not alone\" is a reasonable guess that the evidence does not state. The hedge makes it acceptable.",
+  "k4: The evidence gives 350 to 600 kg as the average for males. \"A big male could weigh six hundred kilos\" is safe and, if anything, conservative.",
+  "k5/k6/out: Patting a bear is presented as a mistake, since the bear ends up in a terrible mood. The bear is also an extinct species and clearly a cartoon. This is acceptable, but do not add a line that suggests petting real bears is safe.",
+  "Title: The spoon is mentioned (m3, m4) but the shown scenes (Dave thrown by the mammoth, Dave patting a bear) do not show him using it. The title is an obvious cartoon joke, so this is fine. A short on-screen moment with the spoon would make the promise fully honest.",
+  "Facebook caption: It contains the placeholder {full video}. Make sure it is replaced with the real link before posting.",
+  "Spelling and grammar are correct, including the British spellings (metres, tonnes)."
+ ]
+}

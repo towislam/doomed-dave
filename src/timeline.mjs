@@ -30,6 +30,8 @@ export async function timeline(id, { budget = 0, only } = {}) {
   const sfx = []; for (const x of shots) for (const q of [].concat(x.sfx ?? [])) { const o = typeof q === "string" ? { n: q } : q; sfx.push({ n: o.n, v: o.v ?? 1, t: o.on ? when(x.line, o.on, o.nth) : x.a + (o.at ?? 0) }); }
   for (const k of clock) if (k.hit) sfx.push({ n: "crack", v: .8, t: k.t }); for (const k of clock) if (k.gain) sfx.push({ n: "ding", v: 1, t: k.t });
   for (const x of shots.slice(1)) if (!x.sfx && !x.quiet) sfx.push({ n: "whoosh", v: .22, t: x.a - .1 });
+  // long videos: a picture that stays too long gets extra camera angles, cut on a word
+  if (s.autoCut) for (let i = 0; i < shots.length; i++) { const x = shots[i], n = Math.ceil((x.b - x.a) / s.autoCut); if (n < 2 || x.alt || x.whole) continue; const cuts = []; for (let k = 1; k < n; k++) { const want = x.a + (x.b - x.a) * k / n, w = words.map(q => q.a - .05).filter(q => q > (cuts.at(-1) ?? x.a) + 1.1 && q < x.b - 1.1).sort((p, q) => Math.abs(p - want) - Math.abs(q - want))[0]; cuts.push(w ?? want); } const ends = [...cuts, x.b]; x.b = cuts[0]; x.alt = 0; shots.splice(i + 1, 0, ...cuts.map((a, k) => ({ ...x, sfx: undefined, a, b: ends[k + 1], t0: x.a, alt: k + 1 }))); i += cuts.length; }
   return { id, script: s, lines: out, words, shots, clock, sfx, end, mod, model, used: budget - left };
 }
 export function clockAt(tl, T) { // seconds left on the survival clock, or null before it starts

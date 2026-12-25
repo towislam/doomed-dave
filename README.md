@@ -1,0 +1,110 @@
+# Doomed Dave: how to run, stop and check everything
+
+A stick figure called Dave has bad plans. This folder makes his videos, checks them and can post them.
+
+**Right now nothing is posted.** Live mode is off and no automatic job is switched on.
+
+Open Terminal in this folder before you use the commands below.
+
+## Stop everything
+
+```bash
+node src/stop.mjs on
+```
+
+This blocks all posting at once. It also takes back Instagram, TikTok and Facebook posts that are still waiting.
+
+One exception: a video already sent to YouTube cannot be taken back from here, because we only gave this system permission to upload. Open YouTube Studio and remove its schedule. Videos are sent at most 45 minutes before their time, so there are never many.
+
+Start again:
+
+```bash
+node src/stop.mjs off
+```
+
+If you cannot use the commands, make an empty file called `STOP` in this folder. That blocks new posts too.
+
+## Check
+
+| What you want to know | Command |
+|---|---|
+| Is posting stopped or live? | `node src/stop.mjs status` |
+| What goes where, and when? | `node src/publish.mjs plan 7` |
+| What exactly will be posted? | `node src/publish.mjs dry caveman` |
+| Do all accounts still work? (only looks) | `node src/check.mjs --accounts` |
+| Are there enough credits and space? | `node src/check.mjs --need 400 --claude5h 30 --claudeweek 20` |
+| Is a video good enough? | `node src/gate.mjs ocean` |
+| Does the posting system work? (fake apps) | `node tests/publishing.mjs` |
+
+For the credits check, type in your own Claude percentages. A job must not start when either one is 85 or higher, or not known.
+
+Good to know: `records/posts.json` says what was posted, `records/credits.csv` says what the voice cost, and `records/gate/` holds each quality report.
+
+## Make videos
+
+```bash
+node src/make.mjs caveman --budget 400
+```
+
+This opens every source, asks a separate Claude session to check the facts, makes the video and runs the quality gate. `--budget` is the most voice credits it may use per video. Voice that was already made is free. A video that passes joins the queue. After 3 failed versions it is skipped.
+
+Finished videos are in `output/`. New topics and scripts are made by a Claude session that follows `prompts/make-video.md`.
+
+## Go live (only when Tow says so)
+
+1. Run `node src/check.mjs --accounts`. Everything must say "works".
+2. In `config.json`, set live mode and the first moment that may be used. UK winter time is the same as `Z`:
+   `{ "live": true, "start": "2026-12-27T00:00:00Z" }`
+3. Send what is due in the next 45 minutes:
+
+```bash
+node src/publish.mjs tick --live
+```
+
+Without `--live` it only shows what it would do. Both switches are needed.
+
+For the first post, watch all four apps. If something is wrong, use the stop command.
+
+## Automatic work (prepared, not switched on)
+
+**Posting job, every 15 minutes.** It uses no Claude and no credits. The Mac must be on, awake and online. This writes the job file but does not start it:
+
+```bash
+node src/schedule.mjs write
+```
+
+Switch it on:
+
+```bash
+launchctl bootstrap gui/$(id -u) output/com.doomeddave.posting.plist
+```
+
+Switch it off:
+
+```bash
+launchctl bootout gui/$(id -u)/com.doomeddave.posting
+```
+
+After a restart of the Mac, switch it on again, or copy the file to `~/Library/LaunchAgents/` to make it start by itself. If this folder moves, switch the job off, write the file again and switch it on.
+
+**Creative job, once a day.** A scheduled task in the Claude app with this text: "Follow prompts/make-video.md in the Doomed Dave folder. Keep 7 days of finished videos ready." It checks the limits first and stops if they are high.
+
+**Times (UK).** Instagram 12:00 and 19:00. Facebook 13:00 and 18:00 (on Thursday the second one is at 20:00). YouTube and TikTok 16:00 and 19:00. Long videos: Sunday 10:00 and Thursday 18:00, with a clip on Facebook. Summer time is handled.
+
+## What it does by itself
+
+- A video is posted only if its quality check fits that exact file and text.
+- A clear upload failure is tried 3 times, then skipped with a Telegram message.
+- If it is not sure whether a post went out, it never sends it again. It asks you to look.
+- Large files are deleted only after every app says the video is public. Only that video's files in `output/` are touched. If one app fails for good, the files stay.
+- If no video is ready, the slot stays empty.
+
+## Dates to remember
+
+- About 15 January 2027: Claude must be signed in again on this Mac.
+- 10 March 2027: decide about ElevenLabs. The free time ends about 25 March.
+- 25 March 2027: Facebook access must be renewed.
+
+## Keep safe
+
+`.env` and `secrets/` hold the keys. They are not in the GitHub backup, and finished videos are not either. Before a commit, run `node src/check-staged.mjs`.

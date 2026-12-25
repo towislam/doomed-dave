@@ -1,0 +1,140 @@
+{
+ "title": "Could You Survive One Day as a Caveman?",
+ "format": "long",
+ "topic": "one day as a caveman in the ice age",
+ "accent": "#FF9A3D",
+ "music": {
+  "seed": 71,
+  "bpm": 104,
+  "root": 43,
+  "mood": "sneaky"
+ },
+ "autoCut": 3.3,
+ "screen": [
+  "a countdown clock",
+  "a woolly mammoth throwing Dave (cartoon)",
+  "a cave bear and cave hyenas",
+  "Stone Age people sharing a fire"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  { "line": "h3", "on": "fourteen", "v": 50400 },
+  { "line": "c6", "on": "river", "v": 36000, "hit": true },
+  { "line": "c10", "on": "life", "v": 43200, "gain": true },
+  { "line": "f5", "on": "back", "v": 28800, "hit": true },
+  { "line": "f9", "on": "served", "v": 36000, "gain": true },
+  { "line": "m6", "on": "moves", "v": 21600, "hit": true },
+  { "line": "m9", "on": "using", "v": 18000, "hit": true },
+  { "line": "k6", "on": "mood", "v": 10800, "hit": true },
+  { "line": "k9", "on": "teeth", "v": 5400, "hit": true },
+  { "line": "i3", "on": "stick", "v": 1800, "hit": true },
+  { "line": "i6", "on": "spark", "v": 18000, "gain": true },
+  { "line": "n2", "on": "helping", "v": 3600, "hit": true },
+  { "line": "n7", "on": "fire", "v": 43200, "gain": true },
+  { "line": "e2", "on": "left", "v": 60, "hit": true, "label": "" },
+  { "line": "e6", "on": "mum", "v": 2, "hit": true },
+  { "line": "e7", "on": "short", "v": 0 }
+ ],
+ "lines": [
+  { "id": "h1", "say": "You are standing on a *frozen* plain, forty thousand years ago. And something has just *smelled* you.", "claims": [], "joke": true },
+  { "id": "h2", "say": "All you have to do is survive *one* day. Twenty-four *hours*. No phone. No shops. No *toilet* paper.", "claims": [], "joke": true },
+  { "id": "h3", "say": "Our best *guess*? A normal modern person, with no help, gets about *fourteen* hours.", "claims": [], "estimate": true },
+  { "id": "h4", "say": "And this is *Dave*. Dave is not a normal modern person. Dave has a *plan*.", "claims": [] },
+  { "id": "h5", "say": "Dave once watched a *cartoon* about cavemen. He took *notes*.", "claims": [], "pause": 0.35 },
+  { "id": "c1", "say": "Page one of the notes says: ride a *dinosaur*.", "claims": [] },
+  { "id": "c2", "say": "Small problem. The big dinosaurs died out about sixty-six *million* years before our species existed. Dave has *just* missed them.", "claims": [ "dino"
+   ] },
+  { "id": "c3", "say": "What he gets instead is an *ice age*. This is Europe, in the middle of one that lasted about a hundred *thousand* years.", "claims": [ "iceage"
+   ] },
+  { "id": "c4", "say": "It's *cold*. It's dry. It's mostly grass, and there is nowhere to *hide*. Scientists call it the *mammoth* steppe. Dave calls it *rude*.", "claims": [ "steppe"
+   ] },
+  { "id": "c5", "say": "He's wearing the official caveman outfit. One *tiny* leopard skin, from a party shop. The label says: keep away from *weather*.", "claims": [], "joke": true },
+  { "id": "c6", "say": "Four minutes later, he falls in a *river*.", "claims": [], "joke": true },
+  { "id": "c7", "say": "And this is *serious*. Wet clothes and cold air can give you *hypothermia*. First you shiver. Then you get *confused*.", "claims": [ "wet", "shiver"
+   ] },
+  { "id": "c8", "say": "Dave was confused *before* the river. So it's hard to *tell*.", "claims": [] },
+  { "id": "c9", "say": "Real people here dressed much *better*. They cleaned animal skins with stone *scrapers*. And around this time, people were making bone *needles*, with an eye for the thread. Just like the one in your *drawer*.", "claims": [ "scraper", "needle"
+   ] },
+  { "id": "c10", "say": "Dave finds an old *fur*. It smells like a wet goat that has given *up*. He puts it on, and it probably saves his *life*.", "claims": [], "pause": 0.3 },
+  { "id": "c11", "say": "One problem down. Then his stomach makes a noise like a *door*.", "claims": [], "pause": 0.35 },
+  { "id": "f1", "say": "It's noon, and Dave is *starving*. The nearest snack machine is forty thousand *years* away.", "claims": [], "joke": true },
+  { "id": "f2", "say": "But look! A wild *carrot*! White flowers. Feathery leaves. Dave is a *genius*.", "claims": [] },
+  { "id": "f3", "say": "Dave is not a genius. Wild carrot is often confused with poison *hemlock*. Every part of hemlock is *toxic*, and mixing them up can *kill* you.", "claims": [ "hemlock", "hemlock2", "hemlock3"
+   ] },
+  { "id": "f4", "say": "Then, one second before the first bite, Dave *sneezes*. The plant lands in the river. It is the smartest thing he does all *day*.", "claims": [], "joke": true },
+  { "id": "f5", "say": "He spends the next three hours trying to get it *back*.", "claims": [], "joke": true },
+  { "id": "f6", "say": "So what did people really *eat*? They gathered plants they *knew*. They fished. They hunted. And sometimes, they ate what somebody else left *behind*.", "claims": [ "food"
+   ] },
+  { "id": "f7", "say": "Because inside a big bone there is *marrow*, and marrow is full of *fat*. Lions and wolves could leave it there. People had *rocks*.", "claims": [ "marrow"
+   ] },
+  { "id": "f8", "say": "Cracking bones with stones goes back almost two million *years*. It's one of the oldest *recipes* in the world.", "claims": [ "marrow2"
+   ] },
+  { "id": "f9", "say": "Dave hits the bone. Dave hits his *thumb*. Dave hits the *bone*. Lunch is *served*!", "claims": [] },
+  { "id": "f10", "say": "He says it tastes like *butter*, out of a shoe. But he's full, and he feels like a real *hunter*. That is a very dangerous *feeling*.", "claims": [], "pause": 0.35 },
+  { "id": "m1", "say": "Because over the hill comes a woolly *mammoth*. A big male here stood about three metres *tall*, and could weigh six *tonnes*.", "claims": [ "mam1", "mam2"
+   ] },
+  { "id": "m2", "say": "Dave weighs seventy *kilos*. Most of that is *confidence*.", "claims": [], "joke": true },
+  { "id": "m3", "say": "People really did *hunt* mammoths. Probably not *alone*. And definitely not with a *spoon*.", "claims": [ "mam3"
+   ] },
+  { "id": "m4", "say": "Dave has a *spoon*.", "claims": [], "pause": 0.4 },
+  { "id": "m5", "say": "He makes himself look *big*. The mammoth looks at him. Mammoths had long, curved *tusks*, and used them for moving things, finding food, and *fighting*.", "claims": [ "tusk"
+   ] },
+  { "id": "m6", "say": "Dave is a *thing*. The mammoth *moves* him.", "claims": [] },
+  { "id": "m7", "say": "The good news: he lands somewhere *soft*. The bad news: he's *behind* the mammoth.", "claims": [] },
+  { "id": "m8", "say": "To be fair, mammoths really were *useful*. People used their bones and tusks for tools, for art, and even for *houses*. More than *seventy* mammoth-bone houses have been found.", "claims": [ "mam3", "house"
+   ] },
+  { "id": "m9", "say": "So Dave tries to borrow a *leg*. The mammoth is still *using* it.", "claims": [] },
+  { "id": "m10", "say": "Dave runs until the sun goes *down*. And then it gets *properly* cold. He needs a *bedroom*.", "claims": [], "pause": 0.35 },
+  { "id": "k1", "say": "Page two of the notes says: cavemen live in *caves*.", "claims": [], "joke": true },
+  { "id": "k2", "say": "Mostly, they *didn't*. Some prehistoric people lived in caves. Most of them did *not*. It's a bit like calling us *car park* people.", "claims": [ "cave"
+   ] },
+  { "id": "k3", "say": "And here's the trouble with a nice, dry *cave*. You are not the only one who *likes* it.", "claims": [] },
+  { "id": "k4", "say": "This is a cave *bear*. A big male could weigh six hundred *kilos*. Cave bears often used caves to sleep through the *winter*.", "claims": [ "bear1", "bear2"
+   ] },
+  { "id": "k5", "say": "Now the *good* news. Experts think it ate almost nothing but *plants*. So Dave relaxes. He gives it a little *pat*.", "claims": [ "bear3"
+   ] },
+  { "id": "k6", "say": "It turns out you can be a *vegetarian*, and still be in a terrible *mood*.", "claims": [] },
+  { "id": "k7", "say": "Next cave. It's dark. It's quiet. There are *bones* all over the floor. Dave thinks: free *furniture*!", "claims": [] },
+  { "id": "k8", "say": "It isn't furniture. It's *leftovers*. These are cave *hyenas*. They were bigger than the spotted hyenas alive today, and they probably lived in *groups*.", "claims": [ "hy1", "hy2"
+   ] },
+  { "id": "k9", "say": "They also cracked bones, to get the *marrow*. Yes. That's Dave's *lunch*. But they did it with their *teeth*.", "claims": [ "hy3"
+   ] },
+  { "id": "k10", "say": "Dave leaves the cave at a new personal *best*. He also leaves a *review*. One star. Too many *teeth*.", "claims": [], "joke": true, "pause": 0.35 },
+  { "id": "i1", "say": "Now it's dark. Not city dark. *Dark* dark. If Dave wants to see tomorrow, he needs *fire*.", "claims": [] },
+  { "id": "i2", "say": "His plan is to rub two sticks *together*. And that's a *real* method. Spin wood against wood for long enough, and you can get a tiny, glowing *coal*.", "claims": [ "drill"
+   ] },
+  { "id": "i3", "say": "Dave rubs for an *hour*. He gets two blisters, and one slightly warm *stick*.", "claims": [], "joke": true },
+  { "id": "i4", "say": "There was *another* way. Somebody hit flint against a stone called *pyrite*, and made *sparks*. The oldest evidence comes from a Neanderthal site in England. It's about four hundred *thousand* years old.", "claims": [ "pyrite"
+   ] },
+  { "id": "i5", "say": "So a Neanderthal could do this, four hundred thousand years ago. Dave can't work a *toaster*.", "claims": [ "pyrite"
+   ], "joke": true },
+  { "id": "i6", "say": "He loses his temper, and throws a rock at another *rock*. And then... *spark*!", "claims": [] },
+  { "id": "i7", "say": "*Fire*! Light! Heat! Dave has never been so *proud*. He names it *Kevin*.", "claims": [] },
+  { "id": "i8", "say": "There's just one little problem with a big fire in the dark. *Everybody* can see it.", "claims": [], "pause": 0.4 },
+  { "id": "n1", "say": "First come the *wolves*. A wolf's howl can carry for *kilometres*. This one doesn't have *far* to go.", "claims": [ "howl"
+   ] },
+  { "id": "n2", "say": "Dave sees two eyes. Then *four*. Then he stops counting, because it isn't *helping*.", "claims": [], "joke": true },
+  { "id": "n3", "say": "But something *else* has seen the light. Something far more dangerous than a *wolf*. It has spears. It has a *plan*. A *good* one.", "claims": [] },
+  { "id": "n4", "say": "*People*!", "claims": [], "pause": 0.4 },
+  { "id": "n5", "say": "And this may be the biggest *secret* of the Stone Age. It wasn't big *muscles*. It was having *friends*.", "claims": [] },
+  { "id": "n6", "say": "Hunter-gatherers mostly live in groups of a few *dozen* people. And *sharing* is a very important part of how it all works.", "claims": [ "group", "share"
+   ] },
+  { "id": "n7", "say": "So they share. Dave gets hot food, a proper *coat*, and the best place by the *fire*. In return, he teaches them the *high five*.", "claims": [], "joke": true },
+  { "id": "n8", "say": "Then somebody plays a *flute*. Yes, *really*. People in Europe were already making flutes out of *bone*.", "claims": [ "flute"
+   ] },
+  { "id": "n9", "say": "Somebody else paints Dave's whole day on the *wall*. It's very *accurate*. Dave is not *happy* about it.", "claims": [] },
+  { "id": "n10", "say": "And nobody rushes to *bed*. Scientists studied three groups who live in a traditional way today. On average, they fell asleep more than three hours *after* sunset.", "claims": [ "sleep"
+   ] },
+  { "id": "n11", "say": "Dave falls asleep in *four* seconds. In the *middle* of a song.", "claims": [], "joke": true, "pause": 0.5 },
+  { "id": "e1", "say": "And then, very slowly... it gets *light*.", "claims": [] },
+  { "id": "e2", "say": "Dave is *alive*. By our count, he has lasted twenty-three hours and fifty-nine *minutes*. He has about one minute *left*.", "claims": [], "estimate": true },
+  { "id": "e3", "say": "All he has to do is *nothing*. Just sit there, Dave. Just *breathe*.", "claims": [] },
+  { "id": "e4", "say": "And then he sees it. It's small. It's round. It's *fluffy*. It's a baby *mammoth*.", "claims": [] },
+  { "id": "e5", "say": "Don't pet it, Dave. *Dave*. Do *not* pet it.", "claims": [] },
+  { "id": "e6", "say": "Because where there's a baby *mammoth*... there's a *mum*.", "claims": [], "pause": 0.6 },
+  { "id": "e7", "say": "Dave's final time: twenty-three hours, fifty-nine minutes, and fifty-*eight* seconds. Two seconds *short*.", "claims": [], "joke": true },
+  { "id": "e8", "say": "So what would really keep you *alive*? Warm, dry clothes. Food you're *sure* about. A fire. And people who don't *mind* you.", "claims": [] },
+  { "id": "e9", "say": "Dave had all *four*. For about one *night*.", "claims": [], "joke": true },
+  { "id": "e10", "say": "So... would *you* beat Dave?", "claims": [] }
+ ]
+}

@@ -11,12 +11,12 @@ export const FPS = 30;
 export function painter(tl) {
   const [W, H] = SIZE[tl.script.format]; tl.wide = W > H; const caps = captions(tl), cv = createCanvas(W, H), c = cv.getContext("2d"), sets = tl.mod.sets, accent = tl.script.accent ?? "#FFC81E", g = H > W ? 1235 : 880, S = H > W ? .64 : .5;
   return { W, H, cv, frame(T) {
-    const sh = tl.shots.findLast(x => T >= x.a) ?? tl.shots[0], t = T - sh.a, d = sh.b - sh.a, u = clamp(t / d), e = { W, H, cx: W / 2, g, t, T, u, d, tall: H > W, word: w => tl.lines.find(l => l.id === sh.line).words.find(q => q.w.toLowerCase().replace(/[^a-z0-9']/g, "") === w)?.a - sh.a };
+    const sh = tl.shots.findLast(x => T >= x.a) ?? tl.shots[0], t0 = sh.t0 ?? sh.a, t = T - t0, d = sh.b - sh.a, tc = T - sh.a, u = clamp(tc / d), e = { W, H, cx: W / 2, g, t, T, u, d, tall: H > W, word: w => tl.lines.find(l => l.id === sh.line).words.find(q => q.w.toLowerCase().replace(/[^a-z0-9']/g, "") === w)?.a - t0 };
     c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; rect(c, 0, 0, W, H, "#000");
-    const cam = sh.cam ?? {}, [z0, z1] = [].concat(cam.z ?? [1, 1.06]), z = lerp(z0, z1 ?? z0, ease(u)) * (1 + .07 * (1 - clamp(t / .16)) ** 2), sk = (cam.shake ?? 0) * (cam.fade ? 1 - clamp(t / cam.fade) : 1), fx = W / 2 + (cam.x ?? 0), fy = cam.mid ? H / 2 : g - (cam.y ?? (H > W ? 640 : 480));
+    const ds = [].concat((typeof sh.dave === "function" ? sh.dave(e) : sh.dave) ?? []), near = sh.alt % 2 === 1, spot = near ? sh.focus?.(e) ?? (ds[0] ? [ds[0].x ?? 0, (ds[0].y ?? 0) - (ds[0].s ?? S) * (ds[0].say ? 900 : 800)] : [0, H > W ? -640 : -480]) : null; let cam = sh.cam ?? {}; if (near) cam = { ...cam, z: sh.near ?? (!ds[0] && !sh.focus ? [1.08, 1.13] : ds[0]?.say ? [1.25, 1.32] : [1.4, 1.5]), x: spot[0], y: -spot[1], mid: false }; else if (sh.alt) cam = { ...cam, z: [1.12, 1.04] }; const [z0, z1] = [].concat(cam.z ?? [1, 1.06]), z = lerp(z0, z1 ?? z0, ease(u)) * (1 + .07 * (1 - clamp(tc / .16)) ** 2), sk = (cam.shake ?? 0) * (cam.fade ? 1 - clamp(tc / cam.fade) : 1), fx = W / 2 + (cam.x ?? 0), fy = cam.mid ? H / 2 : g - (cam.y ?? (H > W ? 640 : 480));
     c.save(); c.translate(W / 2 + Math.sin(T * 61) * sk, fy + Math.cos(T * 53) * sk); c.scale(z, z); if (cam.rot) c.rotate(cam.rot * Math.sin(T * 2)); c.translate(-fx, -fy);
     const set = sets[sh.set]; if (!set) throw new Error("Unknown set " + sh.set); set(c, e); c.globalAlpha = 1; sh.back?.(c, e); c.globalAlpha = 1;
-    const ds = [].concat((typeof sh.dave === "function" ? sh.dave(e) : sh.dave) ?? []), bub = [];
+    const bub = [];
     for (const o of ds) { const q = { t: T, s: S, ...o, x: W / 2 + (o.x ?? 0), y: g + (o.y ?? 0) }; dave(c, q); if (o.say) bub.push([o, q]); }
     sh.front?.(c, e); c.globalAlpha = 1;
     for (const [o, q] of bub) { const [hx, hy] = headAt(q), side = o.side ?? (hx > W * .55 ? -1 : 1); if (t >= (o.sayAt ?? .15)) bubble(c, o.say, hx + side * 150 * q.s, hy - 215 * q.s, t - (o.sayAt ?? .15), { size: o.saySize ?? (H > W ? 62 : 54), side, W }); }

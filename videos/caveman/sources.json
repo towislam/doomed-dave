@@ -1,0 +1,212 @@
+[
+ {
+  "id": "dino",
+  "claim": "Non-avian dinosaurs died out 66 million years before Homo sapiens",
+  "url": "https://en.wikipedia.org/wiki/Caveman",
+  "quote": "even though non-avian dinosaurs became extinct at the end of the Cretaceous period, 66 million years before the emergence of Homo sapiens"
+ },
+ {
+  "id": "iceage",
+  "claim": "The Last Glacial Period lasted from about 115,000 to 11,700 years ago",
+  "url": "https://en.wikipedia.org/wiki/Last_Glacial_Period",
+  "quote": "around 115,000 to 11,700 years ago"
+ },
+ {
+  "id": "steppe",
+  "claim": "The mammoth steppe was cold, dry, open grassland",
+  "url": "https://en.wikipedia.org/wiki/Mammoth_steppe",
+  "quote": "The mammoth steppe was cold and dry, and relatively featureless"
+ },
+ {
+  "id": "steppe2",
+  "claim": "Flat grassland",
+  "url": "https://en.wikipedia.org/wiki/Mammoth_steppe",
+  "quote": "the steppe is known to be flat and expansive grassland"
+ },
+ {
+  "id": "wet",
+  "claim": "Wet clothes and cold can cause hypothermia",
+  "url": "https://www.nhs.uk/conditions/hypothermia/",
+  "quote": "have wet clothes and get cold"
+ },
+ {
+  "id": "shiver",
+  "claim": "Mild hypothermia: shivering and confusion; later confusion increases",
+  "url": "https://en.wikipedia.org/wiki/Hypothermia",
+  "quote": "In mild hypothermia, there is shivering and mental confusion."
+ },
+ {
+  "id": "shiver2",
+  "claim": "Confusion grows as it gets worse",
+  "url": "https://en.wikipedia.org/wiki/Hypothermia",
+  "quote": "In moderate hypothermia, shivering stops and confusion increases."
+ },
+ {
+  "id": "scraper",
+  "claim": "Stone scrapers were used to work hides",
+  "url": "https://en.wikipedia.org/wiki/Scraper_(archaeology)",
+  "quote": "This edge is often used to soften hides or to clean meat off of the hides"
+ },
+ {
+  "id": "needle",
+  "claim": "Eyed bone needles are 45,000 to 25,000 years old",
+  "url": "https://en.wikipedia.org/wiki/Sewing_needle",
+  "quote": "archaeological sites with eyed bone needles aged between 45,000 and 25,000 years BP"
+ },
+ {
+  "id": "hemlock",
+  "claim": "Wild carrot is often confused with hemlock",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "is often confused with poison hemlock"
+ },
+ {
+  "id": "hemlock2",
+  "claim": "All parts are toxic",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "All parts of the plant are toxic"
+ },
+ {
+  "id": "hemlock3",
+  "claim": "Mix-ups can be fatal",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "Hemlock can be confused with several other species in the parsley family with potentially fatal results."
+ },
+ {
+  "id": "food",
+  "claim": "Paleolithic people gathered plants, fished, hunted and scavenged",
+  "url": "https://en.wikipedia.org/wiki/Paleolithic",
+  "quote": "subsisted by gathering plants, fishing, and hunting or scavenging wild animals"
+ },
+ {
+  "id": "marrow",
+  "claim": "Marrow was useful because of its fat; people could crack bones left by predators such as lions and wolves",
+  "url": "https://en.wikipedia.org/wiki/Bone_marrow_(food)",
+  "quote": "Marrow would have been a useful food source (largely due to its fat content) for tool-using hominids, who were able to crack open the bones of carcasses left by apex predators such as lions and wolves."
+ },
+ {
+  "id": "marrow2",
+  "claim": "Cracking bones with stones goes back almost 2 million years",
+  "url": "https://en.wikipedia.org/wiki/Bone_marrow_(food)",
+  "quote": "used for cracking open bones to get access to the marrow, and go back almost 2 million years"
+ },
+ {
+  "id": "mam1",
+  "claim": "Western European males averaged 2.99-3.31 m tall",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "with adult males estimated to be on average 2.99-3.31 m"
+ },
+ {
+  "id": "mam2",
+  "claim": "and 5.2-6.9 t",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "tall and 5.2-6.9 t"
+ },
+ {
+  "id": "mam3",
+  "claim": "People hunted mammoths and used bones and tusks for art, tools and dwellings",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "who hunted the species for food, and used its bones and tusks for making art, tools, and dwellings"
+ },
+ {
+  "id": "tusk",
+  "claim": "Tusks were for handling objects, fighting and foraging",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "it used its tusks and trunk for manipulating objects, fighting, and foraging"
+ },
+ {
+  "id": "house",
+  "claim": "More than 70 mammoth-bone dwellings",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "quote": "More than 70 such dwellings are known"
+ },
+ {
+  "id": "cave",
+  "claim": "Most prehistoric people were not cave dwellers",
+  "url": "https://en.wikipedia.org/wiki/Cave_dweller",
+  "quote": "Some prehistoric humans were cave dwellers, but most were not"
+ },
+ {
+  "id": "bear1",
+  "claim": "Cave bear males weighed 350 to 600 kg",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "The average weight for males was 350 to 600 kg"
+ },
+ {
+  "id": "bear2",
+  "claim": "Cave bears often hibernated in caves",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "frequently using them to hibernate during the winter months"
+ },
+ {
+  "id": "bear3",
+  "claim": "Cave bears are thought to have eaten almost only plants",
+  "url": "https://en.wikipedia.org/wiki/Cave_bear",
+  "quote": "cave bears are thought to have been almost entirely or exclusively herbivorous"
+ },
+ {
+  "id": "hy1",
+  "claim": "Cave hyenas were considerably larger than spotted hyenas",
+  "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+  "quote": "(though considerably larger in size)"
+ },
+ {
+  "id": "hy2",
+  "claim": "Cave hyenas probably lived in groups",
+  "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+  "quote": "cave hyenas probably lived in groups"
+ },
+ {
+  "id": "hy3",
+  "claim": "Cave hyenas cracked bones for marrow",
+  "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+  "quote": "The bones of cave hyena prey were often cracked open/crushed in order to feed on the interior marrow"
+ },
+ {
+  "id": "drill",
+  "claim": "Spinning wood on wood makes a glowing coal",
+  "url": "https://en.wikipedia.org/wiki/Fire_making",
+  "quote": "eventually creating a hot, glowing coal"
+ },
+ {
+  "id": "pyrite",
+  "claim": "Fire-making evidence of about 400,000 years at a Neanderthal site in England",
+  "url": "https://en.wikipedia.org/wiki/Fire_making",
+  "quote": "The earliest evidence for fire-making dates to about 400,000 years ago at a Neanderthal site in eastern England where burnt soil was found along with fire-cracked flint handaxes and two fragments of iron pyrite, used to strike sparks with flint."
+ },
+ {
+  "id": "howl",
+  "claim": "Howls can be heard over up to 130 square km (about 6 km in every direction)",
+  "url": "https://en.wikipedia.org/wiki/Wolf",
+  "quote": "wolf howls can be heard over areas of up to 130 km"
+ },
+ {
+  "id": "group",
+  "claim": "Hunter-gatherer groups are usually a few dozen people",
+  "url": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+  "quote": "usually a tribe of only a few dozen people"
+ },
+ {
+  "id": "share",
+  "claim": "Sharing is important",
+  "url": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+  "quote": "Mutual exchange and sharing of resources are important in the economic systems of hunter-gatherer societies."
+ },
+ {
+  "id": "flute",
+  "claim": "Aurignacian flutes were made 43,000 to 35,000 years ago",
+  "url": "https://en.wikipedia.org/wiki/Paleolithic_flute",
+  "quote": "The Aurignacian flutes were created between 43,000 and 35,000 years ago."
+ },
+ {
+  "id": "flute2",
+  "claim": "Made of animal bone, found in Swabia (Germany)",
+  "url": "https://en.wikipedia.org/wiki/Paleolithic_flute",
+  "quote": "Aurignacian flute made from an animal bone, 43,000 to 39,000 years old"
+ },
+ {
+  "id": "sleep",
+  "claim": "Three pre-industrial societies fell asleep on average 3.3 hours after sunset",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4720388/",
+  "quote": "None of these groups began sleep near sunset, onset occurring, on average, 3.3-h after sunset."
+ }
+]

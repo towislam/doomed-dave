@@ -1,0 +1,129 @@
+{
+ "title": "Dave Tried to Hunt a Mammoth With a Spoon",
+ "format": "clip",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "one day as a caveman in the ice age",
+ "accent": "#FF9A3D",
+ "music": {
+  "seed": 72,
+  "bpm": 104,
+  "root": 43,
+  "mood": "silly"
+ },
+ "autoCut": 3.3,
+ "screen": [
+  "a countdown clock",
+  "Dave thrown by a cartoon mammoth",
+  "Dave patting a cave bear"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "h3",
+   "on": "fourteen",
+   "v": 50400
+  },
+  {
+   "line": "m6",
+   "on": "moves",
+   "v": 21600,
+   "hit": true
+  },
+  {
+   "line": "k6",
+   "on": "mood",
+   "v": 5400,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "say": "You are standing on a *frozen* plain, forty thousand years ago. And something has just *smelled* you.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h3",
+   "say": "Our best *guess*? A normal modern person, with no help, gets about *fourteen* hours.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "h4",
+   "say": "And this is *Dave*. Dave is not a normal modern person. Dave has a *plan*.",
+   "claims": []
+  },
+  {
+   "id": "m1",
+   "say": "Because over the hill comes a woolly *mammoth*. A big male here stood about three metres *tall*, and could weigh six *tonnes*.",
+   "claims": [
+    "mam1",
+    "mam2"
+   ]
+  },
+  {
+   "id": "m2",
+   "say": "Dave weighs seventy *kilos*. Most of that is *confidence*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "m3",
+   "say": "People really did *hunt* mammoths. Probably not *alone*. And definitely not with a *spoon*.",
+   "claims": [
+    "mam3"
+   ]
+  },
+  {
+   "id": "m4",
+   "say": "Dave has a *spoon*.",
+   "claims": []
+  },
+  {
+   "id": "m5",
+   "say": "He makes himself look *big*. The mammoth looks at him. Mammoths had long, curved *tusks*, and used them for moving things, finding food, and *fighting*.",
+   "claims": [
+    "tusk"
+   ]
+  },
+  {
+   "id": "m6",
+   "say": "Dave is a *thing*. The mammoth *moves* him.",
+   "claims": []
+  },
+  {
+   "id": "m7",
+   "say": "The good news: he lands somewhere *soft*. The bad news: he's *behind* the mammoth.",
+   "claims": []
+  },
+  {
+   "id": "k4",
+   "say": "This is a cave *bear*. A big male could weigh six hundred *kilos*. Cave bears often used caves to sleep through the *winter*.",
+   "claims": [
+    "bear1",
+    "bear2"
+   ]
+  },
+  {
+   "id": "k5",
+   "say": "Now the *good* news. Experts think it ate almost nothing but *plants*. So Dave relaxes. He gives it a little *pat*.",
+   "claims": [
+    "bear3"
+   ]
+  },
+  {
+   "id": "k6",
+   "say": "It turns out you can be a *vegetarian*, and still be in a terrible *mood*.",
+   "claims": []
+  },
+  {
+   "id": "out",
+   "say": "That's only *half* of Dave's day. The whole thing is on *YouTube*. Would *you* have patted the bear?",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}
