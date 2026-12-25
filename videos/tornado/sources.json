@@ -1,0 +1,44 @@
+[
+ {
+  "id": "blender",
+  "claim": "A tornado is like a blender full of bricks, glass and furniture",
+  "url": "https://www.spc.noaa.gov/faq/tornado/",
+  "quote": "a giant blender full of millions of small and large projectiles"
+ },
+ {
+  "id": "ten",
+  "claim": "Most tornadoes last less than 10 minutes",
+  "url": "https://www.spc.noaa.gov/faq/tornado/",
+  "quote": "Most tornadoes last less than 10 minutes"
+ },
+ {
+  "id": "wind",
+  "claim": "The highest measured tornado wind was over 300 mph",
+  "url": "https://en.wikipedia.org/wiki/1999_Bridge_Creek%E2%80%93Moore_tornado",
+  "quote": "321 mph"
+ },
+ {
+  "id": "bridge",
+  "claim": "Wind may speed up under a bridge, and it is a deadly shelter",
+  "url": "https://www.weather.gov/oun/safety-overpass",
+  "quote": "might cause an increase in the wind speed under the bridge"
+ },
+ {
+  "id": "calm",
+  "claim": "There is evidence that many tornadoes have a calm centre",
+  "url": "https://en.wikipedia.org/wiki/Tornado",
+  "quote": "most tornadoes have a clear, calm center"
+ },
+ {
+  "id": "basement",
+  "claim": "A basement is a safe place to go",
+  "url": "https://www.weather.gov/safety/tornado-during",
+  "quote": "go to your basement, safe room, or an interior room"
+ },
+ {
+  "id": "bridge2",
+  "claim": "Bridges are deadly places to shelter from a tornado",
+  "url": "https://www.spc.noaa.gov/faq/tornado/",
+  "quote": "Overpasses offer no extra protection and have proved to be deadly"
+ }
+]

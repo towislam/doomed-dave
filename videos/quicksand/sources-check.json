@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-25",
+ "sources": "4648389cb342fb5f",
+ "results": {
+  "move": "found",
+  "dense": "found",
+  "stop": "found",
+  "car": "found",
+  "tide": "found",
+  "wriggle": "found",
+  "lie": "found"
+ }
+}

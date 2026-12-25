@@ -1,0 +1,44 @@
+[
+ {
+  "id": "move",
+  "claim": "Moving makes a trapped body sink",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "causes a trapped body to sink when it starts to move"
+ },
+ {
+  "id": "dense",
+  "claim": "Quicksand is about 2 g/ml, people about 1 g/ml",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "Quicksand has a density of about 2 grams per milliliter"
+ },
+ {
+  "id": "stop",
+  "claim": "You sink to about your waist and no further",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "You would descend about up to your waist, but you'd go no further"
+ },
+ {
+  "id": "car",
+  "claim": "Pulling a foot out at 1 cm per second takes the force to lift a car",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "the equivalent of that required to lift a medium-size car"
+ },
+ {
+  "id": "tide",
+  "claim": "The real danger is the tide coming in",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "When the high tide comes in, you could drown"
+ },
+ {
+  "id": "wriggle",
+  "claim": "Wriggle your legs so water gets in",
+  "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape",
+  "quote": "The way to do it is to wriggle your legs around"
+ },
+ {
+  "id": "lie",
+  "claim": "Turn onto your back to float",
+  "url": "https://en.wikipedia.org/wiki/Quicksand",
+  "quote": "float in the supine position"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "date",
+  "claim": "Vesuvius erupted in 79 AD",
+  "url": "https://en.wikipedia.org/wiki/Pompeii",
+  "quote": "in the eruption of Mount Vesuvius in 79 AD"
+ },
+ {
+  "id": "eighteen",
+  "claim": "The first phase lasted about 18 hours; we use it as the time to escape",
+  "url": "https://en.wikipedia.org/wiki/Pompeii",
+  "quote": "lasting about 18 hours, allowing most inhabitants to escape"
+ },
+ {
+  "id": "stones",
+  "claim": "The falling pumice was survivable and people who left had a chance",
+  "url": "https://www.bbc.co.uk/history/ancient/romans/pompeii_portents_01.shtml",
+  "quote": "was not necessarily lethal"
+ },
+ {
+  "id": "pillow",
+  "claim": "People near Vesuvius tied pillows on their heads (Pliny the Younger, about Stabiae)",
+  "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+  "quote": "having pillows tied upon their heads with napkins"
+ },
+ {
+  "id": "deep",
+  "claim": "About 3 metres of pumice fell",
+  "url": "https://www.bbc.co.uk/history/ancient/romans/pompeii_portents_01.shtml",
+  "quote": "the fall of 3m (10ft) of pumice"
+ },
+ {
+  "id": "roofs",
+  "claim": "The weight made roofs collapse",
+  "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+  "quote": "causing roofs to collapse"
+ },
+ {
+  "id": "speed",
+  "claim": "These hot flows can go faster than 200 mph",
+  "url": "https://www.nps.gov/articles/000/pyroclastic-flows-and-ignimbrites-and-pyroclastic-surges.htm",
+  "quote": "travelling at speeds more than 200 miles per hour"
+ },
+ {
+  "id": "surge",
+  "claim": "Hot surges reached Pompeii after the stones",
+  "url": "https://www.bbc.co.uk/history/ancient/romans/pompeii_portents_01.shtml",
+  "quote": "Subsequent waves reached Pompeii"
+ },
+ {
+  "id": "heat",
+  "claim": "The flows were at least 250 °C",
+  "url": "https://en.wikipedia.org/wiki/Pompeii",
+  "quote": "at least 250 °C (480 °F) hot pyroclastic flows"
+ },
+ {
+  "id": "early",
+  "claim": "People who fled at once, without their things, had a chance",
+  "url": "https://www.bbc.co.uk/history/ancient/romans/pompeii_portents_01.shtml",
+  "quote": "Those who fled at once, unburdened by possessions, had a chance of survival"
+ }
+]

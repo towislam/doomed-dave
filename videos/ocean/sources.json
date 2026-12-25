@@ -1,0 +1,38 @@
+[
+ {
+  "id": "depth",
+  "claim": "Challenger Deep is almost 11 km deep",
+  "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+  "quote": "around 10,935 metres"
+ },
+ {
+  "id": "temp",
+  "claim": "Water there is just above freezing, 1 to 4 °C",
+  "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+  "quote": "water in Challenger Deep is only just above freezing"
+ },
+ {
+  "id": "dark",
+  "claim": "There is no sunlight at that depth",
+  "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+  "quote": "a place of complete darkness"
+ },
+ {
+  "id": "pressure",
+  "claim": "Pressure is over 1,000 times sea level",
+  "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+  "quote": "over 1,000 times the standard pressure at sea level"
+ },
+ {
+  "id": "lungs",
+  "claim": "Air in the lungs is squeezed smaller as you go down",
+  "url": "https://en.wikipedia.org/wiki/Barotrauma",
+  "quote": "is compressed during the descent"
+ },
+ {
+  "id": "fish",
+  "claim": "The deepest fish filmed was at 8,336 m, over 2 km above the deepest point",
+  "url": "https://www.uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+  "quote": "at a depth of 8,336m"
+ }
+]

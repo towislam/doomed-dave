@@ -1,0 +1,50 @@
+[
+ {
+  "id": "thin",
+  "claim": "Mars air pressure is about 0.6% of Earth's",
+  "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Mars",
+  "quote": "about 0.6% of the Earth's value"
+ },
+ {
+  "id": "boil",
+  "claim": "At such low pressure, body-temperature water such as saliva boils",
+  "url": "https://en.wikipedia.org/wiki/Armstrong_limit",
+  "quote": "exposed body fluids such as saliva"
+ },
+ {
+  "id": "fourteen",
+  "claim": "A man in a near-vacuum accident stayed awake about 14 seconds; we use it as our estimate",
+  "url": "https://en.wikipedia.org/wiki/Space_exposure",
+  "quote": "remained conscious for about 14 seconds"
+ },
+ {
+  "id": "breath",
+  "claim": "Holding your breath in a vacuum can damage the lungs",
+  "url": "https://imagine.gsfc.nasa.gov/ask_astro/space_travel.html",
+  "quote": "Holding your breath is likely to damage your lungs"
+ },
+ {
+  "id": "swell",
+  "claim": "The body can swell to twice its size",
+  "url": "https://en.wikipedia.org/wiki/Space_exposure",
+  "quote": "up to twice its normal size"
+ },
+ {
+  "id": "nopop",
+  "claim": "Tissue is stretchy enough not to burst",
+  "url": "https://en.wikipedia.org/wiki/Space_exposure",
+  "quote": "elastic and porous enough to prevent rupture"
+ },
+ {
+  "id": "warm",
+  "claim": "A summer day near the Mars equator can reach 20 °C",
+  "url": "https://www.space.com/16907-what-is-the-temperature-of-mars.html",
+  "quote": "may get up to 70 degrees F (20 degrees C) near the equator"
+ },
+ {
+  "id": "test",
+  "claim": "In a NASA suit test, a man felt saliva bubble, passed out and recovered",
+  "url": "https://en.wikipedia.org/wiki/Space_exposure",
+  "quote": "I could feel the saliva on my tongue starting to bubble"
+ }
+]

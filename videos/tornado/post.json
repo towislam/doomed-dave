@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "You're Inside a Tornado. Now What?",
+  "description": "An umbrella, a bridge and a sofa: three things that did not help Dave.\n\nIn real life, follow your local warnings and get to a basement or an inside room. The survival time is our estimate. Sources are below.",
+  "hashtags": [
+   "#Shorts",
+   "#tornado",
+   "#weather"
+  ],
+  "tags": [
+   "inside a tornado",
+   "tornado facts",
+   "extreme weather",
+   "eye of a tornado",
+   "survival",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Somewhere out there, a fridge has Dave's name on it.\n\nWhat's the worst weather you've ever been caught in?",
+  "hashtags": [
+   "#tornado",
+   "#extremeweather",
+   "#weatherfacts",
+   "#stickman"
+  ]
+ },
+ "tiktok": {
+  "caption": "Wait for the fridge. Did you know hiding under a bridge is a terrible idea in a tornado?",
+  "hashtags": [
+   "#tornado",
+   "#weathertok",
+   "#didyouknow",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave took an umbrella into a tornado. The umbrella left first.\n\nDo you have a safe place at home for bad storms?",
+  "hashtags": [
+   "#tornado",
+   "#weather",
+   "#storm"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "note": "Every asset used in the videos. The gate rejects any file in assets/ that is not listed here.",
+ "files": {
+  "assets/fonts/LuckiestGuy-Regular.ttf": {
+   "name": "Luckiest Guy",
+   "licence": "Apache 2.0",
+   "source": "https://github.com/google/fonts/tree/main/apache/luckiestguy",
+   "checked": "2026-12-25"
+  },
+  "assets/fonts/LuckiestGuy-LICENSE.txt": {
+   "name": "Licence text",
+   "licence": "Apache 2.0",
+   "source": "same folder",
+   "checked": "2026-12-25"
+  }
+ },
+ "made_here": {
+  "drawings": "All drawn by code in this repository",
+  "sounds": "All sound effects made by src/sound.mjs",
+  "music": "All music made by src/sound.mjs",
+  "voice": "ElevenLabs, voice Callum, Creator plan with commercial licence"
+ },
+ "tools": {
+  "@napi-rs/canvas": "MIT",
+  "@huggingface/transformers": "Apache 2.0",
+  "Whisper base.en model (OpenAI), checking only": "MIT",
+  "FFmpeg": "LGPL/GPL, used as a separate program"
+ },
+ "not_used": {
+  "Remotion": "Has its own company licence, so it was not used"
+ }
+}

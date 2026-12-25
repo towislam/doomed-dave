@@ -1,0 +1,22 @@
+{
+  "title": "You're Inside a Tornado. Now What?",
+  "format": "short", "topic": "inside a tornado", "accent": "#A6F04B",
+  "music": { "seed": 21, "bpm": 124, "root": 45, "mood": "sneaky" }, "screen": ["Dave sitting on a flying sofa", "a fridge flying past"], "daveSurvives": false,
+  "clock": [
+    { "line": "clock", "on": "ten", "v": 600 }, { "line": "clock", "on": "you", "v": 60, "hit": true },
+    { "line": "bridge", "on": "worst", "v": 34, "hit": true },
+    { "line": "calm", "on": "calm", "v": 42, "gain": true },
+    { "line": "wall", "on": "now", "v": 9, "hit": true }, { "line": "end", "on": "fridge", "v": 0 }
+  ],
+  "lines": [
+    { "id": "hook", "say": "You are *inside* a tornado. And that is somebody's *fridge*.", "claims": ["blender"] },
+    { "id": "clock", "say": "Most tornadoes last less than *ten* minutes. We'd give *you* one minute.", "claims": ["ten"], "estimate": true },
+    { "id": "plan", "say": "Dave has a *plan*. Dave has an *umbrella*.", "claims": [] },
+    { "id": "gone", "say": "Dave *had* an umbrella. The strongest tornado winds ever measured passed *three hundred* miles an hour.", "claims": ["wind"] },
+    { "id": "bridge", "say": "So he hides under a *bridge*. One of the *worst* places to be. The gap might even make the wind *faster*.", "claims": ["bridge", "bridge2"] },
+    { "id": "debris", "say": "And it isn't only wind. It's a giant *blender*, full of bricks, glass and *furniture*.", "claims": ["blender"] },
+    { "id": "calm", "say": "But right in the *middle*, it may be... *calm*.", "claims": ["calm"] },
+    { "id": "wall", "say": "Lovely. The other *side* arrives... *now*.", "claims": ["calm"] },
+    { "id": "end", "say": "What really helps is a *basement*. Dave finds one! Sadly, so does the *fridge*.", "claims": ["basement"] }
+  ]
+}

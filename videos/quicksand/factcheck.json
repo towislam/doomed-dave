@@ -1,0 +1,33 @@
+{
+ "script": "9d3fa419064ac532",
+ "pass": false,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [
+  {
+   "line": "clock",
+   "problem": "This is a survival time ('about two minutes left'). It is not marked as an estimate or a joke, and no evidence supports it. It also reads as a claim about how long films give a victim.",
+   "fix": "Mark the line as a joke and make that clear in the wording: \"It's quicksand. In films, that's about two minutes left. Films are wrong.\""
+  },
+  {
+   "line": "stuck",
+   "problem": "The line says more than the evidence does. The source gives an estimate of the force needed to pull a foot out at 1 cm per second, equal to lifting a medium-size car. The line drops the speed, the 'medium-size' and the 'estimate', so it sounds like a flat fact.",
+   "fix": "So he's safe! And completely stuck. Researchers estimate that pulling out a foot at a centimetre a second takes about the force to lift a medium-sized car."
+  },
+  {
+   "line": "youtube",
+   "problem": "The description says 'Sources are below', but no sources or links appear in the description. This promises something the post does not deliver.",
+   "fix": "Add the source links, for example: \"Sources: National Geographic, 'Quicksand science: why it traps and how to escape'; Wikipedia, 'Quicksand'.\" Otherwise remove 'Sources are below'."
+  }
+ ],
+ "notes": [
+  "Title: 'Won't Kill You' is absolute. Wikipedia also lists exposure, dehydration, hypothermia and animals as risks for a trapped person. The video does make clear that the tide is the danger, so this is a note, not a failure. 'Quicksand Won't Drown You. This Will.' would be safer.",
+  "Line 'tide': 'The sand was never the killer' is a little stronger than the source, which says you 'could drown' when the high tide comes in. Consider 'The sand was never the problem. The tide is.' The 'That is. The tide.' rhythm is fine as a spoken beat.",
+  "Line 'trick': the wriggle and lie-back advice is supported by the sources, and the NatGeo source says to do it slowly. Consider a short 'and shout for help' or a caption saying this is a cartoon, not a safety guide. The lie-back advice comes from Wikipedia, not the NatGeo article.",
+  "Line 'hook': 'the more you kick, the deeper you go' is acceptable because the source says movement makes you sink faster. The next lines correct the idea that you go under completely.",
+  "The 'stops' line is supported: about 2 g/ml against about 1 g/ml is fairly called 'twice as dense', and you stop around the waist.",
+  "aiLabel is false for YouTube but true for the other three apps. Check this is intended, as YouTube also has its own disclosure setting for synthetic content.",
+  "TikTok caption: the 'we all thought quicksand would be a bigger problem as adults' meme is fine as a joke and does not misstate any fact.",
+  "The 'end' line and the Facebook caption agree (ten minutes against nine), and both are clearly cartoon jokes. Spelling and grammar are fine, with British spelling used correctly."
+ ]
+}

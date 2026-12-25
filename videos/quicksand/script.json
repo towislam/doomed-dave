@@ -1,0 +1,20 @@
+{
+  "title": "Quicksand Won't Swallow You. This Might.",
+  "format": "short", "topic": "stuck in quicksand", "accent": "#FFE14A",
+  "music": { "seed": 33, "bpm": 92, "root": 42, "mood": "sneaky" }, "daveSurvives": false,
+  "clock": [
+    { "line": "clock", "on": "two", "v": 120 }, { "line": "plan", "on": "jump", "v": 70, "hit": true },
+    { "line": "stops", "on": "stops", "v": 600, "gain": true }, { "line": "stuck", "v": 560 },
+    { "line": "tide", "on": "that", "v": 540, "rate": 8 }, { "line": "trick", "v": 420 }, { "line": "end", "v": 200 }, { "line": "end", "on": "nine", "v": 0, "hit": true, "label": "TIDE!" }
+  ],
+  "lines": [
+    { "id": "hook", "say": "You're *sinking*. And the more you *kick*, the deeper you go.", "claims": ["move"] },
+    { "id": "clock", "joke": true, "say": "It's *quicksand*. In films, that means about *two* minutes left. Films are *wrong*.", "claims": [] },
+    { "id": "plan", "say": "Dave has a *plan*. He's going to *jump*. Really hard.", "claims": [] },
+    { "id": "stops", "say": "And then he... *stops*. You *can't* sink all the way. Quicksand is twice as *dense* as you are.", "claims": ["dense", "stop"] },
+    { "id": "stuck", "say": "So he's *safe*! And completely *stuck*. Pulling a foot out, even slowly, could take about the force to lift a *car*.", "claims": ["car"] },
+    { "id": "tide", "say": "The sand isn't the real *danger*. *That* is. The *tide*.", "claims": ["tide"] },
+    { "id": "trick", "say": "The trick is to *wriggle* your legs slowly, so water gets in, and *lie back*.", "claims": ["wriggle", "lie"] },
+    { "id": "end", "say": "It works! Dave got free in *ten* minutes. The tide took *nine*.", "claims": [], "joke": true }
+  ]
+}

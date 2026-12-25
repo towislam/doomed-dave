@@ -60,6 +60,6 @@ export function clockText(s) {
   s = Math.max(0, s);
   if (s >= 86400 * 2) return `${Math.floor(s / 86400)} DAYS`;
   if (s >= 3600) return `${Math.floor(s / 3600)}:${String(Math.floor(s % 3600 / 60)).padStart(2, "0")}H`;
-  if (s >= 10) return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  if (s >= 10) s = Math.ceil(s - .001); if (s >= 10) return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
   return s.toFixed(1);
 }

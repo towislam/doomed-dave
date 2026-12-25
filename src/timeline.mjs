@@ -11,7 +11,7 @@ export function loadScript(id) { const s = readJson(`videos/${id}/script.json`);
 export const modelFor = s => MODELS[s.voice ?? (s.format === "short" ? "short" : "long")];
 export function voiceCost(s) { const m = modelFor(s); return s.lines.reduce((n, l) => n + (cached(spoken(l.say), m) ? 0 : cost(spoken(l.say), m)), 0); }
 export async function timeline(id, { budget = 0, only } = {}) {
-  const s = loadScript(id), model = modelFor(s), lines = only ? s.lines.slice(0, only) : s.lines, tempo = s.tempo ?? (s.format === "long" ? 1.05 : 1.13), words = [], out = []; let T = s.lead ?? .12, left = budget;
+  const s = loadScript(id), model = modelFor(s), lines = only ? s.lines.slice(0, only) : s.lines, tempo = s.tempo ?? (s.format === "long" ? 1.06 : 1.18), words = [], out = []; let T = s.lead ?? .12, left = budget;
   for (const l of lines) {
     const text = spoken(l.say), v = await speak(text, model, { budget: left, video: id }); if (v.fresh) left -= cost(text, model);
     if (v.words) v.words = v.words.map(w => ({ ...w, a: w.a / tempo, b: w.b / tempo }));

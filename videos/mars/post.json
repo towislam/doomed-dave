@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "You Forgot Your Spacesuit on Mars",
+  "description": "On a summer's day near the equator, Mars can reach twenty degrees. Dave went outside to enjoy it.\n\nFourteen seconds is our estimate, based on a real suit test. Sources are below.",
+  "hashtags": [
+   "#Shorts",
+   "#mars",
+   "#space"
+  ],
+  "tags": [
+   "mars without a spacesuit",
+   "mars",
+   "space facts",
+   "survival",
+   "nasa",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Mars checklist: sunglasses, ice cream, spacesu... oh.\n\nWhat's the one thing you always forget to pack?",
+  "hashtags": [
+   "#mars",
+   "#spacefacts",
+   "#astronomy",
+   "#funnyanimation"
+  ]
+ },
+ "tiktok": {
+  "caption": "Dave's plan for Mars is holding his breath. Rate this plan from 1 to 10.",
+  "hashtags": [
+   "#mars",
+   "#space",
+   "#spacetok",
+   "#learnontiktok"
+  ]
+ },
+ "facebook": {
+  "caption": "Your spit would start to boil before you even found your keys.\n\nIf the trip to Mars was free, would you go?",
+  "hashtags": [
+   "#mars",
+   "#space",
+   "#science"
+  ]
+ }
+}

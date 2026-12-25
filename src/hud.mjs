@@ -1,6 +1,7 @@
 // Things drawn on top of the scene: survival clock, big captions, speech bubbles.
 import { INK, WHITE, RED, CREAM, YELLOW, TAU, clamp, ease, back, at, oval, shape, text, measure, clockText, box, line } from "./art.mjs";
 import { clockAt } from "./timeline.mjs";
+const gap = s => s >= 5400 ? Math.round(s / 3600) + " H" : s >= 100 ? Math.round(s / 60) + " MIN" : Math.max(1, Math.round(s)) + " S";
 export function clockLayout(W, H) { return H > W ? { x: W / 2, y: 252, r: 118 } : { x: 178, y: 172, r: 112 }; }
 export function drawClock(c, tl, T, W, H) {
   const v = clockAt(tl, T), { x, y, r } = clockLayout(W, H), max = Math.max(...tl.clock.map(k => k.v), 1), frac = f => clamp(tl.script.clockScale === "log" ? Math.log(1 + f) / Math.log(1 + max) : f / max);
@@ -16,8 +17,8 @@ export function drawClock(c, tl, T, W, H) {
     const i = tl.clock.indexOf(hit), was = i ? clockAt(tl, hit.t - .001) : max, f0 = frac(hit.v), f1 = Math.max(frac(was), f0 + .03), mid = -TAU / 4 + (f0 + f1) / 2 * TAU;
     c.save(); c.globalAlpha = 1 - ease((q - .9) / .4); c.translate(x + Math.cos(mid) * q * 170, y + Math.sin(mid) * q * 60 + 900 * q * q); c.rotate(q * 3 * (Math.cos(mid) > 0 ? 1 : -1));
     for (const [w, col] of [[44, INK], [18, RED]]) { c.beginPath(); c.arc(0, 0, r - 2, -TAU / 4 + f0 * TAU, -TAU / 4 + f1 * TAU); c.lineWidth = w; c.lineCap = "butt"; c.strokeStyle = col; c.stroke(); } c.restore();
-    if (hit.label) text(c, hit.label, H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: RED, max: H > W ? 300 : 280 });
-  } else if (hit?.gain && hit.label) text(c, hit.label, H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: "#5BD65B", max: 300 });
+    const lab = hit.label ?? "-" + gap(was - hit.v); if (lab) text(c, lab, H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: RED, max: H > W ? 300 : 280 });
+  } else if (hit?.gain) text(c, hit.label ?? "+" + gap(hit.v - (clockAt(tl, hit.t - .001) ?? 0)), H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: "#5BD65B", max: 300 });
 }
 export function captions(tl) { // groups of up to three short words
   const out = []; let g = null;
@@ -26,11 +27,11 @@ export function captions(tl) { // groups of up to three short words
 }
 export function drawCaption(c, caps, T, W, H, accent) {
   const g = caps.find(x => T >= x.a - .02 && T < x.end); if (!g) return;
-  const tall = H > W, y = tall ? 1440 : 1010, words = g.words.map(w => w.w.toUpperCase().replace(/[“”]/g, "").replace(/[.,;:]$/, "").replace(/’/g, "'")); let size = tall ? 112 : 84; const gap = size * .26;
+  const tall = H > W, y = tall ? 1440 : 1010, words = g.words.map(w => w.w.toUpperCase().replace(/[“”]/g, "").replace(/[.,;:…]+$/, "").replace(/’/g, "'")); let size = tall ? 112 : 84; const gap = size * .26;
   let w = words.reduce((n, x) => n + measure(c, x, size), 0) + gap * (words.length - 1); const k = Math.min(1, (tall ? 900 : 1300) / w), pop = .82 + .18 * back(clamp((T - g.a + .02) / .13));
   at(c, W / 2, y, k * pop, 0, () => { let x = -w / 2; g.words.forEach((q, i) => { const ww = measure(c, words[i], size), live = T >= q.a - .02; text(c, words[i], x, 0, size, { align: "left", lw: size * .27, fill: q.strong ? accent : live ? WHITE : "#D9D9DE" }); x += ww + gap; }); });
 }
-export function bubble(c, str, x, y, t, { size = 58, side = 1, fill = WHITE } = {}) { // x,y = tip of the tail, near Dave's head
+export function bubble(c, str, x, y, t, { size = 58, side = 1, fill = WHITE, W = 1080 } = {}) { // x,y = tip of the tail, near Dave's head
   const rows = str.toUpperCase().split("\n"), w = Math.max(...rows.map(r => measure(c, r, size))) + 70, h = rows.length * size * 1.08 + 46, k = back(clamp(t / .18));
-  at(c, x, y, k, 0, () => { const bx = side > 0 ? 30 : -30 - w, by = -h - 56; c.beginPath(); c.moveTo(0, 0); c.lineTo(side * 74, by + h - 6); c.lineTo(side * 134, by + h - 6); c.closePath(); c.fillStyle = fill; c.lineWidth = 13; c.strokeStyle = INK; c.lineJoin = "round"; c.stroke(); box(c, bx, by, w, h, 34, fill, 13); c.beginPath(); c.moveTo(6 * side, -10); c.lineTo(side * 80, by + h - 9); c.lineTo(side * 128, by + h - 9); c.closePath(); c.fill(); rows.forEach((r, i) => text(c, r, bx + w / 2, by + size * .98 + 12 + i * size * 1.08, size, { lw: 0, fill: INK })); });
+  at(c, x, y, k, 0, () => { const bx = side > 0 ? Math.min(30, W - 50 - w - x) : Math.max(-30 - w, 50 - x), by = -h - 56; c.beginPath(); c.moveTo(0, 0); c.lineTo(side * 74, by + h - 6); c.lineTo(side * 134, by + h - 6); c.closePath(); c.fillStyle = fill; c.lineWidth = 13; c.strokeStyle = INK; c.lineJoin = "round"; c.stroke(); box(c, bx, by, w, h, 34, fill, 13); c.beginPath(); c.moveTo(6 * side, -10); c.lineTo(side * 80, by + h - 9); c.lineTo(side * 128, by + h - 9); c.closePath(); c.fill(); rows.forEach((r, i) => text(c, r, bx + w / 2, by + size * .98 + 12 + i * size * 1.08, size, { lw: 0, fill: INK })); });
 }

@@ -1,0 +1,23 @@
+{
+  "title": "Could You Escape Pompeii in Time?",
+  "format": "short", "topic": "Pompeii eruption of 79 AD", "accent": "#FF8A3D",
+  "music": { "seed": 14, "bpm": 100, "root": 40, "mood": "epic" }, "clockScale": "linear", "daveSurvives": true,
+  "clock": [
+    { "line": "clock", "on": "eighteen", "v": 64800 }, { "line": "stones", "on": "end", "v": 50400 },
+    { "line": "indoors", "on": "pillow", "v": 39600, "hit": true },
+    { "line": "roof", "on": "falling", "v": 21600, "hit": true },
+    { "line": "killer", "on": "cloud", "v": 600 }, { "line": "heat", "on": "pillow", "v": 0 },
+    { "line": "answer", "on": "early", "v": 64800, "gain": true, "label": "RUN!" }
+  ],
+  "lines": [
+    { "id": "hook", "say": "You live in *Pompeii*. It's 79 AD. And that mountain just *exploded*.", "claims": ["date"] },
+    { "id": "clock", "say": "You have about *eighteen* hours. And that's the *trap*.", "claims": ["eighteen"], "estimate": true },
+    { "id": "stones", "say": "First, it rains little *stones*. Most people *probably* got away.", "claims": ["eighteen", "stones"] },
+    { "id": "indoors", "say": "Dave has a *plan*. He'll stay *home*, with a *pillow* on his head.", "claims": [] },
+    { "id": "real", "say": "The pillow is actually *real*. People nearby *did* that.", "claims": ["pillow"] },
+    { "id": "roof", "say": "But the stones pile up, about *three* metres deep. And roofs start *falling* in.", "claims": ["deep", "roofs"] },
+    { "id": "killer", "say": "Then comes the real danger. A burning *cloud* that can move at *two hundred* miles an hour.", "claims": ["speed", "surge"] },
+    { "id": "heat", "say": "At *two hundred and fifty* degrees Celsius, even a very good *pillow* won't help.", "claims": ["heat"] },
+    { "id": "answer", "say": "So leave *early*, and leave *everything*. Dave got out by *accident*. On a *donkey*.", "claims": ["early"] }
+  ]
+}

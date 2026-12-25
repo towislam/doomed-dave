@@ -1,0 +1,22 @@
+{
+  "title": "You Forgot Your Spacesuit on Mars",
+  "format": "short", "topic": "Mars without a spacesuit", "accent": "#FFD23F",
+  "music": { "seed": 8, "bpm": 112, "root": 47, "mood": "silly" }, "screen": ["Dave with sunglasses and an ice cream", "a white suit on a hanger next to Dave"], "daveSurvives": false,
+  "clock": [
+    { "line": "clock", "on": "fourteen", "v": 14, "rate": 0.25 },
+    { "line": "breath", "on": "lungs", "v": 8, "hit": true, "rate": 0.2 },
+    { "line": "swell", "on": "twice", "v": 5, "hit": true, "rate": 0.15 },
+    { "line": "warm", "v": 3 }, { "line": "test", "v": 1.4 }, { "line": "end", "v": 0 }
+  ],
+  "lines": [
+    { "id": "hook", "say": "You forgot your *spacesuit*. And now your *spit* is boiling.", "claims": ["boil", "thin"] },
+    { "id": "clock", "say": "This is *Mars*. The air pressure is less than *one* percent of ours. We'd guess you have *fourteen* seconds before you pass out.", "claims": ["thin", "fourteen"], "estimate": true },
+    { "id": "plan", "say": "Dave has a *plan*. He's going to hold his *breath*.", "claims": [] },
+    { "id": "breath", "say": "Terrible. With no air pushing back, that breath *stretches* his *lungs*.", "claims": ["breath"] },
+    { "id": "swell", "say": "Then *he* stretches. Your body can puff up to *twice* its normal size.", "claims": ["swell"] },
+    { "id": "pop", "say": "The good news? Skin is *bendy*. You won't *pop*.", "claims": ["nopop"] },
+    { "id": "warm", "say": "And you won't freeze straight away. A summer's day near the equator can hit *twenty* degrees. It's *practically* Spain.", "claims": ["warm"] },
+    { "id": "test", "say": "How do we know about the spit? A NASA suit test once went *wrong*. The man was fine, and he remembered one thing.", "claims": ["test"] },
+    { "id": "end", "say": "His *spit*. *Bubbling*. So, before you leave the house...", "claims": ["test"] }
+  ]
+}

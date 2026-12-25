@@ -19,7 +19,7 @@ export function painter(tl) {
     const ds = [].concat((typeof sh.dave === "function" ? sh.dave(e) : sh.dave) ?? []), bub = [];
     for (const o of ds) { const q = { t: T, s: S, ...o, x: W / 2 + (o.x ?? 0), y: g + (o.y ?? 0) }; dave(c, q); if (o.say) bub.push([o, q]); }
     sh.front?.(c, e); c.globalAlpha = 1;
-    for (const [o, q] of bub) { const [hx, hy] = headAt(q), side = o.side ?? (hx > W * .55 ? -1 : 1); if (t >= (o.sayAt ?? .15)) bubble(c, o.say, hx + side * 150 * q.s, hy - 215 * q.s, t - (o.sayAt ?? .15), { size: o.saySize ?? (H > W ? 62 : 54), side }); }
+    for (const [o, q] of bub) { const [hx, hy] = headAt(q), side = o.side ?? (hx > W * .55 ? -1 : 1); if (t >= (o.sayAt ?? .15)) bubble(c, o.say, hx + side * 150 * q.s, hy - 215 * q.s, t - (o.sayAt ?? .15), { size: o.saySize ?? (H > W ? 62 : 54), side, W }); }
     c.restore(); sh.over?.(c, e); c.globalAlpha = 1;
     drawClock(c, tl, T, W, H); drawCaption(c, caps, T, W, H, accent); return cv;
   } };
@@ -55,6 +55,6 @@ if (process.argv[1]?.endsWith("render.mjs")) {
   if (opt("frames") || a.includes("--sheet")) {
     const tl = await timeline(id, { budget, only }), p = painter(tl), from = +(opt("from") ?? 0), n = +(opt("count") ?? 24), times = opt("frames") ? opt("frames").split(",").map(Number) : tl.shots.slice(from, from + n).map(s => s.a + Math.min(.75 * (s.b - s.a), 1.4));
     const cols = p.H > p.W ? 6 : 4, w = p.H > p.W ? 330 : 480, h = Math.round(w * p.H / p.W), cv = createCanvas(cols * w, Math.ceil(times.length / cols) * h), c = cv.getContext("2d");
-    times.forEach((T, i) => c.drawImage(p.frame(T), i % cols * w, Math.floor(i / cols) * h, w, h)); writeFileSync(ROOT + "tmp/sheet.png", cv.toBuffer("image/png")); console.log(`${tl.end.toFixed(1)}s, ${tl.shots.length} shots, longest ${Math.max(...tl.shots.map(s => s.b - s.a)).toFixed(1)}s, credits about ${tl.used}`);
+    times.forEach((T, i) => c.drawImage(p.frame(T), i % cols * w, Math.floor(i / cols) * h, w, h)); writeFileSync(ROOT + `tmp/sheet-${id}.png`, cv.toBuffer("image/png")); console.log(`${tl.end.toFixed(1)}s, ${tl.shots.length} shots, longest ${Math.max(...tl.shots.map(s => s.b - s.a)).toFixed(1)}s, credits about ${tl.used}`);
   } else { const t0 = Date.now(), r = await render(id, { budget, only, name: opt("name") ?? id }); console.log(`${r.out.replace(ROOT, "")}: ${r.seconds.toFixed(1)}s video, made in ${((Date.now() - t0) / 1000).toFixed(0)}s, credits about ${r.tl.used}`); }
 }

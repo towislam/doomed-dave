@@ -1,0 +1,25 @@
+{
+ "script": "3223a83ea929c754",
+ "pass": false,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [
+  {
+   "line": "bridge",
+   "problem": "The line says the gap 'can make the wind even faster', which is stronger than the source. The NWS page says the narrow passage 'might cause an increase', that how far this is true 'is not known', and that it is 'at least a possibility'.",
+   "fix": "So he hides under a bridge. One of the worst places to be. The gap might even make the wind faster."
+  },
+  {
+   "line": "youtube description",
+   "problem": "The description promises 'An umbrella, a bridge and a sofa'. The script mentions an umbrella, a bridge, a fridge and a basement, and never a sofa (only 'furniture' in the debris line). This promises something the video does not show.",
+   "fix": "An umbrella, a bridge and a fridge: three things that did not help Dave."
+  }
+ ],
+ "notes": [
+  "gone: 'The strongest winds ever measured' rests on the 321 mph Doppler on Wheels reading from the 1999 Bridge Creek-Moore tornado. 'Passed three hundred' is fine. Consider 'The strongest tornado winds ever measured' to be exact.",
+  "clock: 'We'd give you one' is clearly a joke estimate, but 'one' is ambiguous. 'One minute' would be clearer.",
+  "calm: 'may be calm' matches the source. The next line ('The other side arrives... now') shows the calm is not safe, which is good.",
+  "The YouTube description says 'Sources are below'. Make sure the source links are actually in the description, since they are not in the text I was given.",
+  "aiLabel is false for YouTube and true for the other apps. Check this is intended."
+ ]
+}
