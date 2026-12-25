@@ -1,36 +1,15 @@
 {
- "script": "ca8a35a00b4fe60c",
- "pass": false,
+ "script": "ff59a4513c1e4cfc",
+ "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
- "problems": [
-  {
-   "line": "stones",
-   "problem": "'Most people walk away and live' is stated as settled fact. The Wikipedia source calls it a theory ('seems to confirm this theory') and the BBC source says it is 'impossible to tell what proportion of the inhabitants died'. The BBC only says those who fled at once 'had a chance of survival'.",
-   "fix": "First, it rains little stones. Most people probably got away."
-  },
-  {
-   "line": "youtube.description",
-   "problem": "'Most people in Pompeii had time to leave' has the same overstatement as the 'stones' line. The description also says 'Sources are below', but no sources or links are included, so it promises something that is not there.",
-   "fix": "Many people in Pompeii probably had time to leave. Dave had a pillow.\n\nThe countdown is based on how long the first part of the eruption lasted, about 18 hours. Sources:\nhttps://en.wikipedia.org/wiki/Pompeii\nhttps://www.bbc.co.uk/history/ancient/romans/pompeii_portents_01.shtml"
-  },
-  {
-   "line": "instagram.caption",
-   "problem": "'You have two minutes to leave home' does not match the video, which gives about eighteen hours. 'What do you grab?' also contradicts the video's advice to 'leave everything'. This is a misleading promise.",
-   "fix": "The pillow on the head was a real thing. The rest of Dave's plan was not.\n\nWould you have left straight away, or waited with Dave?"
-  },
-  {
-   "line": "tiktok.caption",
-   "problem": "'18 hours to leave Pompeii' gives the escape time as an exact figure. It is an estimate of how long the first phase lasted, and the video says 'about'.",
-   "fix": "About 18 hours to leave Pompeii sounds easy. Dave chose to stay in with a pillow. Do you leave or wait?"
-  }
- ],
+ "problems": [],
  "notes": [
-  "clock: the 18-hour figure comes from Wikipedia and is fine with 'about'. The BBC page suggests a shorter gap, since the eruption began in the morning or early afternoon and the first surges came around midnight. If you want to be safer, say 'about half a day or more' or 'many hours'.",
-  "killer: pyroclastic flows are very hot clouds of ash and gas, not fire. 'Burning cloud' is loose but acceptable as speech. 'Scorching' or 'red-hot' would be more accurate.",
-  "heat: 'two hundred and fifty degrees' has no unit. The source says at least 250 °C, so say 'two hundred and fifty degrees Celsius' or show °C on screen.",
-  "real: Pliny's group wore pillows while walking out into the fields at Stabiae, not while staying home. The line is true as written, but Dave's staying indoors is a joke, not a copy of what they did.",
-  "answer: 'Leave everything' follows the BBC wording ('unburdened by possessions'), but Wikipedia says many escapees managed to take valuables. It is fine as a punchy line.",
-  "The pillow joke in 'heat' is aimed at Dave and does not mock real victims. No gore, living people or medical advice found. Spelling is British and correct."
+  "The eighteen hours comes from Wikipedia. The BBC source says the eruption began in the morning and the first deadly surge came around midnight, which is shorter. The clock line is marked as an estimate, and the description says the countdown is based on the first phase, so this is acceptable.",
+  "'Most people probably got away' is hedged and matches the Wikipedia wording. Wikipedia also says this is supported by only about 1,150 bodies being found.",
+  "The three metres of pumice is the BBC figure. Wikipedia gives 4 to 6 m for all the layers combined. 'About three metres' is fine for the stone phase.",
+  "The 250 degrees Celsius figure is from a study of flows 10 km from the vent. The line makes no distance claim, so it is acceptable.",
+  "The Pliny pillow account is about Stabiae and the people with him. 'People nearby' and 'near the volcano' are loose but fair.",
+  "The Facebook caption, 'Dave beat a volcano by accident... the donkey', matches the final line of the script. Please make sure the donkey is actually shown in the video."
  ]
 }

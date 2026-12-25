@@ -34,5 +34,11 @@
   "claim": "The deepest fish filmed was at 8,336 m, over 2 km above the deepest point",
   "url": "https://www.uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
   "quote": "at a depth of 8,336m"
+ },
+ {
+  "id": "water",
+  "claim": "Water can hardly be squeezed smaller",
+  "url": "https://en.wikipedia.org/wiki/Water",
+  "quote": "can be assumed to be incompressible for most purposes"
  }
 ]

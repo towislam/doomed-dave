@@ -1,6 +1,6 @@
 {
   "title": "How Long Would You Last at the Bottom of the Ocean?",
-  "format": "short",
+  "format": "short", "tempo": 1.21,
   "topic": "bottom of the ocean without a suit",
   "accent": "#3FE0FF",
   "music": { "seed": 3, "bpm": 96, "root": 43, "mood": "sneaky" },

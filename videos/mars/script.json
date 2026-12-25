@@ -1,6 +1,6 @@
 {
   "title": "You Forgot Your Spacesuit on Mars",
-  "format": "short", "topic": "Mars without a spacesuit", "accent": "#FFD23F",
+  "format": "short", "tempo": 1.23, "topic": "Mars without a spacesuit", "accent": "#FFD23F",
   "music": { "seed": 8, "bpm": 112, "root": 47, "mood": "silly" }, "screen": ["Dave with sunglasses and an ice cream", "a white suit on a hanger next to Dave"], "daveSurvives": false,
   "clock": [
     { "line": "clock", "on": "fourteen", "v": 14, "rate": 0.25 },

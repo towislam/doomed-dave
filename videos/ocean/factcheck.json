@@ -1,28 +1,15 @@
 {
- "script": "1f9912a6ca95315b",
- "pass": false,
+ "script": "3848efb013ae154a",
+ "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
- "problems": [
-  {
-   "line": "lungs",
-   "problem": "The evidence only says that air in the lungs is compressed as you go deeper. It does not say the lungs 'fold up' or collapse, so the line is stronger than the evidence. 'Water hardly squashes' has no evidence either, and it is a technical claim rather than something every adult knows.",
-   "fix": "Water hardly squashes. Air does. So the air in your lungs gets squeezed into a tiny space. (Or add a source for water being almost incompressible and for lung collapse at depth. If the juice carton stays, treat it as an obvious cartoon comparison and keep the factual part to the squeezed air.)"
-  },
-  {
-   "line": "verdict",
-   "problem": "'Our best guess is one.' has no unit. It reads as unfinished, and a viewer can't tell it means one second. That is a clarity and grammar problem, and the estimate should be clear because it is the main answer to the title.",
-   "fix": "So it was never sixty seconds. Our best guess is about one second."
-  }
- ],
+ "problems": [],
  "notes": [
-  "clock: 'almost eleven kilometres' is fine against 10,935 m. 'Just above freezing' (1 to 4 °C) and 'pitch black' (complete darkness) match the source. 'Let's call it sixty seconds' is correctly marked as an estimate.",
-  "pressure: 'More than a thousand times' matches 'over 1,000 times' in the source.",
-  "fish: 8,336 m against about 10,935 m is roughly 2.6 km, so 'over two kilometres above him' is correct. 'Ever filmed' rests on a 2023 record, so please check no deeper fish has been filmed since before publishing. If one has, say 'the deepest fish filmed on record' or update the figure.",
-  "Instagram caption: 'He was 11 km short' is acceptable rounding in speech. 'Deepest place on Earth' is slightly looser than the source's 'deepest point in the ocean'. 'The deepest place in the ocean' would be safer on Instagram and in the YouTube description.",
-  "The YouTube description says the survival time is an estimate, which is good. The fish joke in the Facebook caption matches the video's closing line, so there is no mismatch.",
-  "aiLabel is false for YouTube but true for the other three apps. If the voice is synthetic, check whether YouTube's altered or synthetic content disclosure applies, and keep the setting consistent with the other platforms if it does.",
-  "The tags 'mariana trench' and 'challenger deep' are accurate, but the video never names either. That is not misleading, but naming the place in the script would match the tags.",
-  "No safety concerns: nothing is copyable, no real people are named or shown, and there is no gore or medical advice. Spelling is British ('kilometres') and correct."
+  "Depth: the source says about 10,935 m, so 'almost eleven kilometres' and 'about eleven kilometres of tube' are fair rounding. Instagram's '11 km short' is fine as a joke.",
+  "Fish line: 10,935 m minus 8,336 m is about 2.6 km, so 'over two kilometres above him' is correct. The source is from 2023, though. 'Deepest fish ever filmed' is a record that could be broken, so it is worth rechecking the record before publishing. A safer wording would be 'the deepest fish ever filmed, so far'.",
+  "Lungs line: the evidence shows lung air is compressed as you descend. 'Crushed, like a juice carton' is a clear analogy and not a stronger claim, so it passes. 'Squashed' would sit closer to the source if you want to be cautious.",
+  "The end line cuts off on 'because...'. I assume this is a deliberate loop back to the hook, so I did not treat it as a grammar error. If it does not loop, viewers will see an unfinished sentence.",
+  "The TikTok caption says 'your friend brought a snorkel' and the Facebook caption says 'the fish said no'. Both are cartoon jokes that match the video's tone and the script, so they do not mislead.",
+  "The YouTube description states clearly that the survival time is an estimate made for fun."
  ]
 }

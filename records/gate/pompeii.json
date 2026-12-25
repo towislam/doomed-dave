@@ -1,0 +1,20 @@
+{
+ "id": "pompeii",
+ "pass": true,
+ "checked": "2026-12-25T03:14:55.631Z",
+ "problems": [],
+ "info": {
+  "seconds": 43.5,
+  "mb": 13.8,
+  "longestShot": 3.7,
+  "averageShot": 2.2,
+  "firstSecondMovement": 72.8,
+  "loudness": -14.6,
+  "peak": -1.9,
+  "wordsHeard": 0.991,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.29
+ },
+ "video": "a383d6c1f22bc56362deaa88",
+ "text": "ff59a4513c1e4cfc"
+}

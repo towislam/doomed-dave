@@ -1,31 +1,15 @@
 {
- "script": "098e012b55c55b95",
- "pass": false,
+ "script": "58c3cbaa8731e0e0",
+ "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
- "problems": [
-  {
-   "line": "clock",
-   "problem": "\"The air is less than one percent as thick as ours\" is supported for pressure (about 0.6%). The same source gives density as 1-2% of Earth's, so \"thick\" can be read as density, and then the line overstates it.",
-   "fix": "This is Mars. The air pressure is less than one percent of ours. We'd guess you have fourteen seconds before you pass out."
-  },
-  {
-   "line": "warm",
-   "problem": "\"A summer's day here can hit twenty degrees\" leaves out that the source says this is near the equator only. The same source gives a Mars average of about minus 60 °C, so \"here\" suggests Mars is generally that warm.",
-   "fix": "And you won't freeze straight away. A summer's day near the Mars equator can hit twenty degrees. It's practically Spain."
-  },
-  {
-   "line": "youtube",
-   "problem": "The description says \"It's a lovely twenty degrees on Mars.\" That states 20 °C as a general fact about Mars. The evidence only supports it for a summer day near the equator, and the average is about minus 60 °C. It also sits oddly with the video's point that Dave is in a deadly situation.",
-   "fix": "On a summer's day near the Martian equator it can reach twenty degrees. Dave went outside to enjoy it. Fourteen seconds is our estimate, based on a real suit test."
-  }
- ],
+ "problems": [],
  "notes": [
-  "The YouTube description says \"Sources are below\" but no sources are listed in the text I was given. Make sure the links are added before publishing, or remove the sentence.",
-  "The line \"Then he stretches\" in \"swell\" is a little abrupt. It reads as a joke about the lungs stretching, but the line then switches to \"your body\". This is style only.",
-  "\"You won't pop\" is a fair paraphrase of the source (\"tissues are elastic and porous enough to prevent rupture\"). The source says the body \"may\" bloat to twice its size, and the script uses \"can\", which is fine.",
-  "The Facebook caption \"your spit would start to boil before you even found your keys\" is an obvious joke and consistent with the LeBlanc account. Likewise, \"If the trip to Mars was free\" is acceptable casual speech, though \"were\" is the strict form.",
-  "The test line does not name LeBlanc, so no real person is named. The line is well within the source: he lost consciousness, recovered, and had only an earache.",
-  "The hold-your-breath line is framed as a bad idea (\"Terrible\"), so it does not encourage copying."
+  "Line 'test': 'The man was fine' is slightly stronger than the source, which says he recovered with an earache and no permanent damage. 'The man recovered' would be more exact, but it is not a failure.",
+  "Line 'swell': 'Then he stretches. Your body can puff up...' switches from Dave to 'you' mid-line, and 'he stretches' is ambiguous after the previous line about his lungs stretching. Consider 'Then he swells. Your body can puff up to twice its normal size.'",
+  "Line 'warm': 'you won't freeze straight away' is backed only by the NASA page ('You do not freeze'), not by the temperature source listed for this line. It is fine as it stands. The 20 degrees is a summer daytime high near the equator, and the video does not claim Mars is warm in general.",
+  "Line 'breath': the source says holding your breath is 'likely to damage your lungs'. 'Stretches his lungs' is softer, and 'Terrible' makes clear it is a mistake, so nobody should copy it. Keep the visuals from making the breath-holding look like a smart trick.",
+  "Facebook caption: 'If the trip to Mars was free' should strictly be 'were free' (subjunctive). 'Before you even found your keys' is a clear joke but implies spit boils almost instantly, which fits the roughly 14-second account.",
+  "Line 'test' describes the real suit-test subject without naming or showing him, which is fine."
  ]
 }
