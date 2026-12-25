@@ -2,7 +2,7 @@
 
 A stick figure called Dave has bad plans. This folder makes his videos, checks them and can post them.
 
-**Posting is ON since 25 December 2026.** The posting job runs every 15 minutes and starts by itself when you sign in to the Mac. The daily job that makes new videos is not switched on yet.
+**Posting is ON since 25 December 2026.** The posting job runs every 15 minutes and starts by itself when you sign in to the Mac. A daily job in the Claude app makes new videos, every night at about 3 AM.
 
 Open Terminal in this folder before you use the commands below.
 
@@ -65,7 +65,7 @@ Without `--live` it only shows what it would do. Both switches are needed.
 
 For the first post, watch all four apps. If something is wrong, use the stop command.
 
-## Automatic work (prepared, not switched on)
+## Automatic work (both switched on)
 
 **Posting job, every 15 minutes.** It uses no Claude and no credits. The Mac must be on, awake and online. This writes the job file but does not start it:
 
@@ -87,7 +87,7 @@ launchctl bootout gui/$(id -u)/com.doomeddave.posting
 
 The job file is in `~/Library/LaunchAgents/`. If this folder moves, switch the job off, write the file again, copy it there and switch it on.
 
-**Creative job, once a day.** A scheduled task in the Claude app with this text: "Follow prompts/make-video.md in the Doomed Dave folder. Keep 7 days of finished videos ready." It checks the limits first and stops if they are high.
+**Creative job, every night at about 3 AM.** A scheduled task in the Claude app, called "Doomed Dave: make new videos". It follows `prompts/daily-job.md`: it checks the limits, makes only what is missing for the next 7 days, and stops before a Claude limit is reached. It never posts. The Claude app must be open and the Mac on and online. To pause it, open Scheduled in the Claude app and switch the task off.
 
 **Times (UK).** Instagram 12:00 and 19:00. Facebook 13:00 and 18:00 (on Thursday the second one is at 20:00). YouTube and TikTok 16:00 and 19:00. Long videos: Sunday 10:00 and Thursday 18:00, with a clip on Facebook. Summer time is handled.
 
