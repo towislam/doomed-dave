@@ -49,8 +49,9 @@
 - Any paid tool needs the owner's yes first.
 
 ## Build plan (starts only when the owner types START BUILDING)
-1. A 20-second sample of Dave and Callum (about 350 credits). Stop for the owner's opinion.
-2. Pilot: 5 Shorts (ocean, Mars, Pompeii, tornado, quicksand) and 1 long video (caveman), with sources, titles, descriptions and thumbnail. About 9,000-12,000 credits plus retakes. Nothing uploaded.
-3. Owner reviews the pilot. Fix what they don't like.
-4. Automation with quality gate, stop switch, Telegram alerts and clean-up; private uploads for 7 days.
-5. Go live only when the owner says so. Then Instagram, then TikTok.
+Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want to review them, and every Short is posted to YouTube, Instagram and TikTok together. Replaces the handover's private week and its YouTube-first order.
+1. Build the character, animation, voice and quality gate. Check a 20-second sample against the gate first, before spending more credits.
+2. Make the first videos: 5 Shorts (ocean, Mars, Pompeii, tornado, quicksand) and 1 long video (caveman).
+3. Connect Instagram and TikTok.
+4. A video is published only if it passes every quality check. A failed video is retried, then skipped, never posted.
+5. Stop switch, Telegram alerts and clean-up are working before the first public post.
