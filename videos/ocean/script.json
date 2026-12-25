@@ -1,6 +1,6 @@
 {
   "title": "How Long Would You Last at the Bottom of the Ocean?",
-  "format": "short", "tempo": 1.21,
+  "format": "short", "tempo": 1.21, "tail": 0.9,
   "topic": "bottom of the ocean without a suit",
   "accent": "#3FE0FF",
   "music": { "seed": 3, "bpm": 96, "root": 43, "mood": "sneaky" },
@@ -22,6 +22,6 @@
     { "id": "lungs", "say": "Water hardly squashes. *Air* does. So the air in your *lungs* gets crushed, like a juice carton.", "claims": ["water", "lungs"] },
     { "id": "verdict", "say": "So it was never sixty seconds. Our best guess is about *one* second.", "claims": [], "estimate": true },
     { "id": "fish", "say": "Dave looks for a *fish* to help. But the deepest fish ever filmed was over two kilometres *above* him.", "claims": ["fish", "depth"] },
-    { "id": "end", "say": "Even the fish think this is a *bad* idea. And nobody hears Dave scream, because...", "claims": [] }
+    { "id": "end", "say": "Even the fish think this is a *bad* idea. And *nobody* can hear Dave scream.", "claims": [] }
   ]
 }

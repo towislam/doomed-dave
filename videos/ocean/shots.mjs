@@ -44,6 +44,6 @@ export const shots = {
     { set: "column", on: "deepest", cam: { z: [1.08, 1], mid: true }, sfx: ["pop", { n: "ding", on: "filmed" }], back: (c, e) => { at(c, e.cx + 150, 820, 1.1, 0, () => fishy(c, e.T)); text(c, "8.3 KM", e.cx + 170, 970, 74); dave(c, { x: e.cx - 130, y: 1290, s: .25, pose: "up", face: "sad", t: e.T }); } },
     { set: "column", on: "above", cam: { z: [1, 1.1], mid: true }, sfx: "up", back: (c, e) => { at(c, e.cx + 150, 700, 1.1, 0, () => fishy(c, e.T)); dave(c, { x: e.cx - 130, y: 1290, s: .25, pose: "sink", face: "sad", t: e.T }); arrow(c, e.cx + 130, 1240, e.cx + 130, 1240 - 420 * ease(e.t / .5), YELLOW); text(c, "2 KM+", e.cx + 310, 1070, 96, { fill: YELLOW }); } }],
   end: [
-    { set: "column", cam: { z: [1.15, 1.35], y: 460 }, sfx: "hm", back: (c, e) => { at(c, e.cx, 860, 2.3, Math.sin(e.T * 3) * .05, () => fishy(c, e.T)); at(c, e.cx + 120, 660, 1, 0, () => { box(c, -20, -130, 330, 130, 34, WHITE, 13); text(c, "NOPE.", 145, -38, 86, { lw: 0, fill: INK }); }); } },
+    { set: "column", cam: { z: [1.15, 1.35], y: 460 }, sfx: "hm", back: (c, e) => { at(c, e.cx, 860, 2.3, Math.sin(e.T * 3) * .05, () => fishy(c, e.T)); at(c, e.cx + 10, 660, 1, 0, () => { box(c, -20, -130, 330, 130, 34, WHITE, 13); text(c, "NOPE.", 145, -38, 86, { lw: 0, fill: INK }); }); } },
     { set: "deep", on: "nobody", cam: { z: [1.25, .8], shake: 4 }, sfx: ["scream"], dave: { pose: "flail", face: "scream" }, front: (c, e) => { bubbles(c, e, e.cx, e.g - 640, { n: 12, w: 260 }); dark(c, e, clamp((e.t - .8) / 1.4) * .75); } }],
 };

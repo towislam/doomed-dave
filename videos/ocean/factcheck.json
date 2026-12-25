@@ -1,15 +1,14 @@
 {
- "script": "3848efb013ae154a",
+ "script": "f2003722fe6e139c",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "Depth: the source says about 10,935 m, so 'almost eleven kilometres' and 'about eleven kilometres of tube' are fair rounding. Instagram's '11 km short' is fine as a joke.",
-  "Fish line: 10,935 m minus 8,336 m is about 2.6 km, so 'over two kilometres above him' is correct. The source is from 2023, though. 'Deepest fish ever filmed' is a record that could be broken, so it is worth rechecking the record before publishing. A safer wording would be 'the deepest fish ever filmed, so far'.",
-  "Lungs line: the evidence shows lung air is compressed as you descend. 'Crushed, like a juice carton' is a clear analogy and not a stronger claim, so it passes. 'Squashed' would sit closer to the source if you want to be cautious.",
-  "The end line cuts off on 'because...'. I assume this is a deliberate loop back to the hook, so I did not treat it as a grammar error. If it does not loop, viewers will see an unfinished sentence.",
-  "The TikTok caption says 'your friend brought a snorkel' and the Facebook caption says 'the fish said no'. Both are cartoon jokes that match the video's tone and the script, so they do not mislead.",
-  "The YouTube description states clearly that the survival time is an estimate made for fun."
+  "The depth, temperature, darkness and pressure lines match the Royal Museums Greenwich page. 'Almost eleven kilometres' fits 10,935 m, and 'more than a thousand times' fits 'over 1,000 times'.",
+  "The fish line is accurate: 8,336 m is about 2.6 km above 10,935 m, so 'over two kilometres' holds. The source is from 2023, so check that no deeper fish has been filmed since. If one has, soften the line to 'the deepest fish filmed at the time'.",
+  "The Wikipedia page on water supports 'hardly squashes' (about 1.8% volume loss at 4 km depth). The Barotrauma page supports gas in the lungs being compressed as you descend. 'Crushed, like a juice carton' is an acceptable simile.",
+  "The 60-second clock and the 'about one second' verdict are both clearly marked as guesses ('Let's call it', 'Our best guess').",
+  "'The bottom of the ocean' in the title and hook is taken to mean Challenger Deep, which the video's depth and pressure figures match. The Instagram line 'He was 11 km short' is consistent with the tube joke."
  ]
 }

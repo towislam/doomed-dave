@@ -1,10 +1,10 @@
 {
  "id": "ocean",
  "pass": true,
- "checked": "2026-12-25T03:14:00.493Z",
+ "checked": "2026-12-25T12:24:21.765Z",
  "problems": [],
  "info": {
-  "seconds": 44.6,
+  "seconds": 44.4,
   "mb": 10.6,
   "longestShot": 3.4,
   "averageShot": 1.9,
@@ -15,6 +15,6 @@
   "captionOffset": 0.1,
   "captionOffset95": 0.29
  },
- "video": "8c5b868728932ee6cba0b326",
- "text": "3848efb013ae154a"
+ "video": "19dcfcfc427aa339f0a28d72",
+ "text": "f2003722fe6e139c"
 }
