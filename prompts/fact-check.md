@@ -12,6 +12,8 @@ Fail the script if:
 
 Known and correct, do not mention: the YouTube AI label is off on purpose (its rules exempt clearly animated videos), and "shown_on_screen" lists things the pictures show. A survival countdown clock is on screen in every video.
 
+Also fail it if the last line is not a complete sentence, or if the story stops halfway, so that a viewer would think the video was cut off. An ending that only makes sense when the video starts again is not allowed.
+
 Posts leave out sources and "our estimate" notes on purpose; the video itself must still say when a time is a guess.
 
 Do not fail it for obvious cartoon jokes about Dave, or for style. Put small remarks in "notes".

@@ -17,20 +17,18 @@
    "link": "https://www.instagram.com/reel/DhW63Vtx3xx/"
   },
   "tiktok": {
-   "state": "public",
-   "when": "2026-12-25T04:28:08.358Z",
+   "state": "scheduled",
+   "when": "2026-12-25T12:44:38.462Z",
    "tries": 1,
-   "updated": "2026-12-25T04:31:27.809Z",
-   "id": "6b2ded1f9150bd720a193d54",
-   "link": "https://www.tiktok.com/@doomeddave/video/7723093683779783975"
+   "updated": "2026-12-25T12:28:40.602Z",
+   "id": "6b2e61786a8dfd2bf7c404f0"
   },
   "facebook": {
-   "state": "public",
-   "when": "2026-12-25T04:28:08.358Z",
+   "state": "scheduled",
+   "when": "2026-12-25T12:44:38.462Z",
    "tries": 1,
-   "updated": "2026-12-25T04:31:27.809Z",
-   "id": "1178732158413058",
-   "link": "https://www.facebook.com/reel/1178732158413058/"
+   "updated": "2026-12-25T12:28:51.269Z",
+   "id": "2736430426811394"
   }
  }
 }

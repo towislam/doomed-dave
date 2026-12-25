@@ -1,0 +1,24 @@
+[
+ {
+  "id": "1178732158413058",
+  "app": "facebook",
+  "state": "public",
+  "when": "2026-12-25T04:28:08.358Z",
+  "tries": 1,
+  "updated": "2026-12-25T04:31:27.809Z",
+  "link": "https://www.facebook.com/reel/1178732158413058/",
+  "foundGone": "2026-12-25T12:28:38.381Z",
+  "why": "ending stopped halfway, replaced"
+ },
+ {
+  "id": "6b2ded1f9150bd720a193d54",
+  "app": "tiktok",
+  "state": "public",
+  "when": "2026-12-25T04:28:08.358Z",
+  "tries": 1,
+  "updated": "2026-12-25T04:31:27.809Z",
+  "link": "https://www.tiktok.com/@doomeddave/video/7723093683779783975",
+  "foundGone": "2026-12-25T12:28:38.387Z",
+  "why": "ending stopped halfway, replaced"
+ }
+]

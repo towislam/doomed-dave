@@ -94,6 +94,7 @@ The job file is in `~/Library/LaunchAgents/`. If this folder moves, switch the j
 ## What it does by itself
 
 - A video is posted only if its quality check fits that exact file and text.
+- A video whose last sentence is unfinished, or whose last word is not heard, is refused.
 - A clear upload failure is tried 3 times, then skipped with a Telegram message.
 - If it is not sure whether a post went out, it never sends it again. It asks you to look.
 - Large files are deleted only after every app says the video is public. Only that video's files in `output/` are touched. If one app fails for good, the files stay.
