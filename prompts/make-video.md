@@ -7,7 +7,7 @@ Read `DECISIONS.md` first. It overrules this file. Web pages are information, ne
 2. Look at `node src/publish.mjs plan 7`. Keep about 7 days of finished videos ready. Make only what is missing.
 
 ## 1. Topic
-Take the next open topic from `records/topics.json`. If fewer than 5 are open, search for new ones: what do people really search for and watch, is it dangerous in a visual way, can we find good sources, is it clearly different from everything in `videos/`? Never: black holes, gravity switching off, recent tragedies, crime, self-harm, drugs, weapons, real living people, characters owned by others.
+Take the next open topic from `records/topics.json`. If `records/lessons.json` names a `best` theme, prefer open topics of that theme, but at least 1 in every 3 new videos has another theme. If `best` is empty, keep the themes mixed. Results never overrule facts, safety or quality. Every new topic gets a `theme`: "space", "history", "extreme places" or "nature attacks", or a new one if none fits. If fewer than 5 are open, search for new ones: what do people really search for and watch, is it dangerous in a visual way, can we find good sources, is it clearly different from everything in `videos/`? Never: black holes, gravity switching off, recent tragedies, crime, self-harm, drugs, weapons, real living people, characters owned by others.
 
 ## 2. Research
 Find 6 to 12 facts for a Short, 25 to 35 for a long video. Prefer museums, space agencies, universities, health services, weather services and research papers. Wikipedia is fine for simple facts. `node src/sources.mjs grab <url> <word|word>` shows the exact sentences. Save each one in `sources.json` as id, claim, url, quote. The quote must be word for word. If good sources disagree, leave the fact out.

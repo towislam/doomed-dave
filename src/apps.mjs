@@ -3,12 +3,12 @@ import { readFileSync, statSync, existsSync } from "node:fs";
 import { at } from "./state.mjs";
 import { write, get, undo, okJson, key, secret } from "./net.mjs";
 const J = { "content-type": "application/json; charset=UTF-8" };
-async function google() { const c = secret("client_secret.json").installed, r = await okJson(await get("https://oauth2.googleapis.com/token", { method: "POST", body: new URLSearchParams({ client_id: c.client_id, client_secret: c.client_secret, refresh_token: secret("youtube_token.json").refresh_token, grant_type: "refresh_token" }) }), "YouTube sign-in"); return { authorization: "Bearer " + r.access_token }; }
+export async function google() { const c = secret("client_secret.json").installed, r = await okJson(await get("https://oauth2.googleapis.com/token", { method: "POST", body: new URLSearchParams({ client_id: c.client_id, client_secret: c.client_secret, refresh_token: secret("youtube_token.json").refresh_token, grant_type: "refresh_token" }) }), "YouTube sign-in"); return { authorization: "Bearer " + r.access_token }; }
 const buf = () => ({ ...J, authorization: "Bearer " + key("BUFFER_API_KEY") });
-const gql = async (send, query, variables) => (await okJson(await send("https://api.buffer.com", { method: "POST", headers: buf(), body: JSON.stringify({ query, variables }) }), "Buffer")).data;
+export const gql = async (send, query, variables) => (await okJson(await send("https://api.buffer.com", { method: "POST", headers: buf(), body: JSON.stringify({ query, variables }) }), "Buffer")).data;
 let place; async function channel(service) { place ??= await (async () => { const { account } = await gql(get, "query { account { organizations { id } } }"), org = account.organizations[0].id; return { org, list: (await gql(get, "query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id service isDisconnected isLocked } }", { id: org })).channels }; })(); const c = place.list.find(c => c.service === service); if (!c || c.isDisconnected || c.isLocked) throw new Error(`Buffer: ${service} is not connected`); return { org: place.org, id: c.id }; }
 export const forgetBuffer = () => { place = undefined; };
-const FB = "https://graph.facebook.com/v27.0/";
+export const FB = "https://graph.facebook.com/v27.0/";
 // The exact content of each post, also used by the dry run. No keys in here.
 export function describe(app, v, when) {
   if (app === "youtube") return { snippet: { title: v.title, description: v.text, tags: v.tags, categoryId: "24", defaultLanguage: "en-GB", defaultAudioLanguage: "en-GB" }, status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: false, license: "youtube", embeddable: true } };

@@ -17,18 +17,48 @@
    "link": "https://www.instagram.com/reel/DhW63Vtx3xx/"
   },
   "tiktok": {
-   "state": "scheduled",
+   "state": "public",
    "when": "2026-12-25T12:44:38.462Z",
    "tries": 1,
-   "updated": "2026-12-25T12:28:40.602Z",
+   "updated": "2026-12-25T12:56:20.924Z",
    "id": "6b2e61786a8dfd2bf7c404f0"
   },
   "facebook": {
-   "state": "scheduled",
+   "state": "public",
    "when": "2026-12-25T12:44:38.462Z",
    "tries": 1,
-   "updated": "2026-12-25T12:28:51.269Z",
+   "updated": "2026-12-25T12:56:21.411Z",
    "id": "2736430426811394"
+  }
+ },
+ "quicksand": {
+  "facebook": {
+   "state": "public",
+   "when": "2026-12-25T18:00:00.000Z",
+   "tries": 1,
+   "updated": "2026-12-25T18:11:39.541Z",
+   "id": "1522545013147736"
+  },
+  "youtube": {
+   "state": "public",
+   "when": "2026-12-25T19:00:00.000Z",
+   "tries": 1,
+   "updated": "2026-12-25T19:11:48.364Z",
+   "id": "6_LLcY_hJQU"
+  },
+  "instagram": {
+   "state": "public",
+   "when": "2026-12-25T19:00:00.000Z",
+   "tries": 1,
+   "updated": "2026-12-25T19:11:48.998Z",
+   "id": "6b2eb5651190b2fe84b1f84d"
+  },
+  "tiktok": {
+   "state": "public",
+   "when": "2026-12-25T19:00:00.000Z",
+   "tries": 1,
+   "updated": "2026-12-25T19:11:49.188Z",
+   "id": "6b2eb5661190b2fe84b1f84e"
   }
  }
 }

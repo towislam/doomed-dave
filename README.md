@@ -35,6 +35,8 @@ If you cannot use the commands, make an empty file called `STOP` in this folder.
 | Are there enough credits and space? | `node src/check.mjs --need 400 --claude5h 30 --claudeweek 20` |
 | Is a video good enough? | `node src/gate.mjs ocean` |
 | Does the posting system work? (fake apps) | `node tests/publishing.mjs` |
+| How are the videos doing right now? (only looks) | `node src/results.mjs show` |
+| Does the results check work? (fake apps) | `node tests/results.mjs` |
 
 For the credits check, type in your own Claude percentages. A job must not start when either one is 85 or higher, or not known.
 
@@ -65,7 +67,7 @@ Without `--live` it only shows what it would do. Both switches are needed.
 
 For the first post, watch all four apps. If something is wrong, use the stop command.
 
-## Automatic work (both switched on)
+## Automatic work (all switched on)
 
 **Posting job, every 15 minutes.** It uses no Claude and no credits. The Mac must be on, awake and online. This writes the job file but does not start it:
 
@@ -88,6 +90,12 @@ launchctl bootout gui/$(id -u)/com.doomeddave.posting
 The job file is in `~/Library/LaunchAgents/`. If this folder moves, switch the job off, write the file again, copy it there and switch it on.
 
 **Creative job, every night at about 3 AM.** A scheduled task in the Claude app, called "Doomed Dave: make new videos". It follows `prompts/daily-job.md`: it checks the limits, makes only what is missing for the next 7 days, and stops before a Claude limit is reached. It never posts. The Claude app must be open and the Mac on and online. To pause it, open Scheduled in the Claude app and switch the task off.
+
+**Results check, every day at 9:05 AM.** It saves the numbers of every public post, and on Monday it sends one Telegram report. It only reads, and uses no Claude and no credits. If the Mac is off on Monday, the report comes on the next day it is on, up to Thursday. Videos are compared at about 2 days old. The best theme goes into `records/lessons.json`, and the creative job uses it when at least 8 Shorts can be compared and one theme is clearly ahead. Its job file is `com.doomeddave.results.plist` (write it with `node src/schedule.mjs write results`). Switch it off:
+
+```bash
+launchctl bootout gui/$(id -u)/com.doomeddave.results
+```
 
 **Times (UK).** Instagram 12:00 and 19:00. Facebook 13:00 and 18:00 (on Thursday the second one is at 20:00). YouTube and TikTok 16:00 and 19:00. Long videos: Sunday 10:00 and Thursday 18:00, with a clip on Facebook. Summer time is handled.
 
