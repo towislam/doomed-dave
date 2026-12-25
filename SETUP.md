@@ -83,3 +83,7 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 - [x] Free Buffer account made, Instagram and TikTok connected (owner's report)
 - [x] Buffer API key saved in .env
 - [x] Read-only test passed: TikTok doomeddave and Instagram doomed.dave listed, nothing posted
+
+## Social media profiles (25 Dec 2026)
+- [x] YouTube: name, description, links, picture and banner (checked from the owner's screenshots)
+- [x] Instagram, TikTok and Facebook Page (owner's report, no screenshots seen)
