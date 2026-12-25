@@ -74,8 +74,8 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 - Stage A (accounts) finished 25 Dec 2026. Now in stage B (discuss). No scripts, voices, animation or videos until the owner types START BUILDING.
 
 ## 4.7 Instagram and TikTok (moved forward by the owner, 25 Dec 2026)
-- [ ] Instagram switched to a Creator account
-- [ ] Facebook Page "Doomed Dave" made
+- [x] Instagram switched to a Creator account (owner's report)
+- [x] Facebook Page "Doomed Dave" made (owner's report)
 - [ ] Facebook Page connected through Meta's official API, with the AI label
 - [ ] Free Buffer account made, Instagram and TikTok connected
 - [ ] Buffer API key saved in .env
