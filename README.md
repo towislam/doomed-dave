@@ -2,7 +2,7 @@
 
 A stick figure called Dave has bad plans. This folder makes his videos, checks them and can post them.
 
-**Right now nothing is posted.** Live mode is off and no automatic job is switched on.
+**Posting is ON since 25 December 2026.** The posting job runs every 15 minutes and starts by itself when you sign in to the Mac. The daily job that makes new videos is not switched on yet.
 
 Open Terminal in this folder before you use the commands below.
 
@@ -76,7 +76,7 @@ node src/schedule.mjs write
 Switch it on:
 
 ```bash
-launchctl bootstrap gui/$(id -u) output/com.doomeddave.posting.plist
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.doomeddave.posting.plist
 ```
 
 Switch it off:
@@ -85,7 +85,7 @@ Switch it off:
 launchctl bootout gui/$(id -u)/com.doomeddave.posting
 ```
 
-After a restart of the Mac, switch it on again, or copy the file to `~/Library/LaunchAgents/` to make it start by itself. If this folder moves, switch the job off, write the file again and switch it on.
+The job file is in `~/Library/LaunchAgents/`. If this folder moves, switch the job off, write the file again, copy it there and switch it on.
 
 **Creative job, once a day.** A scheduled task in the Claude app with this text: "Follow prompts/make-video.md in the Doomed Dave folder. Keep 7 days of finished videos ready." It checks the limits first and stops if they are high.
 
