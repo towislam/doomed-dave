@@ -14,7 +14,7 @@ Find 6 to 12 facts for a Short, 25 to 35 for a long video. Prefer museums, space
 
 ## 3. Script (`script.json`)
 Copy the structure of `videos/tornado` (Short) or `videos/caveman` (long).
-- Short: 700 to 850 characters, 30 to 45 seconds. Danger and "you" in the first line. Clock by second 8. "Dave has a plan" by second 15. Two or three steps worse, each with a real fact. A surprise at the end.
+- Short: 700 to 850 characters, 30 to 45 seconds. Danger and "you" in the first line. Clock by second 8. "Dave has a plan" by second 15. Two or three steps worse, each with a real fact. A surprise at the end. The last sentence must be complete: never stop halfway to loop back to the start.
 - Long: 6,500 to 7,300 characters, 8 to 10 minutes. Five or six problems, each costs clock time. The clock can go up. Each part ends on a new problem. A joke every 20 to 30 seconds. End with Dave's time and "Would you beat Dave?"
 - Short sentences, simple words. Callum stays calm. The joke is Dave's bad plan, never a victim.
 - Every fact lists its source id in `claims`. A guess gets `estimate: true` and says "about", "guess" or "probably". A number that is only a joke gets `joke: true`.

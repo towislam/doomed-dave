@@ -44,5 +44,5 @@ export const shots = {
     { set: "lab", on: "fine", cam: { z: [1, 1.08] }, sfx: "ding", dave: { pose: "up", face: "happy", s: .5, y: -40, tint: "#F2CDA8", say: "all good" } }],
   end: [
     { set: "red", cam: { z: [1, 1.3], y: 420 }, sfx: ["bubbles", { n: "bubbles", on: "bubbling" }], dave: { s: .98, y: 400, pose: "cheeks", face: "shock" }, front: (c, e) => tongue(c, e, e.cx, e.g - 310, 1.5) },
-    { set: "mars", on: "before", cam: { z: [1.1, 1] }, sfx: "hm", dave: { pose: "proud", face: "happy", x: -120 }, front: (c, e) => at(c, e.cx + 270, e.g + 10, .9, 0, () => { line(c, [[-120, -560], [120, -560]], 16); line(c, [[0, -560], [0, -600]], 14); shape(c, "M-90 -540H90L130 -300L90 -290L80 -30H20L0 -240L-20 -30H-80L-90 -290L-130 -300Z", WHITE, 16); box(c, -50, -440, 100, 70, 10, RED, 11); text(c, "OOPS", 0, 70, 70, { fill: YELLOW }); }) }],
+    { set: "mars", on: "next", cam: { z: [1.1, 1] }, sfx: "hm", dave: { pose: "proud", face: "happy", x: -120 }, front: (c, e) => at(c, e.cx + 270, e.g + 10, .9, 0, () => { line(c, [[-120, -560], [120, -560]], 16); line(c, [[0, -560], [0, -600]], 14); shape(c, "M-90 -540H90L130 -300L90 -290L80 -30H20L0 -240L-20 -30H-80L-90 -290L-130 -300Z", WHITE, 16); box(c, -50, -440, 100, 70, 10, RED, 11); text(c, "OOPS", 0, 70, 70, { fill: YELLOW }); }) }],
 };

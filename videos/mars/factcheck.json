@@ -1,15 +1,17 @@
 {
- "script": "8756630d1c36d5c7",
+ "script": "9faa9dbe51d6316c",
  "pass": true,
  "checked": "2026-12-25",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "Every real-world claim matches its evidence. Mars pressure is about 0.6%, said as 'less than one percent'. Saliva boiling, the 14 seconds (framed as 'We'd guess'), the lungs, swelling to twice its size, not rupturing, 20 °C near the equator and the NASA suit test are all supported. The test man is not named.",
-  "Line 'warm': 'you won't freeze straight away' is tagged only with the 'warm' evidence, which covers the 20 °C figure. The NASA page in the 'breath' evidence says 'You do not freeze', so it is supported. Consider adding that evidence ID to the line's claims so the support is on record.",
-  "Line 'breath': 'that breath stretches his lungs' is stronger on mechanism than the source, which says holding your breath is 'likely to damage your lungs'. A safer wording is 'that breath could damage his lungs'.",
-  "Line 'swell': 'Then he stretches' follows 'that breath stretches his lungs' and reads oddly. 'Then he swells' would be clearer and matches the source's 'bloat'.",
-  "Facebook caption: 'If the trip to Mars was free' is more correctly 'were free' (subjunctive). 'Was' is common in casual speech, so this is optional.",
-  "Facebook caption: 'before you even found your keys' is a clear joke, and the video's 14-second guess is consistent with it. The source says the man felt his saliva bubble just before he passed out, within about 14 seconds."
+  "warm: the evidence for this line only covers the 20 °C summer day. \"You won't freeze straight away\" is supported by the NASA text in the 'breath' evidence (\"You do not freeze\"), so it is acceptable. The line could still make Mars sound mild, since the average is about -60 °C. Consider \"And you won't freeze solid straight away.\" Do not add a new warmth claim.",
+  "swell: \"Then he stretches\" repeats the verb from the previous line and is slightly unclear. \"Then he swells\" would be clearer and matches the evidence (\"bloat the body up to twice its normal size\").",
+  "pop: the evidence says \"tissues are elastic and porous enough to prevent rupture\". \"Skin is bendy. You won't pop.\" is fine as a simplification.",
+  "test: the man had an earache, so \"was fine\" is a fair simplification of \"recovered almost immediately with just an earache and no permanent damage\".",
+  "breath: the evidence says holding your breath is \"likely to damage your lungs\". \"Stretches his lungs\" is milder than that and acceptable. It also shows holding your breath as a bad idea, not a good one.",
+  "Facebook caption: \"If the trip to Mars was free\" is common in speech, but the strict British subjunctive is \"were\". Consider \"If the trip to Mars were free, would you go?\"",
+  "YouTube description: \"Dave went outside to enjoy it\" is a joke setup and does not mislead, because the video shows Dave with sunglasses and ice cream, then the spacesuit left on its hanger.",
+  "The 14-second figure is clearly said to be a guess (\"We'd guess\"), and the LeBlanc suit pressure (about 0.7 kPa) is close to Mars surface pressure (about 0.61 kPa), so the estimate is reasonable."
  ]
 }
