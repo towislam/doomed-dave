@@ -1,0 +1,17 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+token*.json
+*.token
+secrets/
+
+# System and large files
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+output/
+tmp/

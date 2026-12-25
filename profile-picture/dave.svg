@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+<rect width="1080" height="1080" fill="#FFC81E"/>
+<!-- survival clock: used-up time dark, last seconds red -->
+<circle cx="540" cy="540" r="505" fill="#FFE07A" stroke="#1C1B22" stroke-width="58"/>
+<path d="M540 35 A505 505 0 0 1 926.9 215.4" fill="none" stroke="#F0322B" stroke-width="58"/>
+<g transform="translate(540 540) scale(1.17) translate(-540 -528)">
+<g fill="none" stroke="#1C1B22" stroke-linecap="round" stroke-linejoin="round">
+<!-- body, clipped by ring -->
+<clipPath id="c"><circle cx="540" cy="540" r="412"/></clipPath>
+<g clip-path="url(#c)" stroke-width="36">
+<path d="M540 740V1010"/>
+<path d="M540 850L278 868L292 640M540 850L802 868L788 640"/>
+</g>
+<!-- hair -->
+<path stroke-width="24" d="M500 292C490 240 462 214 428 204M540 286C542 232 540 200 556 168M580 292C596 246 622 226 660 226"/>
+<!-- head -->
+<ellipse cx="540" cy="520" rx="252" ry="240" fill="#fff" stroke-width="34"/>
+<!-- brows -->
+<path stroke-width="24" d="M372 392L462 350M708 392L618 350"/>
+<!-- eyes -->
+<circle cx="444" cy="486" r="80" fill="#fff" stroke-width="22"/>
+<circle cx="640" cy="486" r="66" fill="#fff" stroke-width="22"/>
+<!-- mouth -->
+<path fill="#1C1B22" stroke-width="22" d="M452 652C474 606 508 628 540 612C574 628 608 606 630 652C640 702 594 716 541 716C486 716 440 702 452 652Z"/>
+</g>
+<g fill="#1C1B22"><circle cx="466" cy="460" r="25"/><circle cx="658" cy="464" r="22"/></g>
+<path d="M494 696C510 672 572 672 588 696C574 706 508 706 494 696Z" fill="#F0322B"/>
+<!-- hands on cheeks -->
+<g fill="#fff" stroke="#1C1B22" stroke-width="26"><circle cx="300" cy="618" r="44"/><circle cx="780" cy="618" r="44"/></g>
+<!-- sweat -->
+<g fill="#35A7F2" stroke="#1C1B22" stroke-width="16" stroke-linejoin="round"><path d="M250 330C280 372 288 392 280 412C270 434 236 432 228 410C222 390 238 368 250 330Z"/><path d="M822 372C846 406 854 424 846 442C836 460 808 458 802 440C796 422 810 404 822 372Z"/></g>
+</g>
+</svg>
