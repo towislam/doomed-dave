@@ -75,6 +75,8 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 
 ## 4.7 Instagram and TikTok (moved forward by the owner, 25 Dec 2026)
 - [ ] Instagram switched to a Creator account
+- [ ] Facebook Page "Doomed Dave" made
+- [ ] Facebook Page connected through Meta's official API, with the AI label
 - [ ] Free Buffer account made, Instagram and TikTok connected
 - [ ] Buffer API key saved in .env
 - [ ] Read-only test: both channels listed

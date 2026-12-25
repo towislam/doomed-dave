@@ -63,3 +63,8 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 - Instagram must be a Creator or business account for automatic Reels.
 - To test: automatic posting to a personal TikTok account. Buffer's own pages disagree on this.
 - Same publish time everywhere: YouTube scheduled publishing plus Buffer's scheduled time.
+
+## 9. Facebook Page (added by the owner, 25 Dec 2026)
+- Every Short also goes to a Doomed Dave Facebook Page at the same time as the other apps.
+- Do not rely on Instagram's auto-share: it is not confirmed to work for videos posted by a program. Keep it off, to avoid double posts.
+- Buffer can post Reels to a Page, but its API has no AI label for Facebook. Meta's own API does (is_ai_generated), so plan to use that. Not tested yet; check access rules and that posts are public.
