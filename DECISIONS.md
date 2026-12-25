@@ -83,3 +83,4 @@ All times are UK time (Europe/London, so they follow the clock changes).
 - Thursday 6 PM clashes on Facebook with Short 2. Suggested: move that one Short to 8 PM on Thursdays.
 - Dave may change the times himself if other times get more views and followers. Suggested limits: use the owner's times for the first 4 weeks, then change one time at a time, only on real results, between 8 AM and 10 PM, and tell the owner on Telegram.
 - Everything must be finished and checked before its first posting time.
+- Open question, long videos on Facebook: Facebook's API has an AI label for Reels (up to 90 seconds), but none is documented for longer Page videos. Suggested: post a labelled vertical clip of up to 90 seconds at the long video's time, pointing to the full video on YouTube. Waiting for the owner.
