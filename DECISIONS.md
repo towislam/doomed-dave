@@ -16,7 +16,17 @@
 
 ## 3. Voice (agreed 25 Dec 2026)
 - Callum. Eleven v4 for long videos, Eleven v4 Turbo for Shorts.
-- Proposed: Callum narrates; Dave himself only makes noises and uses speech bubbles.
+- Callum narrates; Dave himself only makes noises and uses speech bubbles (suggested to the owner, no objection).
 
-## 4. First 20 topics
+## 4. First 20 topics (agreed 25 Dec 2026)
+- Long: one day as a caveman (pilot); the Titanic's last night; lost in the Sahara for a week; first night alone on Mars.
+- Shorts, space: Mars without a suit (pilot); falling into Jupiter; one minute on Venus.
+- Shorts, water: bottom of the ocean (pilot); the Titanic's icy water; a river full of piranhas.
+- Shorts, wild places: Antarctica in pyjamas; top of Everest in a T-shirt; stuck in quicksand (pilot).
+- Shorts, history: Pompeii in 79 AD (pilot); a Roman gladiator fight; London in the Black Death; a week on a pirate ship.
+- Shorts, disasters: inside a tornado (pilot); caught in an avalanche; the day the dinosaurs died.
+- Check demand and facts before making each one. The joke is Dave's bad plan, never real victims.
+- Avoid black holes and gravity switching off: @DoomedDaveShow has done both.
+
+## 5. Script structure and humour
 - Proposed, waiting for the owner
