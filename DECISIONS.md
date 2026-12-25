@@ -79,8 +79,15 @@ All times are UK time (Europe/London, so they follow the clock changes).
 | YouTube | 4 PM | 7 PM |
 | TikTok | 4 PM | 7 PM |
 
-- Long videos: YouTube and Facebook, Sunday 10 AM and Thursday 6 PM.
-- Thursday 6 PM clashes on Facebook with Short 2. Suggested: move that one Short to 8 PM on Thursdays.
-- Dave may change the times himself if other times get more views and followers. Suggested limits: use the owner's times for the first 4 weeks, then change one time at a time, only on real results, between 8 AM and 10 PM, and tell the owner on Telegram.
+- Long videos: YouTube, Sunday 10 AM and Thursday 6 PM. Facebook gets a clip at the same times (see below).
+- Thursday 6 PM clashes on Facebook with Short 2. Agreed: that one Short moves to 8 PM on Thursdays.
+- Dave may change the times himself if other times get more views and followers. Agreed limits: use the owner's times for the first 2 weeks (owner's choice), then change one time at a time, only on real results, between 8 AM and 10 PM, and tell the owner on Telegram.
 - Everything must be finished and checked before its first posting time.
-- Open question, long videos on Facebook: Facebook's API has an AI label for Reels (up to 90 seconds), but none is documented for longer Page videos. Suggested: post a labelled vertical clip of up to 90 seconds at the long video's time, pointing to the full video on YouTube. Waiting for the owner.
+- Long videos on Facebook (agreed): post a vertical clip of up to 90 seconds as a Reel, with the AI label, pointing to the full video on YouTube. Reason: no AI label is documented for longer Page videos.
+
+## 11. Captions and hashtags (agreed 25 Dec 2026)
+- Dave writes the text for every video, separately for each app. No copy-paste between apps.
+- YouTube: title, description with sources, a few hashtags. Shorts that match a long video point to it.
+- Instagram, TikTok, Facebook: a short, funny caption that starts with a hook, one question for comments, 3-5 hashtags that really fit the video.
+- No misleading hashtags, no begging for likes, no repeated hashtag block on every post.
+- The quality gate checks spelling, length limits, facts and required AI labels.
