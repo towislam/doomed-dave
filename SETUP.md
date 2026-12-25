@@ -76,7 +76,9 @@ The Mac is also used for ORVELL Studio, which needs lots of space.
 ## 4.7 Instagram and TikTok (moved forward by the owner, 25 Dec 2026)
 - [x] Instagram switched to a Creator account (owner's report)
 - [x] Facebook Page "Doomed Dave" made (owner's report)
-- [ ] Facebook Page connected through Meta's official API, with the AI label. Steps: developer account and app, permissions, Page token, then app set to Live (posts from a Development app are visible only to its own users)
+- [x] Facebook Page connected through Meta's official API, read-only test passed 25 Dec 2026, long-lived Page token saved
+- [ ] Facebook app "Dave Publisher" set to Live (needs a privacy policy page first). Until then its posts are visible only to the owner
+- [ ] Facebook data access ends 25 Mar 2027: renew before then
 - [x] Free Buffer account made, Instagram and TikTok connected (owner's report)
 - [x] Buffer API key saved in .env
 - [x] Read-only test passed: TikTok doomeddave and Instagram doomed.dave listed, nothing posted
