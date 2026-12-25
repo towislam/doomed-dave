@@ -1,0 +1,50 @@
+[
+ {
+  "id": "splash",
+  "claim": "Splashing attracts piranhas",
+  "url": "https://en.wikipedia.org/wiki/Piranha",
+  "quote": "Splashing attracts piranhas"
+ },
+ {
+  "id": "cow",
+  "claim": "Theodore Roosevelt saw piranhas eat a cow in Brazil",
+  "url": "https://en.wikipedia.org/wiki/Piranha",
+  "quote": "they pushed a cow into the water, where it was quickly torn apart and skeletonized"
+ },
+ {
+  "id": "lore",
+  "claim": "Much of the piranha lore goes back to President Roosevelt",
+  "url": "https://en.wikipedia.org/wiki/Red-bellied_piranha",
+  "quote": "A significant amount of lore regarding the ferocity of the red-bellied piranha can be traced to President Theodore Roosevelt"
+ },
+ {
+  "id": "starved",
+  "claim": "The fish were blocked in and starved for several days",
+  "url": "https://en.wikipedia.org/wiki/Piranha",
+  "quote": "After blocking off part of the river and starving the piranhas for several days"
+ },
+ {
+  "id": "staged",
+  "claim": "The cow event was staged by local guides",
+  "url": "https://en.wikipedia.org/wiki/Red-bellied_piranha",
+  "quote": "This event was later found to be staged by local guides"
+ },
+ {
+  "id": "shy",
+  "claim": "Piranhas are timid and school for protection from predators such as caimans",
+  "url": "https://en.wikipedia.org/wiki/Piranha",
+  "quote": "they are timid fish that schooled for protection from their own predators, such as cormorants, caimans, and dolphins"
+ },
+ {
+  "id": "feet",
+  "claim": "190 attacks in half a year in one lake, all single bites to the feet",
+  "url": "https://en.wikipedia.org/wiki/Piranha",
+  "quote": "190 piranha attacks, all involving single bites to the feet, were reported in the first half of 2007"
+ },
+ {
+  "id": "caiman",
+  "claim": "A few old male black caimans are longer than 5 metres",
+  "url": "https://en.wikipedia.org/wiki/Black_caiman",
+  "quote": "with a few old males exceeding 5 m"
+ }
+]

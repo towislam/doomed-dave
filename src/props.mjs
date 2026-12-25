@@ -47,3 +47,12 @@ export const WEAR = {
   tie: { body: (c, t, { sh }) => { shape(c, `M-26 ${sh - 80}L26 ${sh - 80}L14 ${sh - 40}L40 ${sh + 100}L0 ${sh + 140}L-40 ${sh + 100}L-14 ${sh - 40}Z`, RED, 18); } },
   ring: { body: (c, t, { hipY }) => { oval(c, 0, hipY - 40, 170, 66, YELLOW, 24); oval(c, 0, hipY - 52, 92, 26, null, 18); } },
 };
+const shirt = (sh, hipY, w = 80, d = 20) => `M-60 ${sh - 76}L60 ${sh - 76}L160 ${sh - 6}L122 ${sh + 66}L${w} ${sh + 34}L${w + 6} ${hipY + d}L${-w - 6} ${hipY + d}L${-w} ${sh + 34}L-122 ${sh + 66}L-160 ${sh - 6}Z`;
+Object.assign(WEAR, {
+  tshirt: { body: (c, t, { sh, hipY }) => { shape(c, shirt(sh, hipY), "#FF7A59", 26); shape(c, `M-30 ${sh + 110}C-10 ${sh + 40} 10 ${sh + 40} 34 ${sh + 110}Z`, YELLOW, 10); line(c, [[-46, sh + 116], [50, sh + 116]], 10, "#2E6FB7"); } },
+  pyjamas: { body: (c, t, { sh, hipY }) => { shape(c, shirt(sh, hipY, 90, 60), "#BFD9FF", 26); for (const x of [-60, -30, 30, 60]) line(c, [[x, sh - 52], [x, hipY + 44]], 12, "#6E93D6"); line(c, [[0, sh - 66], [0, hipY + 56]], 10); for (const y of [0, 70, 140, 210]) oval(c, 0, sh + y, 12, 12, WHITE, 8); } },
+  nightcap: { head: (c, t) => { const k = Math.sin((t ?? 0) * 3) * 14; shape(c, `M-216 -120C-200 -300 -40 -380 120 -330C240 -300 330 -220 ${350 + k} -90C290 -160 240 -170 206 -120C100 -180 -100 -180 -216 -120Z`, "#6E93D6", 22); line(c, [[-216, -124], [206, -124]], 62); line(c, [[-212, -124], [202, -124]], 30, WHITE); oval(c, 350 + k, -76, 44, 44, WHITE, 18); } },
+  tunic: { body: (c, t, { sh, hipY }) => { shape(c, shirt(sh, hipY, 84, 90), "#F3EBDD", 26); line(c, [[-88, hipY - 20], [88, hipY - 20]], 40); line(c, [[-84, hipY - 20], [84, hipY - 20]], 16, "#A8662F"); } },
+  piratehat: { head: c => { shape(c, "M-310 -150C-250 -170 -210 -330 -110 -330C-60 -400 60 -400 110 -330C210 -330 250 -170 310 -150C200 -100 -200 -100 -310 -150Z", "#2B2A36", 22); shape(c, "M-290 -152C-180 -118 180 -118 290 -152", null, 14, YELLOW); oval(c, 0, -262, 44, 40, WHITE, 0); box(c, -22, -236, 44, 28, 6, WHITE, 0); for (const k of [-16, 16]) oval(c, k, -262, 10, 12, "#2B2A36", 0); line(c, [[-70, -196], [70, -186]], 12, WHITE); line(c, [[70, -196], [-70, -186]], 12, WHITE); } },
+  bandana: { head: c => { shape(c, "M-246 -70C-230 -290 230 -290 246 -70C120 -140 -120 -140 -246 -70Z", RED, 22); for (const [x, y] of [[-120, -170], [0, -210], [120, -170]]) oval(c, x, y, 16, 16, WHITE, 0); shape(c, "M236 -90C300 -120 340 -60 350 -20C310 -30 280 -20 240 -60Z", RED, 18); } },
+});

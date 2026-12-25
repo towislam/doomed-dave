@@ -1,0 +1,115 @@
+{
+ "title": "You Fell Into a River Full of Piranhas",
+ "format": "short",
+ "daveSurvives": false,
+ "topic": "river full of piranhas",
+ "accent": "#FF5C7A",
+ "music": {
+  "seed": 44,
+  "bpm": 118,
+  "root": 43,
+  "mood": "silly"
+ },
+ "screen": [
+  "cartoon piranhas",
+  "Dave holding a steak",
+  "a caiman"
+ ],
+ "clock": [
+  {
+   "line": "clock",
+   "on": "thirty",
+   "v": 30
+  },
+  {
+   "line": "show",
+   "on": "show",
+   "v": 300,
+   "gain": true,
+   "label": "PHEW"
+  },
+  {
+   "line": "bite",
+   "on": "can",
+   "v": 240,
+   "hit": true
+  },
+  {
+   "line": "fine",
+   "on": "fine",
+   "v": 600
+  },
+  {
+   "line": "end",
+   "on": "steak",
+   "v": 0,
+   "hit": true,
+   "label": "CHOMP"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You just fell into a river full of *piranhas*. And you *splashed*.",
+   "claims": [
+    "splash"
+   ]
+  },
+  {
+   "id": "clock",
+   "say": "In films, that gives you about *thirty* seconds. Films never *met* a piranha.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He brought them a *steak*. As a *present*.",
+   "claims": []
+  },
+  {
+   "id": "legend",
+   "say": "Much of the scary story comes from a US *president*. In Brazil, he saw piranhas eat a *cow*.",
+   "claims": [
+    "cow",
+    "lore"
+   ]
+  },
+  {
+   "id": "show",
+   "say": "But those fish had been *starved* for days. It was a *show*.",
+   "claims": [
+    "starved",
+    "staged"
+   ]
+  },
+  {
+   "id": "truth",
+   "say": "Real piranhas are *shy*. They swim in groups because they're *scared*.",
+   "claims": [
+    "shy"
+   ]
+  },
+  {
+   "id": "bite",
+   "say": "They *can* bite, though. One lake in Brazil had *a hundred and ninety* attacks in half a year. All on the *feet*.",
+   "claims": [
+    "feet"
+   ]
+  },
+  {
+   "id": "fine",
+   "say": "So Dave is probably *fine*! But what are piranhas scared *of*?",
+   "claims": [
+    "shy"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "*Caimans*. The biggest can grow over *five* metres. And this one smells *steak*.",
+   "claims": [
+    "shy",
+    "caiman"
+   ]
+  }
+ ]
+}

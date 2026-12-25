@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Could You Survive the Day the Dinosaurs Died?",
+  "description": "The biggest animals had the worst day. Some of the smallest had a hole in the ground, and one very strange guest.",
+  "hashtags": [
+   "#Shorts",
+   "#dinosaurs",
+   "#asteroid"
+  ],
+  "tags": [
+   "day the dinosaurs died",
+   "asteroid impact",
+   "dinosaur extinction",
+   "t rex",
+   "chicxulub",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "A T. rex is a great bodyguard, right up to the moment rocks start falling.\n\nHide in a hole or run for it?",
+  "hashtags": [
+   "#dinosaurs",
+   "#asteroid",
+   "#prehistoric",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "Your very, very old relatives may have made it through this in a hole. Could you have done the same?",
+  "hashtags": [
+   "#dinosaur",
+   "#sciencetok",
+   "#historytok",
+   "#trex"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave picked the biggest dinosaur to stand behind. That was the wrong end of the size chart.\n\nWhat was your favourite dinosaur as a kid?",
+  "hashtags": [
+   "#dinosaurs",
+   "#prehistory",
+   "#sciencefacts"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "dinosaurs",
+ "pass": true,
+ "checked": "2026-12-25T05:12:11.305Z",
+ "problems": [],
+ "info": {
+  "seconds": 45.5,
+  "mb": 16.2,
+  "longestShot": 2.9,
+  "averageShot": 1.8,
+  "firstSecondMovement": 117.8,
+  "loudness": -14.8,
+  "peak": -1.5,
+  "wordsHeard": 0.992,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.3
+ },
+ "video": "b2896c1d0e363117295d5c86",
+ "text": "31bda9b4e57e4e9c"
+}

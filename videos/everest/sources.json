@@ -1,0 +1,38 @@
+[
+ {
+  "id": "out",
+  "claim": "Without getting used to the height, a person would likely pass out within two to three minutes above 8,500 m",
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "quote": "would likely lose consciousness within two to three minutes"
+ },
+ {
+  "id": "third",
+  "claim": "About a third as much oxygen to breathe at the top",
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "quote": "only about a third as much oxygen to breathe"
+ },
+ {
+  "id": "boil",
+  "claim": "Water boils at 71 degrees C on top of Everest",
+  "url": "https://en.wikipedia.org/wiki/Boiling_point",
+  "quote": "the boiling point of water is 71 °C"
+ },
+ {
+  "id": "wind",
+  "claim": "In January the top typically has 170 mph winds and an average of -36 C",
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "quote": "By January the peak is typically battered by 270 km/h (170 mph) winds and the average temperature of the summit is around -33 °F (-36 °C)"
+ },
+ {
+  "id": "weeks",
+  "claim": "Climbers spend a couple of weeks getting used to the height",
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "quote": "Climbers spend a couple of weeks in Base Camp, acclimatising to the altitude"
+ },
+ {
+  "id": "zone",
+  "claim": "Above 8,000 m is the death zone, where no human body can adjust",
+  "url": "https://en.wikipedia.org/wiki/Effects_of_high_altitude_on_humans",
+  "quote": "mountaineers refer to the altitudes above 8,000 metres (26,000 ft) as the death zone, where it is generally believed that no human body can acclimatize"
+ }
+]

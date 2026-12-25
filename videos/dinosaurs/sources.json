@@ -1,0 +1,44 @@
+[
+ {
+  "id": "when",
+  "claim": "An asteroid about 10 km wide hit Earth slightly over 66 million years ago",
+  "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+  "quote": "It was formed slightly over 66 million years ago when an asteroid, about ten kilometers (six miles) in diameter, struck Earth"
+ },
+ {
+  "id": "speed",
+  "claim": "The asteroid moved at about 20 km a second",
+  "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+  "quote": "estimated the impactor had a velocity of 20 kilometers per second"
+ },
+ {
+  "id": "shake",
+  "claim": "Seismic waves probably reached North Dakota as soon as ten minutes after the impact and made big waves in water there",
+  "url": "https://en.wikipedia.org/wiki/Tanis_(fossil_site)",
+  "quote": "probably reached the Hell Creek area as soon as ten minutes after the impact, creating seiche waves between 10-100 m"
+ },
+ {
+  "id": "gills",
+  "claim": "Tiny beads of molten debris were found in the gills of fish",
+  "url": "https://en.wikipedia.org/wiki/Tanis_(fossil_site)",
+  "quote": "microtektites (molten debris particles from the impact) embedded in their gills"
+ },
+ {
+  "id": "heat",
+  "claim": "Falling debris caused an hours-long pulse of heat",
+  "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
+  "quote": "brief (hours-long) but intense pulse of infrared radiation, cooking exposed organisms"
+ },
+ {
+  "id": "big",
+  "claim": "Most four-legged animals over 25 kg died out",
+  "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
+  "quote": "most other tetrapods weighing more than 25 kg"
+ },
+ {
+  "id": "burrow",
+  "claim": "Burrowing mammals had extra protection",
+  "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
+  "quote": "Any burrowing or semiaquatic mammal would have had additional protection"
+ }
+]

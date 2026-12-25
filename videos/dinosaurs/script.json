@@ -1,0 +1,122 @@
+{
+ "title": "Could You Survive the Day the Dinosaurs Died?",
+ "format": "short",
+ "daveSurvives": true,
+ "topic": "the day the dinosaurs died",
+ "tempo": 1.2,
+ "accent": "#FFB02E",
+ "music": {
+  "seed": 51,
+  "bpm": 106,
+  "root": 38,
+  "mood": "epic"
+ },
+ "screen": [
+  "an asteroid in the sky",
+  "a T. rex",
+  "a small furry animal in a burrow"
+ ],
+ "clock": [
+  {
+   "line": "call",
+   "on": "day",
+   "v": 86400
+  },
+  {
+   "line": "shake",
+   "on": "ten",
+   "v": 43200,
+   "hit": true
+  },
+  {
+   "line": "glass",
+   "on": "rock",
+   "v": 18000,
+   "hit": true
+  },
+  {
+   "line": "heat",
+   "on": "hot",
+   "v": 3600,
+   "hit": true
+  },
+  {
+   "line": "small",
+   "on": "dig",
+   "v": 7200
+  },
+  {
+   "line": "end",
+   "on": "hole",
+   "v": 86400,
+   "gain": true,
+   "label": "SAFE!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You wake up *sixty-six million* years ago. And something is *falling*.",
+   "claims": [
+    "when"
+   ]
+  },
+  {
+   "id": "rock",
+   "say": "It's a *rock*, about *ten* kilometres wide, doing roughly *twenty* kilometres a *second*.",
+   "claims": [
+    "when",
+    "speed"
+   ]
+  },
+  {
+   "id": "call",
+   "say": "So let's call it *one* day.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He'll hide behind the *biggest* dinosaur.",
+   "claims": []
+  },
+  {
+   "id": "shake",
+   "say": "Even *far* away, the ground may start shaking after about *ten* minutes. Then come the *waves*.",
+   "claims": [
+    "shake"
+   ]
+  },
+  {
+   "id": "glass",
+   "say": "Next, it rains tiny beads of melted *rock*. We still find them in the *gills* of fish.",
+   "claims": [
+    "gills"
+   ]
+  },
+  {
+   "id": "heat",
+   "say": "Then, some scientists think, the sky itself turns *hot*. Being big is now a very *bad* idea.",
+   "claims": [
+    "heat",
+    "big"
+   ]
+  },
+  {
+   "id": "small",
+   "say": "So who gets *through* it? Mostly *small* animals. It helps if you can *dig*.",
+   "claims": [
+    "burrow",
+    "big"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So Dave digs a *hole*. A tiny furry thing lets him *in*. Dave, that might be your *grandma*.",
+   "claims": [
+    "burrow"
+   ],
+   "joke": true
+  }
+ ]
+}

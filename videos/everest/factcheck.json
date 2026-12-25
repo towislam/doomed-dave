@@ -1,0 +1,14 @@
+{
+ "script": "d4b3e853d0b5e24e",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "hook: the source says two to three minutes. 'Probably about two minutes' is a fair, hedged estimate, but 'two to three minutes' would be closer. The title's 'Two Minutes' is fine as a challenge.",
+  "tea and cold: say 'degrees Celsius' (or show the unit on screen) so 71 and minus 36 are clear. The minus 36 is the January summit average, so 'about' is right.",
+  "zone: the source says it is 'generally believed' that no body can acclimatise above 8,000 m. 'Never really gets used to it' is hedged enough, so no change is needed.",
+  "TikTok: 'found out the slow way' is a little odd for a two-minute video, but it reads as a joke.",
+  "Facebook: the kettle is not in the 'shown_on_screen' list. It reads as a gag and the tea is shown, so it is not misleading."
+ ]
+}

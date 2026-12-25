@@ -1,0 +1,14 @@
+{
+ "script": "4de498da4165be14",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "\"Real piranhas are shy\" generalises from research on red-bellied piranhas. The source says species vary a lot, so \"Piranhas are mostly shy\" would be a little safer. It is not a fail.",
+  "\"So Dave is probably fine!\" sits oddly with the video's own opening and the evidence: Dave splashed, and splashing and bait both raise the risk of attacks. It reads as a joke setting up the caiman twist, and \"They can bite, though\" is on screen, so it passes. A viewer could still take it as \"piranha water is safe\". If you want it tighter, try \"So Dave might be fine!\".",
+  "\"The biggest can grow over five metres\" is supported only for a few old male black caimans. \"The biggest black caimans can grow over five metres\" would be more exact.",
+  "The line \"starved for days\" matches the source, which says \"several days\" in one place and \"over a week\" in another.",
+  "The YouTube description's safety line (\"always follow local advice before you swim\") is a good addition."
+ ]
+}

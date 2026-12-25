@@ -1,0 +1,127 @@
+{
+ "title": "Could You Last Two Minutes on Everest?",
+ "format": "short",
+ "daveSurvives": true,
+ "topic": "top of Everest without oxygen",
+ "accent": "#7FD4FF",
+ "music": {
+  "seed": 63,
+  "bpm": 98,
+  "root": 46,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "Dave in a T-shirt",
+  "a frozen cup of tea",
+  "Dave sliding on a tray"
+ ],
+ "clock": [
+  {
+   "line": "hook",
+   "on": "two",
+   "v": 120
+  },
+  {
+   "line": "air",
+   "on": "third",
+   "v": 95,
+   "hit": true
+  },
+  {
+   "line": "tea",
+   "on": "bad",
+   "v": 70
+  },
+  {
+   "line": "wind",
+   "on": "wind",
+   "v": 45,
+   "hit": true
+  },
+  {
+   "line": "cold",
+   "on": "about",
+   "v": 20,
+   "hit": true
+  },
+  {
+   "line": "zone",
+   "on": "death",
+   "v": 9,
+   "hit": true
+  },
+  {
+   "line": "end",
+   "on": "tray",
+   "v": 60,
+   "gain": true,
+   "label": "WHEEE!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The top of *Everest* wants to knock you out. You'd *probably* get about *two* minutes.",
+   "claims": [
+    "out"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "air",
+   "say": "The air has about a *third* of the usual *oxygen*. You breathe *in*, and not much *happens*.",
+   "claims": [
+    "third"
+   ]
+  },
+  {
+   "id": "why",
+   "say": "Climbers spend weeks letting their bodies *adjust*. Dave took a *helicopter*.",
+   "claims": [
+    "weeks"
+   ],
+   "joke": true
+  },
+  {
+   "id": "plan",
+   "say": "But Dave has a *plan*. He'll sit down, and have a nice cup of *tea*.",
+   "claims": []
+  },
+  {
+   "id": "tea",
+   "say": "Up here, water boils at about *seventy-one* degrees. So it's a really *bad* cup of tea.",
+   "claims": [
+    "boil"
+   ]
+  },
+  {
+   "id": "wind",
+   "say": "In January, the *wind* often blows at *a hundred and seventy* miles an hour.",
+   "claims": [
+    "wind"
+   ]
+  },
+  {
+   "id": "cold",
+   "say": "And it's about minus *thirty-six*. The tea is now a *rock*.",
+   "claims": [
+    "wind"
+   ]
+  },
+  {
+   "id": "zone",
+   "say": "Climbers call this the *death zone*. The human body never really gets *used* to it.",
+   "claims": [
+    "zone"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So the best plan is *down*. Quickly. Luckily, Dave brought the tea *tray*.",
+   "claims": [
+    "zone"
+   ],
+   "joke": true
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Could You Last Two Minutes on Everest?",
+  "description": "Great view. Terrible tea.\n\nReal climbers train for years and go with experts. Dave is not a real climber.",
+  "hashtags": [
+   "#Shorts",
+   "#everest",
+   "#mountains"
+  ],
+  "tags": [
+   "mount everest",
+   "death zone",
+   "top of everest",
+   "high altitude",
+   "everest facts",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "Two stars. Lovely view, not enough air, tea was cold.\n\nWhat is the highest place you've ever been?",
+  "hashtags": [
+   "#mounteverest",
+   "#deathzone",
+   "#mountainfacts",
+   "#stickfigure"
+  ]
+ },
+ "tiktok": {
+  "caption": "Did you know you can't make a proper cup of tea on Everest? Dave found out the slow way.",
+  "hashtags": [
+   "#everest",
+   "#sciencetok",
+   "#tea",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave went to the roof of the world wearing a T-shirt. The kettle was the least of the problems.\n\nTea or coffee up there?",
+  "hashtags": [
+   "#everest",
+   "#adventure",
+   "#tealovers"
+  ]
+ }
+}

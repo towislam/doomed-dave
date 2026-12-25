@@ -1,0 +1,15 @@
+{
+ "script": "31bda9b4e57e4e9c",
+ "pass": true,
+ "checked": "2026-12-25",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "shake: the source says the seismic waves reached North Dakota (about 3,000 km away) \"as soon as\" ten minutes after impact. \"May start shaking after about ten minutes\" is hedged enough to pass. \"As soon as ten minutes\" would be slightly closer to the source.",
+  "glass: the source only says microtektites were embedded in fish gills at Tanis. \"It rains tiny beads of melted rock\" is a reasonable reading of that, and \"we still find them\" is fine. It is worth keeping the wording as is rather than strengthening it.",
+  "plan / Facebook caption: Dave's \"biggest dinosaur\" is shown as a T. rex, which was not the biggest dinosaur (some long-necked dinosaurs were bigger). It is a cartoon joke about Dave, so this is not a fail.",
+  "small: \"Mostly small animals\" fits the sources (surviving mammals were rat-sized). Some larger animals, such as crocodilians and sea turtles, also survived, but \"mostly\" covers it.",
+  "TikTok caption: \"may have made it through this in a hole\" is properly hedged. It fits the video's grandma joke about small furry survivors.",
+  "The one-day survival time is marked as an estimate (\"let's call it one day\"), which meets the rule."
+ ]
+}
