@@ -1,0 +1,20 @@
+{
+ "id": "sahara",
+ "pass": true,
+ "checked": "2026-12-26T03:28:02.754Z",
+ "problems": [],
+ "info": {
+  "seconds": 551.2,
+  "mb": 149.3,
+  "longestShot": 3.3,
+  "averageShot": 2.2,
+  "firstSecondMovement": 101.1,
+  "loudness": -14.3,
+  "peak": -1.6,
+  "wordsHeard": 0.951,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.27
+ },
+ "video": "d0d4c307da8738fc2ee4e669",
+ "text": "1bb591e47891191b"
+}

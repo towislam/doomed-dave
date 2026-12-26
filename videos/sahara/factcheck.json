@@ -1,0 +1,17 @@
+{
+ "script": "1bb591e47891191b",
+ "pass": true,
+ "checked": "2026-12-26",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "a4 and n1: \"eighty degrees\", \"thirty-eight degrees\" and \"four below zero\" are Celsius in the sources. A viewer may not know that. Consider saying \"degrees Celsius\" once, or \"eighty degrees Celsius\" in a4.",
+  "n1: the NASA page gives 38 °C as the average daytime temperature and -4 °C as how low some deserts get at night. \"Some deserts go from thirty-eight degrees by day, to four below zero at night\" is acceptable, but \"average\" would be safer: \"Some deserts average thirty-eight degrees by day, then drop to four below zero at night.\"",
+  "v6: the whale evidence says Wadi al-Hitan is in Egypt's Faiyum area and has \"hundreds\" of fossils. It does not say it is part of the Sahara, and \"full of\" is slightly stronger than \"hundreds of\". Both are true in reality, but a safer wording is \"Another part of this desert, in Egypt, has hundreds of fossil whales.\" Add a source if possible.",
+  "n6 and n7: the evidence quoted does not show that the deathstalker lives in the Sahara. Add a range source if you can. n7 says the sting \"normally wouldn't kill a healthy adult\" but leaves out that children, the elderly and people with heart conditions are at much greater risk. The line also says it is \"one of the most dangerous scorpions\", so it is not misleading, but a viewer could take it as reassurance.",
+  "YouTube description: \"the biggest hot desert on Earth\" has no supporting evidence in the data. It is widely known and true, so I did not fail it, but a source would be better.",
+  "c4: the source says \"up to 114 litres\" for a dromedary. \"More than a hundred litres\" is fine for the record, but \"as much as a hundred litres\" is slightly safer.",
+  "Continuity: h5 says the towel is left to save his place, n2 has Dave with the towel at night, and e3 says he left the towel at the sandcastle. This is only a story point, not a fact problem.",
+  "The ending (e7 to e11) is complete: it gives Dave's final time, the real advice, and then the joke subscribe line. That is an allowed ending."
+ ]
+}

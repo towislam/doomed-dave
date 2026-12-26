@@ -1,0 +1,123 @@
+{
+ "title": "Shouting at an Avalanche Will Not Help",
+ "format": "short",
+ "tempo": 1.23,
+ "topic": "caught in an avalanche",
+ "accent": "#FF7A45",
+ "music": {
+  "seed": 142,
+  "bpm": 122,
+  "root": 42,
+  "mood": "epic"
+ },
+ "screen": [
+  "Dave shouting at a wall of snow with a megaphone",
+  "a rescue dog with a sandwich",
+  "the label Dave vs Nature, part 1"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "ten",
+   "v": 10,
+   "rate": 0.3
+  },
+  {
+   "line": "nut",
+   "on": "big",
+   "v": 4,
+   "hit": true,
+   "rate": 0.25
+  },
+  {
+   "line": "time",
+   "on": "fifteen",
+   "v": 900,
+   "gain": true
+  },
+  {
+   "line": "dog",
+   "on": "dog",
+   "v": 420,
+   "hit": true
+  },
+  {
+   "line": "end",
+   "on": "sandwich",
+   "v": 0,
+   "hit": true,
+   "label": "WOOF"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The snow behind you just *cracked*. And now it's *chasing* you.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "A dry one can do *eighty* miles an hour. We'd guess you have *ten* seconds.",
+   "claims": [
+    "speed"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He tells it to *stop*. *Loudly*.",
+   "claims": []
+  },
+  {
+   "id": "loud",
+   "say": "Shouting doesn't *start* avalanches. That's a film *myth*.",
+   "claims": [
+    "noise",
+    "noise2"
+   ]
+  },
+  {
+   "id": "who",
+   "say": "Nine in ten avalanche *disasters* are set off by *people*. Dave did star *jumps*.",
+   "claims": [
+    "people"
+   ]
+  },
+  {
+   "id": "nut",
+   "say": "*Big* things tend to end up on top, like nuts in a *bag*. Dave is a *small* nut.",
+   "claims": [
+    "nuts",
+    "nuts2"
+   ]
+  },
+  {
+   "id": "stop",
+   "say": "Then it stops, and sets like *concrete*.",
+   "claims": [
+    "concrete"
+   ]
+  },
+  {
+   "id": "time",
+   "say": "Most people dug out within *fifteen* minutes survive. Then the odds drop *fast*.",
+   "claims": [
+    "fifteen"
+   ]
+  },
+  {
+   "id": "dog",
+   "say": "But here's a rescue *dog*! No brandy barrel. The monks say that came from a *painting*.",
+   "claims": [
+    "dogs",
+    "barrel"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "It sniffs. It digs. And it *saves* Dave's *sandwich*.",
+   "claims": []
+  }
+ ]
+}

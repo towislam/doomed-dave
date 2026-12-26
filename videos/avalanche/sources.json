@@ -1,0 +1,62 @@
+[
+ {
+  "id": "speed",
+  "claim": "An average-sized dry avalanche travels around 80 mph",
+  "url": "https://utahavalanchecenter.org/education/faq",
+  "quote": "An average-sized dry avalanche travels around 80 mph"
+ },
+ {
+  "id": "noise",
+  "claim": "Noise does not trigger avalanches",
+  "url": "https://utahavalanchecenter.org/education/faq",
+  "quote": "noise does NOT trigger avalanches"
+ },
+ {
+  "id": "noise2",
+  "claim": "Sound is far too weak to trigger an avalanche",
+  "url": "https://en.wikipedia.org/wiki/Avalanche",
+  "quote": "the pressure from sound is orders of magnitude too small to trigger an avalanche"
+ },
+ {
+  "id": "people",
+  "claim": "Humans trigger 90 percent of avalanche disasters",
+  "url": "https://www.nationalgeographic.com/environment/article/avalanches",
+  "quote": "Humans trigger 90 percent of avalanche disasters"
+ },
+ {
+  "id": "nuts",
+  "claim": "Larger objects in the moving snow tend to end up on top, like nuts in a can",
+  "url": "https://wildsnow.com/?p=520",
+  "quote": "as when you shake a can of mixed nuts and all the larger nuts rise to the top"
+ },
+ {
+  "id": "nuts2",
+  "claim": "This is called the Brazil nut effect",
+  "url": "https://wildsnow.com/?p=20873",
+  "quote": "larger objects in a debris flow tend to end up on top"
+ },
+ {
+  "id": "concrete",
+  "claim": "When it stops, the snow settles like concrete",
+  "url": "https://www.nationalgeographic.com/environment/article/avalanches",
+  "quote": "Once the avalanche stops, it settles like concrete"
+ },
+ {
+  "id": "fifteen",
+  "claim": "93 percent are found alive if dug out within 15 minutes, then the numbers drop",
+  "url": "https://utahavalanchecenter.org/education/faq",
+  "quote": "93 percent of avalanche victims can be recovered alive if they are dug out within the first 15 minutes"
+ },
+ {
+  "id": "dogs",
+  "claim": "Dogs are trained to find and dig out avalanche victims",
+  "url": "https://www.nationalgeographic.com/environment/article/avalanches",
+  "quote": "trained to locate and dig out avalanche victims"
+ },
+ {
+  "id": "barrel",
+  "claim": "The monks deny the dogs ever carried barrels, and blame a painting from 1820",
+  "url": "https://en.wikipedia.org/wiki/St._Bernard_(dog_breed)",
+  "quote": "deny that any St. Bernard has ever carried casks or small barrels around their necks"
+ }
+]

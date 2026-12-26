@@ -1,0 +1,20 @@
+{
+ "id": "sahara-clip",
+ "pass": true,
+ "checked": "2026-12-26T03:24:40.307Z",
+ "problems": [],
+ "info": {
+  "seconds": 85.7,
+  "mb": 22.6,
+  "longestShot": 3.2,
+  "averageShot": 2,
+  "firstSecondMovement": 110.3,
+  "loudness": -14.2,
+  "peak": -2,
+  "wordsHeard": 0.992,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.27
+ },
+ "video": "acadcf62175bec0401f94156",
+ "text": "492387da9ce063f1"
+}

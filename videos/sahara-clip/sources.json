@@ -1,0 +1,44 @@
+[
+ {
+  "id": "three",
+  "claim": "Rule of thumb: about three days without water",
+  "url": "https://en.wikipedia.org/wiki/Rule_of_threes_(survival)",
+  "quote": "One can survive three days without drinkable water."
+ },
+ {
+  "id": "mir1",
+  "claim": "Inferior mirages look like a small body of water",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "very easily mistaken for the reflections from a small body of water"
+ },
+ {
+  "id": "mir2",
+  "claim": "The image in an inferior mirage is really the sky",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "The real object in an inferior mirage is the (blue) sky"
+ },
+ {
+  "id": "mir3",
+  "claim": "Light rays bend; it also happens in deserts",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "It also occurs in deserts"
+ },
+ {
+  "id": "mir4",
+  "claim": "Hot air near the ground bends the light",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "light rays bend via refraction"
+ },
+ {
+  "id": "hump",
+  "claim": "Camel humps hold fat, not water",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "quote": "It is a common myth that a camel stores water in its hump"
+ },
+ {
+  "id": "fast",
+  "claim": "Camels can run at up to 65 km/h in short bursts",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "quote": "Camels can run at up to 65 km/h (40 mph) in short bursts"
+ }
+]

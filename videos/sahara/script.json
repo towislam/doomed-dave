@@ -1,0 +1,684 @@
+{
+ "title": "Could You Survive a Week Lost in the Sahara?",
+ "format": "long",
+ "topic": "lost in the Sahara desert for a week",
+ "accent": "#FFD23F",
+ "music": {
+  "seed": 131,
+  "bpm": 110,
+  "root": 41,
+  "mood": "silly"
+ },
+ "autoCut": 3.3,
+ "tail": 1.4,
+ "screen": [
+  "a countdown clock",
+  "Dave with a rubber ring, a bucket and a towel",
+  "a fennec, a glowing scorpion and a horned viper",
+  "a camel running away from Dave",
+  "Tuareg people in blue veils serving tea",
+  "Dave walking in a circle"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "h3",
+   "on": "three",
+   "v": 259200
+  },
+  {
+   "line": "a8",
+   "on": "sandcastle",
+   "v": 144000,
+   "hit": true
+  },
+  {
+   "line": "b3",
+   "on": "gravel",
+   "v": 129600,
+   "hit": true
+  },
+  {
+   "line": "b10",
+   "on": "sandcastle",
+   "v": 100800,
+   "hit": true
+  },
+  {
+   "line": "n10",
+   "on": "snake",
+   "v": 79200,
+   "hit": true
+  },
+  {
+   "line": "c7",
+   "on": "metres",
+   "v": 57600,
+   "hit": true
+  },
+  {
+   "line": "s5",
+   "on": "hole",
+   "v": 32400,
+   "hit": true
+  },
+  {
+   "line": "r5",
+   "on": "not",
+   "v": 3600,
+   "hit": true
+  },
+  {
+   "line": "r6",
+   "on": "ring",
+   "v": 43200,
+   "gain": true
+  },
+  {
+   "line": "o3",
+   "on": "splash",
+   "v": 172800,
+   "gain": true
+  },
+  {
+   "line": "o10",
+   "on": "eleven",
+   "v": 259200,
+   "gain": true
+  },
+  {
+   "line": "e5",
+   "on": "in",
+   "v": 72000,
+   "hit": true
+  },
+  {
+   "line": "e6",
+   "on": "footprints",
+   "v": 7200,
+   "hit": true
+  },
+  {
+   "line": "e7",
+   "on": "final",
+   "v": 0,
+   "hit": true,
+   "label": ""
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "say": "You are lost in the *Sahara*. There is sand in every direction. And your phone has just *melted*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h2",
+   "say": "All you have to do is last *one week*. Seven *days*. No shops. No shade. And no *ice cream van*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h3",
+   "say": "There's an old rule of thumb. Without water, you get about *three* days. In this heat, it's probably *less*. But let's be *kind*.",
+   "claims": [
+    "three"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "h4",
+   "say": "And this is *Dave*. Dave heard there was lots of *sand* here. So he packed for the *beach*.",
+   "claims": []
+  },
+  {
+   "id": "h5",
+   "say": "One rubber *ring*. One little *bucket*. And a towel, to save his *place*.",
+   "claims": [],
+   "joke": true,
+   "pause": 0.35
+  },
+  {
+   "id": "a1",
+   "say": "Dave has a *plan*. He's going to find the *sea*.",
+   "claims": []
+  },
+  {
+   "id": "a2",
+   "say": "Small problem. The Sahara covers almost a third of *Africa*. It's going to be a long walk to the *water*.",
+   "claims": [
+    "size"
+   ]
+  },
+  {
+   "id": "a3",
+   "say": "Most deserts aren't even *sandy*. Dunes cover only about ten *percent* of the world's deserts. A lot of the rest is *rock*.",
+   "claims": [
+    "dunes",
+    "rock"
+   ]
+  },
+  {
+   "id": "a4",
+   "say": "But Dave finds the sand *anyway*. In the sun here, it can reach *eighty* degrees. Dave takes his *shoes* off.",
+   "claims": [
+    "hot"
+   ]
+  },
+  {
+   "id": "a5",
+   "say": "This is not a *dance*.",
+   "claims": []
+  },
+  {
+   "id": "a6",
+   "say": "In this heat, sweat is what keeps you *cool*. At the very most, an adult can sweat two to four litres an *hour*.",
+   "claims": [
+    "sweat",
+    "cools"
+   ]
+  },
+  {
+   "id": "a7",
+   "say": "And Dave has *one* bottle of water. So he has to be very, very *careful* with it.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "a8",
+   "say": "Dave makes a *sandcastle*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "a9",
+   "say": "It has a *moat*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "a10",
+   "say": "The real advice for getting lost is *boring*, but it's good. Stop. Stay calm. Stay *put*. And get out of the *heat*.",
+   "claims": [
+    "stay",
+    "shade"
+   ]
+  },
+  {
+   "id": "a11",
+   "say": "Dave thinks we're talking to a *dog*. So off he *goes*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "b1",
+   "say": "And then he *sees* it. Water! A huge, shining *lake*! Dave puts on the *ring*.",
+   "claims": []
+  },
+  {
+   "id": "b2",
+   "say": "He runs. He jumps. He does a perfect *belly flop*.",
+   "claims": []
+  },
+  {
+   "id": "b3",
+   "say": "Onto *gravel*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "b4",
+   "say": "It was a *mirage*. Hot air near the ground bends the *light*. It looks like water, but it's really a picture of the *sky*.",
+   "claims": [
+    "mir1",
+    "mir2",
+    "mir3",
+    "mir4"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Dave has just dived into the *sky*. By the *fourth* lake, his belly is completely *flat*.",
+   "claims": [
+    "mir2"
+   ],
+   "joke": true
+  },
+  {
+   "id": "b6",
+   "say": "Then the clouds roll in. Finally, some *shade*! But now he can't see the *sun*. And that does something very strange to *people*.",
+   "claims": []
+  },
+  {
+   "id": "b7",
+   "say": "Scientists really *tested* this, and part of the test was in the *Sahara*. People had to walk in a straight line for *hours*. When they could see the sun or the moon, they *did*.",
+   "claims": [
+    "circ1",
+    "circ2"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "When they couldn't, they walked in *circles*. And they didn't even *notice*.",
+   "claims": [
+    "circ2",
+    "circ3"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "But Dave has found something *amazing*. *Footprints*! Somebody else is *here*!",
+   "claims": []
+  },
+  {
+   "id": "b10",
+   "say": "He follows them all *afternoon*. And at the end, there it *is*. Somebody has built a *sandcastle*.",
+   "claims": []
+  },
+  {
+   "id": "b11",
+   "say": "Dave says it's not as good as *his*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "n1",
+   "say": "Then the sun goes *down*. Desert air is so dry that the heat escapes *quickly*. Some deserts go from thirty-eight degrees by day, to four *below* zero at night.",
+   "claims": [
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "id": "n2",
+   "say": "Dave has a *towel*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "n3",
+   "say": "And now the desert wakes *up*. A lot of its animals sleep through the hot day, and come out to hunt at *night*. Dave did it the other way *round*.",
+   "claims": [
+    "noct"
+   ]
+  },
+  {
+   "id": "n4",
+   "say": "This is a *fennec*. It's the smallest *fox* in the world. Those big ears let out heat, and listen for dinner moving under the *ground*.",
+   "claims": [
+    "fen1",
+    "fen2"
+   ]
+  },
+  {
+   "id": "n5",
+   "say": "Right now, all it can hear is Dave's *stomach*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "n6",
+   "say": "And this is a scorpion. It's called the *deathstalker*. You don't get that name for being *nice*.",
+   "claims": [
+    "scor1"
+   ]
+  },
+  {
+   "id": "n7",
+   "say": "Its sting normally wouldn't kill a healthy adult. But it's extraordinarily *painful*, and this is one of the most dangerous scorpions there *are*.",
+   "claims": [
+    "scor1",
+    "scor2"
+   ]
+  },
+  {
+   "id": "n8",
+   "say": "It also has a *party trick*. Under ultraviolet light, scorpions *glow*. Bright blue-*green*.",
+   "claims": [
+    "glow"
+   ]
+  },
+  {
+   "id": "n9",
+   "say": "Dave thinks it's a *disco*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "n10",
+   "say": "So he backs away. Slowly. Carefully. And he sits down on a *snake*.",
+   "claims": []
+  },
+  {
+   "id": "n11",
+   "say": "It's a Saharan horned *viper*. It usually has a little horn over each eye, and it hides under the sand, waiting for something small and *silly*.",
+   "claims": [
+    "vip1",
+    "vip2"
+   ]
+  },
+  {
+   "id": "n12",
+   "say": "Dave isn't *small*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "n13",
+   "say": "He spends the rest of the night standing on his *bucket*. And then, the sand starts to *sing*.",
+   "claims": []
+  },
+  {
+   "id": "n14",
+   "say": "That's *real*, too. In about thirty-five places around the world, sliding dunes make a deep, booming *hum*. It can be as loud as a hundred and five *decibels*.",
+   "claims": [
+    "sing"
+   ]
+  },
+  {
+   "id": "n15",
+   "say": "Dave asks it to keep the noise *down*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "c1",
+   "say": "Day *three*. Dave's mouth is drier than a *cracker*. And over the hill comes a *camel*!",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c2",
+   "say": "Camels keep water in their *humps*. Everybody *knows* that. And Dave has brought a *straw*.",
+   "claims": []
+  },
+  {
+   "id": "c3",
+   "say": "Everybody is *wrong*. The hump is full of *fat*.",
+   "claims": [
+    "hump"
+   ]
+  },
+  {
+   "id": "c4",
+   "say": "But they really can *drink*. A thirsty camel can put away more than a hundred *litres* in one go. That isn't a drink. That's a *car wash*.",
+   "claims": [
+    "drink"
+   ]
+  },
+  {
+   "id": "c6",
+   "say": "So Dave asks for a *lift* instead. In a short burst, a camel can run at sixty-five kilometres an *hour*.",
+   "claims": [
+    "fast"
+   ]
+  },
+  {
+   "id": "c7",
+   "say": "Dave can stay on a camel for four *metres*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c8",
+   "say": "But why was it running *away*? Good question. Dave turns *round*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "s1",
+   "say": "That isn't a *mountain*. Mountains don't *move*. It's a wall of *dust*. The biggest can be about one and a half kilometres *high*.",
+   "claims": [
+    "wall"
+   ]
+  },
+  {
+   "id": "s2",
+   "say": "The wind can reach a hundred kilometres an *hour*, and it can arrive with almost no *warning*.",
+   "claims": [
+    "wind"
+   ]
+  },
+  {
+   "id": "s3",
+   "say": "A camel is *ready* for this. It has long eyelashes, and nostrils that *close*. People here wear long cloth *veils*, which stop them breathing in the sand.",
+   "claims": [
+    "nose",
+    "veil"
+   ]
+  },
+  {
+   "id": "s4",
+   "say": "Dave has a *bucket*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "s5",
+   "say": "It keeps the sand *out*. It also keeps the *view* out. So Dave doesn't see the *hole*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "v1",
+   "say": "He wakes up somewhere dark, and cool, and *quiet*. It's a *cave*. And on the wall, there are little people. *Swimming*.",
+   "claims": []
+  },
+  {
+   "id": "v2",
+   "say": "There's a real cave like this, in *Egypt*. The paintings are thousands of years *old*. And yes, the people really do look like they're *swimming*.",
+   "claims": [
+    "cave1",
+    "cave2"
+   ]
+  },
+  {
+   "id": "v3",
+   "say": "Swimming! In the *Sahara*! Dave *knew* it!",
+   "claims": []
+  },
+  {
+   "id": "v4",
+   "say": "And here's the annoying *part*. He's nearly *right*. Until five or six thousand years ago, much of this desert was grass, trees and *lakes*. With *hippos*.",
+   "claims": [
+    "green1",
+    "green2",
+    "green3"
+   ]
+  },
+  {
+   "id": "v5",
+   "say": "So Dave did come to the right *beach*. He's just five thousand years *late*.",
+   "claims": [
+    "green2"
+   ],
+   "joke": true
+  },
+  {
+   "id": "v6",
+   "say": "It gets *stranger*. Another part of this desert is full of fossil *whales*. And they've found some with back *legs*. And feet. And *toes*.",
+   "claims": [
+    "whale1",
+    "whale2"
+   ]
+  },
+  {
+   "id": "v7",
+   "say": "Dave wonders if they'd like his *shoes*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "r1",
+   "say": "Day *four*. Something lands on Dave's head. It's small. It's *wet*. It's *rain*!",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "r2",
+   "say": "He dances in the bottom of a lovely smooth *valley*. And then he wonders what made it so *smooth*.",
+   "claims": []
+  },
+  {
+   "id": "r3",
+   "say": "*Water* did.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "r4",
+   "say": "When a storm does come, a dry riverbed can turn into a raging *flash flood*. And the rain can be many kilometres *away*. So you might not see it *coming*.",
+   "claims": [
+    "flood"
+   ]
+  },
+  {
+   "id": "r5",
+   "say": "Dave does *not* see it coming.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "r6",
+   "say": "He should be in *terrible* trouble. But there is only one man in the whole Sahara who's wearing a *rubber ring*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "r7",
+   "say": "For the first time in his *life*, Dave has packed the right *thing*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "o1",
+   "say": "The water drops him under a *palm tree*. There's shade. There's *fruit*. And there's a cool, clear *pool*.",
+   "claims": []
+  },
+  {
+   "id": "o2",
+   "say": "Dave isn't falling for *that* again. He throws his shoe at it, to prove it isn't *there*.",
+   "claims": []
+  },
+  {
+   "id": "o3",
+   "say": "*Splash*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "o4",
+   "say": "It's an *oasis*. The water comes up from under the *ground*. And below the Sahara is the biggest store of ancient water that we know *of*.",
+   "claims": [
+    "oasis",
+    "fossil"
+   ]
+  },
+  {
+   "id": "o5",
+   "say": "There was water under this desert the whole *time*. Dave needed a *bigger* straw.",
+   "claims": [
+    "fossil"
+   ]
+  },
+  {
+   "id": "o6",
+   "say": "And there are *people*! They're *Tuareg*. Travellers were already writing about them a thousand years *ago*.",
+   "claims": [
+    "tua1"
+   ]
+  },
+  {
+   "id": "o7",
+   "say": "They're sometimes called the *blue* people, because the dye in their veils can colour the *skin*.",
+   "claims": [
+    "tua2"
+   ]
+  },
+  {
+   "id": "o8",
+   "say": "They look at Dave. They look at the *ring*. And they very kindly don't *ask*.",
+   "claims": []
+  },
+  {
+   "id": "o9",
+   "say": "They make *tea*. Here, mint tea is a way to welcome a *guest*, and you usually get at least three *glasses*.",
+   "claims": [
+    "tea1",
+    "tea2"
+   ]
+  },
+  {
+   "id": "o10",
+   "say": "Dave has *eleven*. Then he finds the dried *dates*. They're more than sixty percent *sugar*. Dave can now hear *colours*.",
+   "claims": [
+    "dates"
+   ],
+   "joke": true,
+   "pause": 0.35
+  },
+  {
+   "id": "e1",
+   "say": "And look at the *clock*! It's day *five*. He has shade, water, food and *friends*. All he has to do is stay here for two more *days*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "e2",
+   "say": "Stay *put*, Dave. Even *you* can do this.",
+   "claims": []
+  },
+  {
+   "id": "e3",
+   "say": "But Dave has a *plan*. He left his *towel* at the sandcastle. And somebody might take his *place*.",
+   "claims": []
+  },
+  {
+   "id": "e4",
+   "say": "It's easy. He just has to walk in a *straight* line.",
+   "claims": []
+  },
+  {
+   "id": "e5",
+   "say": "And then, the clouds roll *in*.",
+   "claims": [],
+   "pause": 0.5
+  },
+  {
+   "id": "e6",
+   "say": "One hour later, Dave finds something *amazing*. *Footprints*! Somebody else is *here*!",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "e7",
+   "say": "Dave's final time: five days, nine *hours*, and eleven glasses of *tea*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "e8",
+   "say": "So what would really *help* you? Tell somebody where you're *going*. Carry plenty of *water*. And if you get lost, stay *put*.",
+   "claims": [
+    "tell",
+    "stay"
+   ]
+  },
+  {
+   "id": "e9",
+   "say": "And if you ever meet a man in a rubber ring, following his own *feet*, please turn him *round*.",
+   "claims": []
+  },
+  {
+   "id": "e10",
+   "say": "So... would *you* beat Dave?",
+   "claims": []
+  },
+  {
+   "id": "e11",
+   "say": "Subscribe. Somebody should *notice* when he goes missing.",
+   "claims": []
+  }
+ ]
+}

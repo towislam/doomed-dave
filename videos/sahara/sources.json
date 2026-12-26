@@ -1,0 +1,302 @@
+[
+ {
+  "id": "three",
+  "claim": "Rule of thumb: about three days without water",
+  "url": "https://en.wikipedia.org/wiki/Rule_of_threes_(survival)",
+  "quote": "One can survive three days without drinkable water."
+ },
+ {
+  "id": "size",
+  "claim": "The Sahara covers 9 million square kilometres, 31% of Africa",
+  "url": "https://en.wikipedia.org/wiki/Sahara",
+  "quote": "31% of the African continent"
+ },
+ {
+  "id": "dunes",
+  "claim": "Sand dunes cover only about 10 percent of the world's deserts",
+  "url": "https://www.nationalgeographic.org/encyclopedia/desert/",
+  "quote": "dunes cover only about 10 percent of the world's deserts"
+ },
+ {
+  "id": "rock",
+  "claim": "Other deserts are rock, sand, salt flats or ice",
+  "url": "https://www.nationalgeographic.org/encyclopedia/desert/",
+  "quote": "Others are dry expanses of rock, sand, salt flats, or even ice sheets"
+ },
+ {
+  "id": "hot",
+  "claim": "Sand in the Sahara can reach 80 °C or more in daytime",
+  "url": "https://en.wikipedia.org/wiki/Sahara",
+  "quote": "it can easily reach 80 °C"
+ },
+ {
+  "id": "sweat",
+  "claim": "An adult can sweat at most 2 to 4 litres an hour",
+  "url": "https://en.wikipedia.org/wiki/Perspiration",
+  "quote": "Maximum sweat rates of an adult can be up to 2-4 litres"
+ },
+ {
+  "id": "cools",
+  "claim": "Evaporating sweat cools the body",
+  "url": "https://en.wikipedia.org/wiki/Perspiration",
+  "quote": "The evaporation of sweat on the skin cools the body."
+ },
+ {
+  "id": "stay",
+  "claim": "If lost: stop, stay calm, stay put",
+  "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+  "quote": "stop, stay calm, stay put"
+ },
+ {
+  "id": "tell",
+  "claim": "Tell someone where you are going",
+  "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+  "quote": "Give them exact details of where you are going"
+ },
+ {
+  "id": "shade",
+  "claim": "Heat illness: move to a cool place",
+  "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+  "quote": "Move them to a cool place."
+ },
+ {
+  "id": "mir1",
+  "claim": "Inferior mirages look like a small body of water",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "very easily mistaken for the reflections from a small body of water"
+ },
+ {
+  "id": "mir2",
+  "claim": "The image in an inferior mirage is really the sky",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "The real object in an inferior mirage is the (blue) sky"
+ },
+ {
+  "id": "mir3",
+  "claim": "Light rays bend; it also happens in deserts",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "It also occurs in deserts"
+ },
+ {
+  "id": "mir4",
+  "claim": "Hot air near the ground bends the light",
+  "url": "https://en.wikipedia.org/wiki/Mirage",
+  "quote": "light rays bend via refraction"
+ },
+ {
+  "id": "circ1",
+  "claim": "People were tested for several hours in the Sahara desert in Tunisia",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "walked for several hours in the Sahara desert (Tunisia)"
+ },
+ {
+  "id": "circ2",
+  "claim": "They kept a straight path only with the sun or moon visible",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "only able to keep a straight path when the sun or moon was visible"
+ },
+ {
+  "id": "circ3",
+  "claim": "Otherwise they walked in circles without noticing",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "people started to walk in circles without even noticing it"
+ },
+ {
+  "id": "night1",
+  "claim": "Dry air lets heat escape rapidly at night",
+  "url": "https://earthobservatory.nasa.gov/biome/biodesert.php",
+  "quote": "the air is so dry that heat escapes rapidly at night"
+ },
+ {
+  "id": "night2",
+  "claim": "Some deserts average 38 °C by day and can get down to -4 °C at night",
+  "url": "https://earthobservatory.nasa.gov/biome/biodesert.php",
+  "quote": "in some deserts it can get down to -4°C at night"
+ },
+ {
+  "id": "noct",
+  "claim": "Many desert animals sleep through the hot days and hunt at night",
+  "url": "https://www.nationalgeographic.org/encyclopedia/desert/",
+  "quote": "They sleep through the hot days and do their hunting and foraging at night"
+ },
+ {
+  "id": "fen1",
+  "claim": "The fennec is the smallest fox species",
+  "url": "https://en.wikipedia.org/wiki/Fennec_fox",
+  "quote": "The fennec is the smallest fox species"
+ },
+ {
+  "id": "fen2",
+  "claim": "Its ears lose heat and listen for prey under the ground",
+  "url": "https://en.wikipedia.org/wiki/Fennec_fox",
+  "quote": "serve to dissipate heat and listen for underground prey"
+ },
+ {
+  "id": "scor1",
+  "claim": "The deathstalker is one of the most dangerous scorpions",
+  "url": "https://en.wikipedia.org/wiki/Deathstalker",
+  "quote": "The deathstalker is one of the most dangerous species of scorpion."
+ },
+ {
+  "id": "scor2",
+  "claim": "Its sting is extraordinarily painful but normally would not kill a healthy adult",
+  "url": "https://en.wikipedia.org/wiki/Deathstalker",
+  "quote": "extraordinarily painful, it normally would not kill a healthy adult human"
+ },
+ {
+  "id": "glow",
+  "claim": "Scorpions glow blue-green under ultraviolet light",
+  "url": "https://en.wikipedia.org/wiki/Scorpion",
+  "quote": "Scorpions glow a vibrant blue-green when exposed to certain wavelengths of ultraviolet light"
+ },
+ {
+  "id": "vip1",
+  "claim": "The Saharan horned viper waits under the sand",
+  "url": "https://en.wikipedia.org/wiki/Cerastes_cerastes",
+  "quote": "typically an ambush predator, lying submerged in sand"
+ },
+ {
+  "id": "vip2",
+  "claim": "It has a horn over each eye",
+  "url": "https://en.wikipedia.org/wiki/Cerastes_cerastes",
+  "quote": "one over each eye"
+ },
+ {
+  "id": "sing",
+  "claim": "Some sand dunes make sounds of up to 105 decibels",
+  "url": "https://en.wikipedia.org/wiki/Singing_sand",
+  "quote": "up to 105 decibels, lasting as long as several minutes, that occurs in about 35 desert locations"
+ },
+ {
+  "id": "hump",
+  "claim": "Camel humps hold fat, not water",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "quote": "It is a common myth that a camel stores water in its hump"
+ },
+ {
+  "id": "drink",
+  "claim": "A dromedary can drink up to 114 litres in one sitting",
+  "url": "https://en.wikipedia.org/wiki/Dromedary",
+  "quote": "drinking up to 114 L (25 imp gal) in a single sitting, at a rate of 10-20 L"
+ },
+ {
+  "id": "fast",
+  "claim": "Camels can run at up to 65 km/h in short bursts",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "quote": "Camels can run at up to 65 km/h (40 mph) in short bursts"
+ },
+ {
+  "id": "wall",
+  "claim": "The front of a dust storm can be 1.6 km high",
+  "url": "https://en.wikipedia.org/wiki/Dust_storm",
+  "quote": "a wall of thick dust as much as 1.6 km"
+ },
+ {
+  "id": "wind",
+  "claim": "Haboob winds reach 35 to 100 km/h, with little warning",
+  "url": "https://en.wikipedia.org/wiki/Haboob",
+  "quote": "may approach suddenly with minimal warning"
+ },
+ {
+  "id": "nose",
+  "claim": "Long eyelashes and closing nostrils keep sand out",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "quote": "together with nostrils that can close, form a barrier against sand"
+ },
+ {
+  "id": "veil",
+  "claim": "The Tuareg veil stops the wearer breathing in sand",
+  "url": "https://en.wikipedia.org/wiki/Litham",
+  "quote": "It prevents the inhalation of wind-borne sand by its wearers in the Sahara region."
+ },
+ {
+  "id": "cave1",
+  "claim": "The Cave of Swimmers shows people who seem to swim",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+  "quote": "depictions of people with their limbs bent as if they were swimming"
+ },
+ {
+  "id": "cave2",
+  "claim": "The paintings are thousands of years old",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+  "quote": "It contains Neolithic pictographs"
+ },
+ {
+  "id": "green1",
+  "claim": "Grass, trees and lakes covered much of the Sahara",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "most of North Africa was covered by grass, trees, and lakes"
+ },
+ {
+  "id": "green2",
+  "claim": "This ended 6,000 to 5,000 years ago",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "The AHP ended 6,000-5,000 years ago"
+ },
+ {
+  "id": "green3",
+  "claim": "Hippos lived there",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "hippopotamuses"
+ },
+ {
+  "id": "whale1",
+  "claim": "Hundreds of early whale fossils at Wadi al-Hitan",
+  "url": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+  "quote": "hundreds of fossils of some of the earliest forms of whale"
+ },
+ {
+  "id": "whale2",
+  "claim": "Whales there had hind legs, feet and toes",
+  "url": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+  "quote": "the unexpected presence of hind legs, feet, and toes"
+ },
+ {
+  "id": "flood",
+  "claim": "Dry riverbeds can become torrents after a storm many kilometres away",
+  "url": "https://en.wikipedia.org/wiki/Desert",
+  "quote": "becoming raging torrents with surprising rapidity after a storm that may be many kilometers away"
+ },
+ {
+  "id": "oasis",
+  "claim": "Oases get water from springs, underground rivers or aquifers",
+  "url": "https://en.wikipedia.org/wiki/Oasis",
+  "quote": "springs, underground rivers, or aquifers"
+ },
+ {
+  "id": "fossil",
+  "claim": "The largest known store of fossil water lies under the Sahara",
+  "url": "https://en.wikipedia.org/wiki/Desert",
+  "quote": "under the Sahara Desert is the largest known accumulation of fossil water"
+ },
+ {
+  "id": "tua1",
+  "claim": "The Tuareg were described from the 10th century on",
+  "url": "https://en.wikipedia.org/wiki/Tuareg_people",
+  "quote": "available from at least the 10th century onwards"
+ },
+ {
+  "id": "tua2",
+  "claim": "Blue People: the dye in the veil can stain the skin",
+  "url": "https://en.wikipedia.org/wiki/Tuareg_people",
+  "quote": "sometimes stains the skin underneath giving it a blueish tint"
+ },
+ {
+  "id": "tea1",
+  "claim": "Mint tea is offered to guests and is popular with the Tuareg",
+  "url": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+  "quote": "offered to guests as a sign of hospitality"
+ },
+ {
+  "id": "tea2",
+  "claim": "Usually at least three glasses",
+  "url": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+  "quote": "Typically, at least three glasses of tea are served."
+ },
+ {
+  "id": "dates",
+  "claim": "Dried dates are 63 to 64% sugar",
+  "url": "https://en.wikipedia.org/wiki/Date_(fruit)",
+  "quote": "Containing 63-64% sugar by mass when dried"
+ }
+]

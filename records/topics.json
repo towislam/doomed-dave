@@ -6,7 +6,7 @@
  { "topic": "Stuck in quicksand", "theme": "nature attacks", "format": "short", "id": "quicksand", "status": "made" },
  { "topic": "One day as a caveman", "theme": "history", "format": "long", "id": "caveman", "clip": "caveman-clip", "status": "made" },
  { "topic": "The Titanic's last night", "theme": "history", "format": "long", "status": "open", "note": "never joke about the victims" },
- { "topic": "Lost in the Sahara for a week", "theme": "extreme places", "format": "long", "status": "open" },
+ { "topic": "Lost in the Sahara for a week", "theme": "extreme places", "format": "long", "id": "sahara", "clip": "sahara-clip", "status": "made", "followLine": true },
  { "topic": "First night alone on Mars", "theme": "space", "format": "long", "status": "open", "note": "must differ clearly from the Mars Short" },
  { "topic": "Falling into Jupiter", "theme": "space", "format": "short", "id": "jupiter", "status": "made" },
  { "topic": "One minute on Venus", "theme": "space", "format": "short", "id": "venus", "status": "made" },
@@ -17,6 +17,6 @@
  { "topic": "A Roman gladiator fight", "theme": "history", "format": "short", "id": "gladiator", "status": "made" },
  { "topic": "London in the Black Death", "theme": "history", "format": "short", "status": "open", "note": "never joke about the victims" },
  { "topic": "A week on a pirate ship", "theme": "history", "format": "short", "id": "pirates", "status": "made" },
- { "topic": "Caught in an avalanche", "theme": "nature attacks", "format": "short", "status": "open" },
+ { "topic": "Caught in an avalanche", "theme": "nature attacks", "format": "short", "id": "avalanche", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 1 },
  { "topic": "The day the dinosaurs died", "theme": "history", "format": "short", "id": "dinosaurs", "status": "made" }
 ]

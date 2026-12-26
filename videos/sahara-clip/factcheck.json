@@ -1,0 +1,15 @@
+{
+ "script": "492387da9ce063f1",
+ "pass": true,
+ "checked": "2026-12-26",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "c6: the source says camels can run \"up to\" 65 km/h in short bursts. The line is acceptable as written, but \"up to sixty-five kilometres an hour\" matches the source more closely.",
+  "Closing line and Facebook caption: \"His whole Sahara trip\" / \"Dave's whole Sahara trip is here\" suggests a longer trip than this one video shows. It is harmless as a joke, but \"Dave's Sahara trip is here\" avoids the implication. Also check that the {full video} placeholder is filled in before the post goes out.",
+  "h3: the survival time is clearly framed as a rule of thumb, and \"probably less\" is hedged, so it is presented as an estimate. The \"Day three\" in c1 fits this.",
+  "Mirage lines (b4) are supported by the evidence: hot air near the ground bends light, and the image is really the sky. The evidence also confirms that desert mirages occur.",
+  "c2/c3: the \"camels store water in their humps\" myth is set up and then corrected with a supported fact (the humps are fatty tissue). Nothing here is dangerous to copy.",
+  "The ending is a complete sentence, closes the camel gag, and does not need a restart to make sense."
+ ]
+}
