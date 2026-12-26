@@ -14,6 +14,8 @@ Known and correct, do not mention: the YouTube AI label is off on purpose (its r
 
 Also fail it if the last line is not a complete sentence, or if the story stops halfway, so that a viewer would think the video was cut off. An ending that only makes sense when the video starts again is not allowed.
 
+A short last line that asks viewers to follow Dave or subscribe, such as "Follow Dave. He dies again tomorrow.", is a joke and an allowed ending. A series name with a part number, such as "Dave in Space, part 2", is only a label: each video tells a complete story.
+
 Posts leave out sources and "our estimate" notes on purpose; the video itself must still say when a time is a guess.
 
 Do not fail it for obvious cartoon jokes about Dave, or for style. Put small remarks in "notes".

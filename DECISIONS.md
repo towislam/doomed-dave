@@ -35,6 +35,7 @@
 - At least one joke per Short, about one every 20-30 seconds in long videos. No gore; cut to a funny ending.
 - Dave survives about 1 time in 5.
 - Every claim has a saved source; estimates are called estimates.
+- To win subscribers (owner, 26 Dec 2026): about 1 in 3 new videos ends with one funny line to follow Dave, and new Shorts belong to a series such as "Dave in Space". Finished videos stay as they are. Details in `prompts/make-video.md`.
 
 ## 6. Thumbnails, titles and channel art (agreed 25 Dec 2026)
 - Thumbnail: Dave's panicked face on one side, the danger huge on the other, the survival time in large numbers with the red clock ring. Only a time that really appears in the video.

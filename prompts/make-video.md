@@ -21,6 +21,20 @@ Copy the structure of `videos/tornado` (Short) or `videos/caveman` (long).
 - Dave survives about 1 time in 5.
 - Do not write a guide to anything dangerous.
 
+### Follow line (owner, 26 Dec 2026)
+- About 1 in every 3 new videos ends with one short, funny line that gives a reason to follow. Look at the last two topics made since this rule: if neither has `"followLine": true` in `records/topics.json`, this video gets one. Otherwise leave it out.
+- It comes after the surprise, takes about 2 seconds, and is a complete sentence. It counts towards the length.
+- Shorts go to all four apps with the same sound, so say "follow", which fits everywhere: "Follow Dave. He dies again tomorrow." A long video is only on YouTube, so it says "subscribe", after "Would you beat Dave?".
+- New words each time, in Dave's humour. Never beg, never ask for likes, never "follow for more" or "like and subscribe".
+- Leave it out when real people died in the story (Titanic, Black Death, Pompeii) and give it to the next video instead. If Dave survives, do not say he dies "again" in this one.
+- With a follow line, the YouTube description of a Short may also say "Subscribe", once and in a funny way.
+
+### Series (owner, 26 Dec 2026)
+- Every new Short belongs to a series, by theme: space = "Dave in Space", history = "Dave in History", extreme places = "Dave on Holiday", nature attacks = "Dave vs Nature". A new theme gets a new name in the same style. For a story with real victims use the name only if it does not sound like a joke about them; if it does, leave the series out.
+- Parts count from 1, new videos only: the videos made before this rule are not renumbered. Save `"series": "Dave in Space", "part": 1` in `records/topics.json`; the next part is the highest saved one plus 1.
+- Show the series name and part as a small label in the first 2 seconds, clear of the clock, captions and Dave's face. Put it once in each app's text too, for example "Dave in Space, part 2". The title stays a strong hook without the part number.
+- Every part must make sense alone. Never end on a cliffhanger and never promise a certain next topic.
+
 ## 4. Pictures (`shots.mjs`)
 A new picture every 2 to 3 seconds. Its own places, danger, colours, music and jokes: draw new things, do not only change a colour. Look at them yourself: `node src/render.mjs <id> --budget 400 --sheet` writes `tmp/sheet-<id>.png`. Check that nothing covers the clock, the captions or Dave's face. A long video also needs `thumb.mjs` and a vertical clip (`format: "clip"`, `from: "<long id>"`, see `videos/caveman-clip`). Lines copied from the long video cost no new voice credits when `voice` is `"long"`.
 
@@ -30,4 +44,4 @@ Written separately for each app, no copying between apps. Never put sources, web
 ## 6. Make and check
 `node src/make.mjs <id> --budget <credits>` opens the sources, asks a separate Claude session for a fact check, makes the video and runs the quality gate. A pass puts the video in the queue. If it fails, fix the real problem and run it again. After 3 failed versions it is skipped by itself: take another topic. Never weaken a check to get a video through.
 
-Render one video at a time. Mark the topic as made, run `node src/check-staged.mjs`, commit the text files and push. Never publish anything yourself: only `src/publish.mjs` does that.
+Render one video at a time. Mark the topic as made, with its `followLine`, `series` and `part`, run `node src/check-staged.mjs`, commit the text files and push. Never publish anything yourself: only `src/publish.mjs` does that.
