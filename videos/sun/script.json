@@ -1,0 +1,125 @@
+{
+ "title": "Dave Went to the Sun at Night",
+ "format": "short",
+ "tempo": 1.28,
+ "topic": "landing on the sun",
+ "accent": "#7DFFEA",
+ "music": {
+  "seed": 177,
+  "bpm": 126,
+  "root": 49,
+  "mood": "silly"
+ },
+ "screen": [
+  "Dave landing on the Sun with a deckchair and sunglasses",
+  "a probe behind a heat shield",
+  "people on Earth waving at the Sun through special glasses",
+  "Dave as a burnt slice of toast",
+  "the label Dave in Space, part 1"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "one",
+   "v": 1,
+   "rate": 0.02
+  },
+  {
+   "line": "plan",
+   "on": "night",
+   "v": 0.7,
+   "hit": true,
+   "rate": 0.015,
+   "label": "OH NO"
+  },
+  {
+   "line": "cream",
+   "on": "fifty",
+   "v": 0.3,
+   "hit": true,
+   "rate": 0.01,
+   "label": "NOPE"
+  },
+  {
+   "line": "end",
+   "on": "toast",
+   "v": 0,
+   "hit": true,
+   "label": "POP!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You just landed on the *Sun*. Except there's nothing to *stand* on.",
+   "claims": [
+    "solid"
+   ]
+  },
+  {
+   "id": "clock",
+   "say": "We'd guess you have *one* second. So let's go in *slow* motion.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He came at *night*.",
+   "claims": []
+  },
+  {
+   "id": "cool",
+   "say": "The surface is about *five and a half thousand* degrees. And that's the *cool* bit.",
+   "claims": [
+    "surface"
+   ]
+  },
+  {
+   "id": "corona",
+   "say": "The gas high *above* it can reach *two million*. Why? It's one of the Sun's biggest *mysteries*.",
+   "claims": [
+    "corona",
+    "mystery"
+   ]
+  },
+  {
+   "id": "probe",
+   "say": "A NASA probe flew through that and didn't *melt*. The gas is so *thin*, it passes on little *heat*.",
+   "claims": [
+    "thin",
+    "flew"
+   ]
+  },
+  {
+   "id": "shield",
+   "say": "It also hides behind a *shield*. In its shade, it's about *thirty* degrees.",
+   "claims": [
+    "shade"
+   ]
+  },
+  {
+   "id": "cream",
+   "say": "Dave brought *sun cream*. Factor *fifty*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "light",
+   "say": "Wave *goodbye*! On Earth, they'll see it about *eight* minutes *late*.",
+   "claims": [
+    "light"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "By then, Dave is *toast*. The *burnt* kind.",
+   "claims": []
+  },
+  {
+   "id": "follow",
+   "say": "Follow Dave. He'll be back once he's *cooled down*.",
+   "claims": []
+  }
+ ]
+}

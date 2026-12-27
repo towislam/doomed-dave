@@ -1,0 +1,20 @@
+{
+ "id": "sun",
+ "pass": true,
+ "checked": "2026-12-27T03:14:08.619Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.8,
+  "mb": 13.6,
+  "longestShot": 3.1,
+  "averageShot": 1.7,
+  "firstSecondMovement": 72.8,
+  "loudness": -14.6,
+  "peak": -2.3,
+  "wordsHeard": 0.915,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.25
+ },
+ "video": "3aff9e04673db4741cd6b3f8",
+ "text": "4297f5e191024c78"
+}

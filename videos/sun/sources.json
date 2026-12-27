@@ -1,0 +1,50 @@
+[
+ {
+  "id": "solid",
+  "claim": "The Sun has no solid surface because it is a ball of plasma",
+  "url": "https://science.nasa.gov/sun/facts/",
+  "quote": "The Sun doesn't actually have a solid surface because it's a ball of plasma"
+ },
+ {
+  "id": "surface",
+  "claim": "The surface is a relatively cool 5,500 degrees Celsius",
+  "url": "https://science.nasa.gov/sun/facts/",
+  "quote": "the photosphere - is a relatively cool 10,000 °F (5,500 °C)"
+ },
+ {
+  "id": "corona",
+  "claim": "The corona reaches up to 2 million degrees Celsius",
+  "url": "https://science.nasa.gov/sun/facts/",
+  "quote": "The corona reaches up to 3.5 million °F (2 million °C)"
+ },
+ {
+  "id": "mystery",
+  "claim": "Why the corona gets hotter further from the surface is one of the Sun's biggest mysteries",
+  "url": "https://science.nasa.gov/sun/facts/",
+  "quote": "In one of the Sun's biggest mysteries, the Sun's outer atmosphere, the corona, gets hotter the farther it stretches from the surface"
+ },
+ {
+  "id": "thin",
+  "claim": "The corona is very hot but very thin, so it transfers little heat to the probe",
+  "url": "https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/",
+  "quote": "has an extremely high temperature but very low density"
+ },
+ {
+  "id": "flew",
+  "claim": "Parker Solar Probe made its closest approach to the Sun on 24 December 2024",
+  "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+  "quote": "PSP made its closest approach to the Sun, coming to a distance of 6.16 million km (3.83 million miles) from the surface"
+ },
+ {
+  "id": "shade",
+  "claim": "Behind the heat shield the spacecraft sits at about 30 degrees Celsius",
+  "url": "https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/",
+  "quote": "the spacecraft body will sit at a comfortable 85 F (30 C)"
+ },
+ {
+  "id": "light",
+  "claim": "Sunlight takes about 8 minutes and 20 seconds to reach us",
+  "url": "https://spaceplace.nasa.gov/all-about-the-sun/en/",
+  "quote": "it takes light about 8 minutes and 20 seconds for it to get to us"
+ }
+]

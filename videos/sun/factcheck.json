@@ -1,0 +1,16 @@
+{
+ "script": "4297f5e191024c78",
+ "pass": true,
+ "checked": "2026-12-27",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Lines 'cool', 'corona' and 'shade' give numbers without units (5,500, 2 million and 30 are all degrees Celsius). They match the evidence, but saying 'Celsius' once or twice would make it clearer, especially for US viewers who think in Fahrenheit.",
+  "The 'probe' line says the probe flew through gas that 'can reach two million' degrees. The evidence supports this: it survived the pass through the corona, and the corona has an extremely high temperature but low density. The wording is fair.",
+  "The 'light' line says 'about eight minutes late', which fits the evidence of about 8 minutes 20 seconds.",
+  "'He came at night' is a cartoon joke, since the Sun has no night. The Facebook caption builds on it ('It'll be dark, so it'll be cooler'), which matches the video's premise, so it is not misleading.",
+  "The 'clock' line says 'We'd guess', so the one-second survival time is clearly presented as a guess.",
+  "The ending is a complete sentence in the allowed 'Follow Dave' style. The story finishes with Dave toast, and 'Dave in Space, part 1' is only a label.",
+  "The posts' safety reminders not to look at the Sun are a good touch."
+ ]
+}
