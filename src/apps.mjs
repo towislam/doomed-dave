@@ -9,12 +9,14 @@ export const gql = async (send, query, variables) => (await okJson(await send("h
 let place; async function channel(service) { place ??= await (async () => { const { account } = await gql(get, "query { account { organizations { id } } }"), org = account.organizations[0].id; return { org, list: (await gql(get, "query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id service isDisconnected isLocked } }", { id: org })).channels }; })(); const c = place.list.find(c => c.service === service); if (!c || c.isDisconnected || c.isLocked) throw new Error(`Buffer: ${service} is not connected`); return { org: place.org, id: c.id }; }
 export const forgetBuffer = () => { place = undefined; };
 export const FB = "https://graph.facebook.com/v27.0/";
+// AI label per app, all off since 27 Dec 2026 (owner's decision, see DECISIONS.md section 8). If an app gives a warning, set that app to true.
+export const AI_LABEL = { instagram: false, facebook: false, tiktok: false };
 // The exact content of each post, also used by the dry run. No keys in here.
 export function describe(app, v, when) {
   if (app === "youtube") return { snippet: { title: v.title, description: v.text, tags: v.tags, categoryId: "24", defaultLanguage: "en-GB", defaultAudioLanguage: "en-GB" }, status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: false, license: "youtube", embeddable: true } };
-  if (app === "facebook") return { upload_phase: "finish", video_state: "SCHEDULED", scheduled_publish_time: Math.floor(when / 1000), is_ai_generated: true, title: v.title, description: v.text };
-  if (app === "instagram") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } } };
-  if (app === "tiktok") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { tiktok: { isAiGenerated: false } } }; // cartoon style with a generic voice needs no label there, see DECISIONS.md section 8
+  if (app === "facebook") return { upload_phase: "finish", video_state: "SCHEDULED", scheduled_publish_time: Math.floor(when / 1000), is_ai_generated: AI_LABEL.facebook, title: v.title, description: v.text };
+  if (app === "instagram") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: AI_LABEL.instagram } } };
+  if (app === "tiktok") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { tiktok: { isAiGenerated: AI_LABEL.tiktok } } };
   throw new Error("Unknown app " + app);
 }
 export const send = {

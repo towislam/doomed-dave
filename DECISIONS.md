@@ -60,7 +60,7 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 ## 8. Instagram and TikTok route (checked 25 Dec 2026)
 - TikTok refuses apps made only for someone's own account, and posts from unapproved apps stay private. So use Buffer, an already approved service.
 - Buffer free plan: $0, 3 channels, 10 queued posts per channel, API access for own scripts. We need 2 channels and 3 posts a day each.
-- Its API has an AI-generated label for both TikTok and Instagram. Instagram and Facebook: always set it.
+- Its API has an AI-generated label for both TikTok and Instagram. Instagram and Facebook: off since 27 Dec 2026 (owner's decision, after hearing the risk). Meta's rules (updated 2 Dec 2026) exempt cartoons and animations but require a label for realistic-sounding AI audio, and do not say which applies to a cartoon with an AI voice. The risk is that posts, or the whole account, stop being recommended. If Meta gives any warning, switch the label back on in `AI_LABEL` in `src/apps.mjs`, and add it to the posts Meta names. Dave cannot see Meta's warnings: the owner has to pass them on.
 - TikTok: off since 27 Dec 2026 (owner's wish). TikTok's Creator Academy (updated 26 Sep 2026) says no disclosure is needed for artistic styles or a generic text-to-speech voice; its help page only encourages it. A realistic scene or a voice like a real, known person would need the label again. Never claim that Dave is made without AI, and answer honestly if someone asks. TikTok also says the label does not change reach, so do not expect this to fix the views.
 - Instagram must be a Creator or business account for automatic Reels.
 - To test: automatic posting to a personal TikTok account. Buffer's own pages disagree on this.
@@ -87,11 +87,11 @@ All times are UK time (Europe/London, so they follow the clock changes).
 - Thursday 6 PM clashes on Facebook with Short 2. Agreed: that one Short moves to 8 PM on Thursdays.
 - Dave may change the times himself if other times get more views and followers. Agreed limits: use the owner's times for the first 2 weeks (owner's choice), then change one time at a time, only on real results, between 8 AM and 10 PM, and tell the owner on Telegram.
 - Everything must be finished and checked before its first posting time.
-- Long videos on Facebook (agreed): post a vertical clip of up to 90 seconds as a Reel, with the AI label, pointing to the full video on YouTube. Reason: no AI label is documented for longer Page videos.
+- Long videos on Facebook (agreed): post a vertical clip of up to 90 seconds as a Reel, pointing to the full video on YouTube. The original reason was that no AI label is documented for longer Page videos; the label has been off since 27 Dec 2026 (section 8).
 
 ## 11. Captions and hashtags (agreed 25 Dec 2026)
 - Dave writes the text for every video, separately for each app. No copy-paste between apps.
 - YouTube: title, short description, a few hashtags. No sources, links or "our estimate" notes in any post (owner, 25 Dec 2026). The sources stay on file and go to the owner on Telegram with the links. Short safety lines stay. Shorts that match a long video point to it.
 - Instagram, TikTok, Facebook: a short, funny caption that starts with a hook, one question for comments, 3-5 hashtags that really fit the video.
 - No misleading hashtags, no begging for likes, no repeated hashtag block on every post.
-- The quality gate checks spelling, length limits, facts and required AI labels.
+- The quality gate checks spelling, length limits, and facts.
