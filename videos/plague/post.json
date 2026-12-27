@@ -1,0 +1,52 @@
+{
+ "aiLabel": {
+  "instagram": true,
+  "tiktok": true,
+  "facebook": true,
+  "youtube": false
+ },
+ "youtube": {
+  "title": "Could You Survive the Black Death in London?",
+  "description": "London, 1348. No beak masks, no medicine and no idea what is going on. Dave trusts his nose.",
+  "hashtags": [
+   "#Shorts",
+   "#history",
+   "#blackdeath"
+  ],
+  "tags": [
+   "black death",
+   "london history",
+   "medieval history",
+   "plague",
+   "1348",
+   "history facts",
+   "cartoon"
+  ]
+ },
+ "instagram": {
+  "caption": "The famous beak mask? Wrong century.\n\nLondon in 1348 was a hard place to stay healthy, and flowers were not the answer.\n\nWhich history myth surprised you most?",
+  "hashtags": [
+   "#blackdeath",
+   "#medievalhistory",
+   "#londonhistory",
+   "#historyfacts"
+  ]
+ },
+ "tiktok": {
+  "caption": "POV: it's 1348 and your doctor hands you a bunch of flowers. Would you have trusted him?",
+  "hashtags": [
+   "#history",
+   "#medieval",
+   "#london",
+   "#cartoon"
+  ]
+ },
+ "facebook": {
+  "caption": "That famous plague doctor mask with the beak? It turned up about three centuries after the Black Death.\n\nDid you learn about the Black Death at school, and did anyone mention the flowers?",
+  "hashtags": [
+   "#history",
+   "#medieval",
+   "#blackdeath"
+  ]
+ }
+}

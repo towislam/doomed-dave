@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hot",
+  "claim": "The cave reaches up to 58 degrees Celsius with 90 to 99 percent humidity",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "with air temperatures reaching up to 58 °C (136 °F) with 90 to 99 percent humidity"
+ },
+ {
+  "id": "ten",
+  "claim": "Without protection people can only endure about ten minutes at a time",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "Without proper protection, people can only endure approximately ten minutes of exposure at a time"
+ },
+ {
+  "id": "lungs",
+  "claim": "In the hot, humid air, fluid starts to condense inside your lungs",
+  "url": "https://news.bbc.co.uk/1/hi/8466493.stm",
+  "quote": "the fluid starts to condense inside your lungs"
+ },
+ {
+  "id": "size",
+  "claim": "The largest crystal is 11.4 metres long with an estimated mass of 12 tonnes",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "The largest is 11.4 metres (37 ft), with a volume of about 5 cubic metres (180 ft), and an estimated mass of 12 tonnes"
+ },
+ {
+  "id": "magma",
+  "claim": "There is a magma chamber about 3 to 5 kilometres below the cave",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "an underground magma chamber which is approximately 3-5 kilometres (2-3 mi) below the cave"
+ },
+ {
+  "id": "suit",
+  "claim": "Suits cooled with melting ice gave scientists about half an hour",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "The cooling provided by melting ice was sufficient to provide about half an hour of autonomy"
+ },
+ {
+  "id": "bugs",
+  "claim": "Microbes found inside the crystals were likely trapped there at least 10,000 years ago",
+  "url": "https://www.bbc.com/news/science-environment-39013829",
+  "quote": "likely to have been encased in the striking shafts of gypsum at least 10,000 years ago"
+ },
+ {
+  "id": "flood",
+  "claim": "By October 2015 the mine had flooded again and the cave filled with water",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "quote": "As of October 2015, the mine had reflooded and the cavern filled once more with the water"
+ }
+]

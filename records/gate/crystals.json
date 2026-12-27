@@ -1,0 +1,20 @@
+{
+ "id": "crystals",
+ "pass": true,
+ "checked": "2026-12-27T03:19:10.151Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.7,
+  "mb": 13.6,
+  "longestShot": 3.1,
+  "averageShot": 1.9,
+  "firstSecondMovement": 50.1,
+  "loudness": -14.3,
+  "peak": -1.6,
+  "wordsHeard": 0.93,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.33
+ },
+ "video": "117e65d9aecc21c1763e8a34",
+ "text": "449e455060e313d2"
+}

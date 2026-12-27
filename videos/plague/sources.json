@@ -1,0 +1,74 @@
+[
+ {
+  "id": "london",
+  "claim": "The plague reached London in the autumn of 1348",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "The disease reached London in the autumn of 1348"
+ },
+ {
+  "id": "days",
+  "claim": "Symptoms often develop one to seven days after infection",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
+  "quote": "often develop symptoms after an incubation period of one to seven days"
+ },
+ {
+  "id": "street",
+  "claim": "London's streets were narrow and flowing with sewage, and houses were overcrowded",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "the streets were narrow and flowing with sewage, and houses were overcrowded and poorly ventilated"
+ },
+ {
+  "id": "flowers",
+  "claim": "Physicians who believed in bad air had patients smell strong herbs, including sweet-smelling flowers",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "one way treatment would be addressed was through having the patient smell strong-smelled herbs"
+ },
+ {
+  "id": "air",
+  "claim": "The Paris medical faculty blamed a great pestilence in the air",
+  "url": "https://en.wikipedia.org/wiki/Black_Death",
+  "quote": "a conjunction of planets had caused \"a great pestilence in the air\" (miasma theory)"
+ },
+ {
+  "id": "mask",
+  "claim": "The first known written description of a herb-filled beak mask dates from 1656 to 1658",
+  "url": "https://en.wikipedia.org/wiki/Plague_doctor",
+  "quote": "The first known written description of an herbal-stuffed beak mask was during the 1656-1658 epidemic in Rome"
+ },
+ {
+  "id": "mask2",
+  "claim": "There is no evidence that medieval plague doctors wore the costume",
+  "url": "https://en.wikipedia.org/wiki/Plague_doctor",
+  "quote": "There is no evidence linking the early modern archetypal image of the plague doctor costume to medieval plague doctors"
+ },
+ {
+  "id": "flea",
+  "claim": "Plague bacteria are carried by fleas",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "These bacteria are carried by fleas"
+ },
+ {
+  "id": "third",
+  "claim": "One estimate of the death rate in England is around one third of the population",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "estimated the death rate to have been around one third of the population"
+ },
+ {
+  "id": "more",
+  "claim": "Other historians think it was higher, about 45 per cent",
+  "url": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+  "quote": "believed a number closer to 45 per cent would be more realistic"
+ },
+ {
+  "id": "cure",
+  "claim": "Antibiotics work against plague bacteria",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
+  "quote": "Antibiotic treatment is effective against plague bacteria"
+ },
+ {
+  "id": "loss",
+  "claim": "14th-century healers were at a loss to explain or stop the disease",
+  "url": "https://en.wikipedia.org/wiki/Black_Death",
+  "quote": "14th-century healers and governments were at a loss to explain or stop the disease"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "id": "plague",
+ "pass": true,
+ "checked": "2026-12-27T03:18:40.732Z",
+ "problems": [],
+ "info": {
+  "seconds": 44,
+  "mb": 11.1,
+  "longestShot": 3,
+  "averageShot": 1.8,
+  "firstSecondMovement": 75.8,
+  "loudness": -14.8,
+  "peak": -2.1,
+  "wordsHeard": 0.96,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.26
+ },
+ "video": "a55bd5a8f6f3a55451f19abc",
+ "text": "10fe2d3c4008a7c3"
+}

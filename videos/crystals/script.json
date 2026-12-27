@@ -1,0 +1,124 @@
+{
+ "title": "This Crystal Cave Tries to Cook You",
+ "format": "short",
+ "tempo": 1.3,
+ "topic": "Mexico's giant crystal cave",
+ "accent": "#6BFFB0",
+ "music": {
+  "seed": 204,
+  "bpm": 108,
+  "root": 43,
+  "mood": "epic"
+ },
+ "screen": [
+  "giant white crystals in a hot cave",
+  "Dave as a tourist with a cowboy hat and a suitcase",
+  "a scientist in a suit with ice cubes",
+  "Dave with a melted ice lolly",
+  "sleepy cartoon microbes in a crystal",
+  "the label Dave on Holiday, part 1"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "ten",
+   "v": 600,
+   "rate": 1
+  },
+  {
+   "line": "plan",
+   "on": "home",
+   "v": 420,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "lolly",
+   "on": "four",
+   "v": 120,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "dave",
+   "v": 0,
+   "hit": true,
+   "label": "BLUB"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You've found a cave of *giant crystals*. And it's slowly *cooking* you.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "It gets up to *fifty-eight* degrees in here. Without a special suit, you have about *ten* minutes.",
+   "claims": [
+    "hot",
+    "ten"
+   ]
+  },
+  {
+   "id": "lungs",
+   "say": "The air is so *wet* that water can form inside your *lungs*.",
+   "claims": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He'll take one crystal *home*.",
+   "claims": []
+  },
+  {
+   "id": "size",
+   "say": "The biggest is over *eleven* metres long. It weighs about *twelve* tonnes.",
+   "claims": [
+    "size"
+   ]
+  },
+  {
+   "id": "magma",
+   "say": "Why so hot? There's *magma* a few kilometres *below*.",
+   "claims": [
+    "magma"
+   ]
+  },
+  {
+   "id": "suit",
+   "say": "Scientists wore suits cooled with *ice*. They worked for about *half an hour*.",
+   "claims": [
+    "suit"
+   ]
+  },
+  {
+   "id": "lolly",
+   "say": "Dave brought an ice *lolly*. It lasted *four* seconds.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "bugs",
+   "say": "Inside the crystals, scientists found *microbes*. Probably stuck there for at least *ten thousand* years.",
+   "claims": [
+    "bugs"
+   ]
+  },
+  {
+   "id": "flood",
+   "say": "By late *2015*, the mine had *flooded*, and the cave filled with *water*.",
+   "claims": [
+    "flood"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "And Dave is still *inside*.",
+   "claims": []
+  }
+ ]
+}

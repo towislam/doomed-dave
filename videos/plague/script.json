@@ -1,0 +1,131 @@
+{
+ "title": "Could You Survive the Black Death in London?",
+ "format": "short",
+ "tempo": 1.32,
+ "topic": "London in the Black Death",
+ "accent": "#F7B2FF",
+ "music": {
+  "seed": 191,
+  "bpm": 104,
+  "root": 38,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "a narrow medieval London street",
+  "Dave sniffing flowers",
+  "a beaked mask on a museum stand marked 1656",
+  "a giant cartoon flea",
+  "Dave holding a pet rat",
+  "nine simple figures, three of them fading out",
+  "fleas packing suitcases and leaving Dave"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "six",
+   "v": 518400
+  },
+  {
+   "line": "plan",
+   "on": "flowers",
+   "v": 345600,
+   "hit": true,
+   "label": "-2 DAYS"
+  },
+  {
+   "line": "rat",
+   "on": "rat",
+   "v": 172800,
+   "hit": true,
+   "label": "-2 DAYS"
+  },
+  {
+   "line": "end",
+   "on": "left",
+   "v": 8553600,
+   "gain": true,
+   "label": "PHEW!"
+  }
+ ],
+ "clockScale": "log",
+ "lines": [
+  {
+   "id": "hook",
+   "say": "It's *1348*. You live in *London*. And the *plague* has just arrived.",
+   "claims": [
+    "london"
+   ]
+  },
+  {
+   "id": "clock",
+   "say": "Symptoms can start *one* to *seven* days after infection. Let's guess you have *six*.",
+   "claims": [
+    "days"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "city",
+   "say": "The streets are *narrow*, and flowing with *sewage*. The houses are *packed*.",
+   "claims": [
+    "street"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He sniffs some *flowers*.",
+   "claims": []
+  },
+  {
+   "id": "air",
+   "say": "Doctors really *tried* that. Many blamed the plague on *bad air*.",
+   "claims": [
+    "flowers",
+    "air"
+   ]
+  },
+  {
+   "id": "mask",
+   "say": "Where's the scary *beak mask*? You're too *early*. That came about *three hundred* years later.",
+   "claims": [
+    "mask",
+    "mask2"
+   ]
+  },
+  {
+   "id": "flea",
+   "say": "The real danger was *tiny* bacteria, often carried by *fleas*.",
+   "claims": [
+    "flea"
+   ]
+  },
+  {
+   "id": "rat",
+   "say": "And Dave just adopted a *rat*.",
+   "claims": []
+  },
+  {
+   "id": "toll",
+   "say": "It killed about a *third* of England. Maybe *more*.",
+   "claims": [
+    "third",
+    "more"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "cure",
+   "say": "Today, *antibiotics* can treat plague. Back then, healers had no *answers*.",
+   "claims": [
+    "cure",
+    "loss"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "And Dave? He smelled so *bad* that even his fleas *left*.",
+   "claims": []
+  }
+ ]
+}
