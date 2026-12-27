@@ -1,0 +1,131 @@
+{
+ "title": "Dave Hid From Lightning Under a Tree",
+ "format": "short",
+ "tempo": 1.27,
+ "topic": "struck by lightning",
+ "accent": "#E6FF3D",
+ "music": {
+  "seed": 163,
+  "bpm": 118,
+  "root": 44,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "Dave on a hilltop with an umbrella in a thunderstorm",
+  "lightning jumping from a tree to Dave",
+  "a park ranger with smoking hair and a bear holding a fish",
+  "a bear driving Dave's car",
+  "the label Dave vs Nature, part 2"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "thirty",
+   "v": 30,
+   "rate": 0.6
+  },
+  {
+   "line": "tree",
+   "on": "second",
+   "v": 12,
+   "hit": true,
+   "rate": 0.4
+  },
+  {
+   "line": "crouch",
+   "on": "safer",
+   "v": 5,
+   "hit": true,
+   "rate": 0.3
+  },
+  {
+   "line": "car",
+   "on": "car",
+   "v": 60,
+   "gain": true,
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "car",
+   "v": 0,
+   "hit": true,
+   "label": "ZAP!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're on a hill. In a *thunderstorm*. And you're the *tallest* thing up there.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "We'd guess you have *thirty* seconds until the next *bolt*.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "heat",
+   "say": "It can heat the air to *five* times hotter than the surface of the *Sun*.",
+   "claims": [
+    "heat"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He hides under a *tree*.",
+   "claims": []
+  },
+  {
+   "id": "tree",
+   "say": "That's the *second* biggest cause of lightning *casualties*.",
+   "claims": [
+    "tree"
+   ]
+  },
+  {
+   "id": "jump",
+   "say": "The bolt hits the *tree*. Then part of it can *jump* to *you*.",
+   "claims": [
+    "side"
+   ]
+  },
+  {
+   "id": "crouch",
+   "say": "So he *crouches*. That doesn't make you any *safer* either.",
+   "claims": [
+    "crouch"
+   ]
+  },
+  {
+   "id": "car",
+   "say": "Get inside a solid *building*. Or a hard-topped *car*, with the windows *shut*.",
+   "claims": [
+    "crouch",
+    "car"
+   ]
+  },
+  {
+   "id": "roy",
+   "say": "One American park *ranger* was reportedly struck *seven* times. And *survived* them all.",
+   "claims": [
+    "seven"
+   ]
+  },
+  {
+   "id": "bear",
+   "say": "The last time, his hair was on *fire*. And a *bear* tried to steal his *fish*.",
+   "claims": [
+    "bear",
+    "fire"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So Dave runs for his *car*. The *bear* is already *driving* it.",
+   "claims": []
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "lightning",
+ "pass": true,
+ "checked": "2026-12-27T03:11:38.886Z",
+ "problems": [],
+ "info": {
+  "seconds": 43.4,
+  "mb": 15.5,
+  "longestShot": 2.7,
+  "averageShot": 1.8,
+  "firstSecondMovement": 130.9,
+  "loudness": -14.3,
+  "peak": -1.7,
+  "wordsHeard": 0.948,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.23
+ },
+ "video": "099ac82d2da17d5a2ea2b935",
+ "text": "58421832ea2e420d"
+}

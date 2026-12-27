@@ -1,0 +1,50 @@
+[
+ {
+  "id": "heat",
+  "claim": "Lightning can heat the air to 50,000 F, five times hotter than the surface of the Sun",
+  "url": "https://www.weather.gov/safety/lightning-temperature",
+  "quote": "lightning can heat the air it passes through to 50,000 degrees Fahrenheit (5 times hotter than the surface of the sun)"
+ },
+ {
+  "id": "tree",
+  "claim": "Being under a tree is the second leading cause of lightning casualties",
+  "url": "https://www.weather.gov/safety/lightning-myths",
+  "quote": "Being underneath a tree is the second leading cause of lightning casualties"
+ },
+ {
+  "id": "side",
+  "claim": "In a side flash, part of the current jumps from a taller object to the person, often someone sheltering under a tree",
+  "url": "https://www.weather.gov/safety/lightning-struck",
+  "quote": "a portion of the current jumps from taller object to the victim"
+ },
+ {
+  "id": "crouch",
+  "claim": "Crouching does not make you safer; run to a substantial building or hard-topped vehicle",
+  "url": "https://www.weather.gov/safety/lightning-myths",
+  "quote": "Crouching doesn't make you any safer outdoors. Run to a substantial building or hard topped vehicle"
+ },
+ {
+  "id": "car",
+  "claim": "A hard-topped metal vehicle with closed windows protects the people inside",
+  "url": "https://www.weather.gov/safety/lightning-cars",
+  "quote": "the outer metal shell of hard-topped metal vehicles does provide protection to those inside a vehicle with the windows closed"
+ },
+ {
+  "id": "seven",
+  "claim": "Park ranger Roy Sullivan was claimed to have survived seven lightning strikes",
+  "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+  "quote": "Sullivan was claimed to have survived being struck by lightning seven times"
+ },
+ {
+  "id": "fire",
+  "claim": "The seventh strike, in 1977, set his hair on fire while he was fishing",
+  "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+  "quote": "The lightning hit the top of his head, set his hair on fire"
+ },
+ {
+  "id": "bear",
+  "claim": "Then a bear tried to steal trout from his fishing line",
+  "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+  "quote": "a bear approached the pond and tried to steal trout from his fishing line"
+ }
+]
