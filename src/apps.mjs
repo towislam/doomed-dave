@@ -14,7 +14,7 @@ export function describe(app, v, when) {
   if (app === "youtube") return { snippet: { title: v.title, description: v.text, tags: v.tags, categoryId: "24", defaultLanguage: "en-GB", defaultAudioLanguage: "en-GB" }, status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: false, license: "youtube", embeddable: true } };
   if (app === "facebook") return { upload_phase: "finish", video_state: "SCHEDULED", scheduled_publish_time: Math.floor(when / 1000), is_ai_generated: true, title: v.title, description: v.text };
   if (app === "instagram") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } } };
-  if (app === "tiktok") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { tiktok: { isAiGenerated: true } } };
+  if (app === "tiktok") return { text: v.text, schedulingType: "automatic", mode: "customScheduled", dueAt: when.toISOString(), metadata: { tiktok: { isAiGenerated: false } } }; // cartoon style with a generic voice needs no label there, see DECISIONS.md section 8
   throw new Error("Unknown app " + app);
 }
 export const send = {

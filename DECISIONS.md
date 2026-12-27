@@ -60,7 +60,8 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 ## 8. Instagram and TikTok route (checked 25 Dec 2026)
 - TikTok refuses apps made only for someone's own account, and posts from unapproved apps stay private. So use Buffer, an already approved service.
 - Buffer free plan: $0, 3 channels, 10 queued posts per channel, API access for own scripts. We need 2 channels and 3 posts a day each.
-- Its API has an AI-generated label for both TikTok and Instagram. Always set it: the labels are required there.
+- Its API has an AI-generated label for both TikTok and Instagram. Instagram and Facebook: always set it.
+- TikTok: off since 27 Dec 2026 (owner's wish). TikTok's Creator Academy (updated 26 Sep 2026) says no disclosure is needed for artistic styles or a generic text-to-speech voice; its help page only encourages it. A realistic scene or a voice like a real, known person would need the label again. Never claim that Dave is made without AI, and answer honestly if someone asks. TikTok also says the label does not change reach, so do not expect this to fix the views.
 - Instagram must be a Creator or business account for automatic Reels.
 - To test: automatic posting to a personal TikTok account. Buffer's own pages disagree on this.
 - Same publish time everywhere: YouTube scheduled publishing plus Buffer's scheduled time.
