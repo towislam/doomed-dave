@@ -13,9 +13,10 @@ import { loadScript, readJson } from "./timeline.mjs";
 export const LEAD = 45 * 60e3, LATE = 3 * 3600e3; // sent at most 45 minutes early, so the stop switch still means something
 export const APPS = { short: ["youtube", "instagram", "tiktok", "facebook"], long: ["youtube"], clip: ["facebook"] };
 export function slots(date) { // agreed times, section 10 of DECISIONS.md. A records/times.json may move one time later on.
-  const t = { instagram: ["12:00", "19:00"], facebook: ["13:00", weekday(date) === 4 ? "20:00" : "18:00"], youtube: ["16:00", "19:00"], tiktok: ["16:00", "19:00"], ...read("records/times.json", {}) }, out = [];
-  for (const app of APPS.short) t[app].forEach((time, n) => out.push({ kind: "short", n: n + 1, app, date, when: london(date, time) }));
-  const long = { 0: "10:00", 4: "18:00" }[weekday(date)]; if (long) out.push({ kind: "long", n: 1, app: "youtube", date, when: london(date, long) }, { kind: "clip", n: 1, app: "facebook", date, when: london(date, long) });
+  const day = weekday(date), third = date >= "2026-12-27"; // the third Short started on 27 Dec 2026
+  const t = { instagram: ["12:00", "19:00", "21:30"], facebook: ["13:00", day === 4 ? "20:00" : "18:00", day === 0 ? "08:00" : "09:00"], youtube: ["16:00", "19:00", "21:00"], tiktok: ["16:00", "19:00", "22:00"], ...read("records/times.json", {}) }, out = [];
+  for (const app of APPS.short) t[app].slice(0, third ? 3 : 2).forEach((time, n) => out.push({ kind: "short", n: n + 1, app, date, when: london(date, time) }));
+  const long = { 0: "10:00", 4: "18:00" }[day]; if (long) out.push({ kind: "long", n: 1, app: "youtube", date, when: london(date, long) }, { kind: "clip", n: 1, app: "facebook", date, when: london(date, long) });
   return out.sort((a, b) => a.when - b.when);
 }
 export function passed(id) { const g = read(`records/gate/${id}.json`), f = at(`output/${id}.mp4`); return !!g?.pass && existsSync(f) && g.video === fileHash(f) && g.text === scriptHash(id); }

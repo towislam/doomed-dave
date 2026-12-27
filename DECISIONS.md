@@ -59,7 +59,7 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 
 ## 8. Instagram and TikTok route (checked 25 Dec 2026)
 - TikTok refuses apps made only for someone's own account, and posts from unapproved apps stay private. So use Buffer, an already approved service.
-- Buffer free plan: $0, 3 channels, 10 queued posts per channel, API access for own scripts. We need 2 channels and about 2 posts a day each.
+- Buffer free plan: $0, 3 channels, 10 queued posts per channel, API access for own scripts. We need 2 channels and 3 posts a day each.
 - Its API has an AI-generated label for both TikTok and Instagram. Always set it: the labels are required there.
 - Instagram must be a Creator or business account for automatic Reels.
 - To test: automatic posting to a personal TikTok account. Buffer's own pages disagree on this.
@@ -73,12 +73,14 @@ Owner's changes, 25 Dec 2026: videos go live (public), the owner does not want t
 ## 10. Posting times (owner's decision, 25 Dec 2026; replaces "all apps at the same time")
 All times are UK time (Europe/London, so they follow the clock changes).
 
-| App | Short 1 | Short 2 |
-|---|---|---|
-| Instagram | 12 PM | 7 PM |
-| Facebook | 1 PM | 6 PM |
-| YouTube | 4 PM | 7 PM |
-| TikTok | 4 PM | 7 PM |
+| App | Short 1 | Short 2 | Short 3 (from 27 Dec 2026) |
+|---|---|---|---|
+| Instagram | 12 PM | 7 PM | 9:30 PM |
+| Facebook | 1 PM | 6 PM | 9 AM, Sunday 8 AM |
+| YouTube | 4 PM | 7 PM | 9 PM |
+| TikTok | 4 PM | 7 PM | 10 PM |
+
+- Short 3 was asked for by the owner on 27 Dec 2026. Its times come from Buffer (posts worldwide, local time) and Sprout Social (UK engagement), checked that day. The studies disagree and do not measure Reels apart, so these are starting points for our own results. Short 3 stays at least 2 hours from every other post on the same app; that is why Facebook is 8 AM on Sundays (its clip is at 10 AM).
 
 - Long videos: YouTube, Sunday 10 AM and Thursday 6 PM. Facebook gets a clip at the same times (see below).
 - Thursday 6 PM clashes on Facebook with Short 2. Agreed: that one Short moves to 8 PM on Thursdays.
