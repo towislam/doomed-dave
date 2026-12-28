@@ -1,0 +1,115 @@
+{
+ "title": "The Worst Place to Hide From Vikings",
+ "format": "short",
+ "tempo": 1.28,
+ "topic": "a Viking raid",
+ "accent": "#8CE0FF",
+ "music": {
+  "seed": 233,
+  "bpm": 120,
+  "root": 40,
+  "mood": "epic"
+ },
+ "screen": [
+  "a Viking longship with a striped sail landing on a beach",
+  "a Viking helmet without horns",
+  "a Viking in a bathtub",
+  "Dave hiding in a treasure chest",
+  "the label Dave in History, part 1"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "five",
+   "v": 300,
+   "rate": 1
+  },
+  {
+   "line": "bad",
+   "on": "silver",
+   "v": 120,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "back",
+   "on": "back",
+   "v": 30,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "took",
+   "v": 0,
+   "hit": true,
+   "label": "TAKEN!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "There's a ship off your *beach*. It's full of *Vikings*. And it isn't *stopping*.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "Their ships can land right on the *sand*. We'd guess you have *five* minutes.",
+   "claims": [
+    "beach"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "horns",
+   "say": "Don't look for *horns*. The only preserved Viking helmet doesn't have *any*.",
+   "claims": [
+    "horns"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He hides in the *monastery*.",
+   "claims": []
+  },
+  {
+   "id": "bad",
+   "say": "Monasteries often held lots of *silver*. And they were less well *defended* than trading towns.",
+   "claims": [
+    "silver"
+   ]
+  },
+  {
+   "id": "bath",
+   "say": "Dave hopes they'll *smell* him first. But Viking men reportedly had a bath on *Saturdays*.",
+   "claims": [
+    "bath"
+   ]
+  },
+  {
+   "id": "pay",
+   "say": "So he *pays* them to leave. England tried that in *991*, with about *three* tonnes of silver.",
+   "claims": [
+    "pay"
+   ]
+  },
+  {
+   "id": "back",
+   "say": "*Three* years later, they came *back*.",
+   "claims": [
+    "back"
+   ]
+  },
+  {
+   "id": "chest",
+   "say": "Dave has one last *idea*. He hides in the *treasure* chest.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "Guess what the Vikings took *home*.",
+   "claims": []
+  }
+ ]
+}

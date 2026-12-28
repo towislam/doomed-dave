@@ -1,0 +1,38 @@
+[
+ {
+  "id": "beach",
+  "claim": "Viking longships could land on beaches",
+  "url": "https://en.wikipedia.org/wiki/Longship",
+  "quote": "allowed navigation in waters only one metre deep and permitted arbitrary beach landings"
+ },
+ {
+  "id": "horns",
+  "claim": "There is only one preserved helmet from the Viking Age, and it has no horns",
+  "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/",
+  "quote": "there is only one preserved helmet from the Viking Age and this does not have horns"
+ },
+ {
+  "id": "silver",
+  "claim": "Monasteries often held large amounts of silver and were less well defended than trading towns",
+  "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/expeditions-and-raids/robbery-of-churches-and-monasteries/",
+  "quote": "The monasteries often contained large amounts of ecclesiastical silver and were not as well defended as the trading towns"
+ },
+ {
+  "id": "bath",
+  "claim": "Viking men took a bath on Saturdays",
+  "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-people/appearance/",
+  "quote": "they took a bath on Saturdays, combed their hair and were well dressed"
+ },
+ {
+  "id": "pay",
+  "claim": "England paid 10,000 Roman pounds of silver in 991 to buy off the Vikings",
+  "url": "https://en.wikipedia.org/wiki/Danegeld",
+  "quote": "An English payment of 10,000 Roman pounds (3,300 kg) of silver was first made in 991"
+ },
+ {
+  "id": "back",
+  "claim": "The Danes returned in 994",
+  "url": "https://en.wikipedia.org/wiki/Danegeld",
+  "quote": "In 994 the Danes, under King Swein Forkbeard and Olav Tryggvason, returned"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "id": "vikings",
+ "pass": true,
+ "checked": "2026-12-28T03:16:17.943Z",
+ "problems": [],
+ "info": {
+  "seconds": 40.8,
+  "mb": 10.6,
+  "longestShot": 3,
+  "averageShot": 1.9,
+  "firstSecondMovement": 56.5,
+  "loudness": -14.7,
+  "peak": -2,
+  "wordsHeard": 0.975,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.24
+ },
+ "video": "36b0f5f5345575a2d0c281f7",
+ "text": "9563500fb8b1b783"
+}
