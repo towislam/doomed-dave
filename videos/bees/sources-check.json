@@ -1,0 +1,14 @@
+{
+ "checked": "2026-12-28",
+ "sources": "b6fa38aa6a61b7f8",
+ "results": {
+  "fast": "found",
+  "chase": "found",
+  "wait": "found",
+  "alarm": "found",
+  "banana": "found",
+  "swat": "found",
+  "run": "found",
+  "shelter": "found"
+ }
+}

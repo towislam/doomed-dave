@@ -25,5 +25,12 @@
  { "topic": "A Viking raid", "theme": "history", "format": "short", "id": "vikings", "status": "made", "followLine": false, "series": "Dave in History", "part": 1 },
  { "topic": "A night alone in the Amazon", "theme": "extreme places", "format": "short", "id": "amazon", "status": "made", "followLine": false, "series": "Dave on Holiday", "part": 2 },
  { "topic": "One day on Mercury", "theme": "space", "format": "short", "id": "mercury", "status": "made", "followLine": true, "series": "Dave in Space", "part": 2 },
- { "topic": "Chased by killer bees", "theme": "nature attacks", "format": "short", "status": "open" }
+ { "topic": "Chased by killer bees", "theme": "nature attacks", "format": "short", "id": "bees", "status": "made", "followLine": true, "series": "Dave vs Nature", "part": 3 },
+ { "topic": "Swimming on Titan, Saturn's moon", "theme": "space", "format": "short", "status": "open", "note": "must differ clearly from Jupiter and Venus" },
+ { "topic": "The windy planet Neptune", "theme": "space", "format": "short", "status": "open", "note": "must differ clearly from Jupiter" },
+ { "topic": "Building a pyramid in ancient Egypt", "theme": "history", "format": "short", "status": "open" },
+ { "topic": "Defending a medieval castle", "theme": "history", "format": "short", "status": "open", "note": "must differ clearly from the Viking raid" },
+ { "topic": "Too close to a hippo", "theme": "nature attacks", "format": "short", "status": "open" },
+ { "topic": "Meeting a Komodo dragon", "theme": "nature attacks", "format": "short", "status": "open" },
+ { "topic": "Adrift at sea on a raft", "theme": "extreme places", "format": "long", "status": "open", "note": "never joke about real victims" }
 ]

@@ -1,0 +1,130 @@
+{
+ "title": "Dave Took a Banana to Meet Killer Bees",
+ "format": "short",
+ "tempo": 1.28,
+ "topic": "chased by killer bees",
+ "accent": "#FFD400",
+ "music": {
+  "seed": 259,
+  "bpm": 128,
+  "root": 45,
+  "mood": "silly"
+ },
+ "screen": [
+  "a bee nest in a tree and an angry swarm",
+  "Dave in a pond with a straw while bees wait above",
+  "Dave holding a banana",
+  "a flower shop",
+  "the label Dave vs Nature, part 3"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "twenty",
+   "v": 20,
+   "rate": 0.7
+  },
+  {
+   "line": "plan",
+   "on": "pond",
+   "v": 12,
+   "hit": true,
+   "rate": 0.4
+  },
+  {
+   "line": "lunch",
+   "on": "lunch",
+   "v": 4,
+   "hit": true,
+   "rate": 0.2
+  },
+  {
+   "line": "run",
+   "on": "run",
+   "v": 30,
+   "gain": true,
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "sells",
+   "v": 0,
+   "hit": true,
+   "label": "BZZZ!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You've just bumped a *bee* nest. And these are *killer* bees.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "We'd guess you have *twenty* seconds. They react *faster* than other honey bees.",
+   "claims": [
+    "fast"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "chase",
+   "say": "And they can chase you for *hundreds* of metres.",
+   "claims": [
+    "chase"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He jumps in a *pond*.",
+   "claims": []
+  },
+  {
+   "id": "wait",
+   "say": "Bad idea. They may hang around for *thirty* minutes. Dave can hold his breath for *nine* seconds.",
+   "claims": [
+    "wait"
+   ],
+   "joke": true
+  },
+  {
+   "id": "smell",
+   "say": "When a bee *stings*, it gives off an *alarm* smell. That can call in *more* bees.",
+   "claims": [
+    "alarm"
+   ]
+  },
+  {
+   "id": "banana",
+   "say": "And it smells like a *banana*.",
+   "claims": [
+    "banana"
+   ]
+  },
+  {
+   "id": "lunch",
+   "say": "Guess what Dave brought for *lunch*.",
+   "claims": []
+  },
+  {
+   "id": "run",
+   "say": "So don't *swat*. Cover your head and *run*, straight to a car or a building.",
+   "claims": [
+    "swat",
+    "run",
+    "shelter"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "Dave runs into the nearest *shop*. It sells *flowers*.",
+   "claims": []
+  },
+  {
+   "id": "follow",
+   "say": "Follow Dave. The *bees* already are.",
+   "claims": []
+  }
+ ]
+}

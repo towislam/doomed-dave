@@ -1,0 +1,50 @@
+[
+ {
+  "id": "fast",
+  "claim": "Africanized honey bees react to disturbances faster than other honey bees",
+  "url": "https://en.wikipedia.org/wiki/Africanized_bee",
+  "quote": "typically much more defensive, react to disturbances faster"
+ },
+ {
+  "id": "chase",
+  "claim": "They chase people farther than other honey bees, up to 400 m",
+  "url": "https://en.wikipedia.org/wiki/Africanized_bee",
+  "quote": "chase people farther than other varieties of honey bees, up to 400 m"
+ },
+ {
+  "id": "wait",
+  "claim": "Do not hide in water, because bees may take thirty minutes or longer to leave",
+  "url": "https://sfyl.ifas.ufl.edu/natural-resources/africanized-honey-bees/",
+  "quote": "do not hide in thick underbrush or water as it may take the bees thirty minutes or longer to leave an area"
+ },
+ {
+  "id": "alarm",
+  "claim": "A sting releases alarm pheromones, which may attract other bees",
+  "url": "https://en.wikipedia.org/wiki/Bee_sting",
+  "quote": "The release of alarm pheromones near a hive may attract other bees to the location"
+ },
+ {
+  "id": "banana",
+  "claim": "The alarm pheromone released with a sting smells like a banana",
+  "url": "https://en.wikipedia.org/wiki/Bee_sting",
+  "quote": "The alarm pheromone emitted when a bee stings another animal smells like a banana"
+ },
+ {
+  "id": "swat",
+  "claim": "Avoid swatting at bees",
+  "url": "https://www.sandiegocounty.gov/content/sdc/awm/bees/african-honey-bees.html",
+  "quote": "Avoid flailing your arms or swatting at bees"
+ },
+ {
+  "id": "run",
+  "claim": "Run away quickly by a direct route to shelter and cover your head",
+  "url": "https://www.sandiegocounty.gov/content/sdc/awm/bees/african-honey-bees.html",
+  "quote": "Run away quickly, using a direct route to shelter"
+ },
+ {
+  "id": "shelter",
+  "claim": "Shelter means an enclosed place such as a building or vehicle",
+  "url": "https://sfyl.ifas.ufl.edu/natural-resources/africanized-honey-bees/",
+  "quote": "Look for enclosed locations, such as a building or vehicle"
+ }
+]

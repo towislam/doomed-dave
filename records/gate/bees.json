@@ -1,0 +1,20 @@
+{
+ "id": "bees",
+ "pass": true,
+ "checked": "2026-12-28T03:18:38.996Z",
+ "problems": [],
+ "info": {
+  "seconds": 39.3,
+  "mb": 17.4,
+  "longestShot": 2.6,
+  "averageShot": 1.7,
+  "firstSecondMovement": 70,
+  "loudness": -14.1,
+  "peak": -1.9,
+  "wordsHeard": 0.983,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.22
+ },
+ "video": "744eecb82f07170a06966cd5",
+ "text": "effab777b89eebfe"
+}
