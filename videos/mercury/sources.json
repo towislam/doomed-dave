@@ -1,0 +1,32 @@
+[
+ {
+  "id": "day",
+  "claim": "Mercury's surface can reach 430 C by day",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "quote": "During the day, temperatures on the surface can reach 800 degrees Fahrenheit (430 degrees Celsius)"
+ },
+ {
+  "id": "night",
+  "claim": "Mercury's surface can drop to minus 180 C at night",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "quote": "nighttime temperatures on the surface can drop to minus 290 degrees Fahrenheit (minus 180 degrees Celsius)"
+ },
+ {
+  "id": "walk",
+  "claim": "The line between day and night on Mercury moves at up to about 6 km/h at the equator and 4.25 km/h at 45 degrees, a walking speed",
+  "url": "https://www.universetoday.com/articles/a-mercury-rover-could-explore-the-planet-by-sticking-to-the-terminator",
+  "quote": "a maximum velocity of ~6 km/h (3.7 mph) at the equator and 4.25 km/h (2.64 mph) at 45 degrees North or South"
+ },
+ {
+  "id": "solar",
+  "claim": "One full day-night cycle on Mercury is 176 Earth days",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "quote": "One Mercury solar day (one full day-night cycle) equals 176 Earth days"
+ },
+ {
+  "id": "rise",
+  "claim": "In some places the morning Sun rises briefly, sets and rises again",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "quote": "The morning Sun appears to rise briefly, set, and rise again from some parts of the planet's surface"
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "title": "Dave Tried to Outwalk the Sun on Mercury",
+ "format": "short",
+ "tempo": 1.28,
+ "topic": "one day on Mercury",
+ "accent": "#FFB3E6",
+ "music": {
+  "seed": 218,
+  "bpm": 114,
+  "root": 46,
+  "mood": "sneaky"
+ },
+ "clockScale": "log",
+ "screen": [
+  "Dave in a space helmet on grey Mercury, half in sunlight and half in the dark",
+  "a huge Sun that peeks up, sets and rises again",
+  "Dave asleep in a deckchair",
+  "the label Dave in Space, part 2"
+ ],
+ "daveSurvives": false,
+ "clock": [
+  {
+   "line": "clock",
+   "on": "ten",
+   "v": 600,
+   "rate": 1
+  },
+  {
+   "line": "good",
+   "on": "good",
+   "v": 28800,
+   "gain": true,
+   "rate": 0
+  },
+  {
+   "line": "lace",
+   "on": "shoelace",
+   "v": 1200,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "nap",
+   "on": "nap",
+   "v": 120,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "again",
+   "v": 0,
+   "hit": true,
+   "label": "SIZZLE"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're on *Mercury*. One side *roasts* you. The other side *freezes* you.",
+   "claims": []
+  },
+  {
+   "id": "clock",
+   "say": "We'd guess your suit lasts *ten* minutes.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "temp",
+   "say": "By day, it's up to *four hundred and thirty* degrees. By night, *minus* a hundred and eighty.",
+   "claims": [
+    "day",
+    "night"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "Dave has a *plan*. He'll walk along the *edge*, between day and night.",
+   "claims": []
+  },
+  {
+   "id": "good",
+   "say": "And it's actually *good*. That edge only moves at about *walking* speed.",
+   "claims": [
+    "walk"
+   ]
+  },
+  {
+   "id": "long",
+   "say": "But sunrise to sunrise takes *a hundred and seventy-six* Earth days. So he can never *stop*.",
+   "claims": [
+    "solar"
+   ]
+  },
+  {
+   "id": "lace",
+   "say": "Dave stops to tie his *shoelace*. His boots don't have *laces*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "rise",
+   "say": "In some places, the Sun comes up, changes its *mind*, and goes back *down*.",
+   "claims": [
+    "rise"
+   ]
+  },
+  {
+   "id": "nap",
+   "say": "Dave thinks he's *won*. He takes a *nap*.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "Then the Sun comes up *again*.",
+   "claims": [
+    "rise"
+   ]
+  },
+  {
+   "id": "follow",
+   "say": "Follow Dave. He walks very *slowly*.",
+   "claims": []
+  }
+ ]
+}

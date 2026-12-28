@@ -1,0 +1,14 @@
+{
+ "script": "e876502770c5ffe2",
+ "pass": true,
+ "checked": "2026-12-28",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "The temperatures say only 'degrees'. The source is in Celsius and a UK audience will assume that, but 'four hundred and thirty degrees Celsius' would be clearer for non-UK viewers.",
+  "The ten-minute suit guess is correctly flagged as a guess ('We'd guess'). The story then has Dave walking for a very long time, so the clock and the story don't quite agree. It reads as a cartoon joke, not a factual error.",
+  "The 'walking speed' claim is supported: the source gives about 6 km/h at the equator and 4.25 km/h at 45 degrees. 'About walking speed' is a fair summary, though 6 km/h is a brisk walk.",
+  "The ending 'Then the Sun comes up again.' is a complete sentence and the story finishes: nap, then the Sun catches him. The follow line is an allowed joke ending.",
+  "The post captions don't promise anything the video doesn't show."
+ ]
+}

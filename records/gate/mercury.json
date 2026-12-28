@@ -1,0 +1,20 @@
+{
+ "id": "mercury",
+ "pass": true,
+ "checked": "2026-12-28T03:13:44.226Z",
+ "problems": [],
+ "info": {
+  "seconds": 42.3,
+  "mb": 11.1,
+  "longestShot": 3.8,
+  "averageShot": 1.8,
+  "firstSecondMovement": 59.5,
+  "loudness": -14.5,
+  "peak": -2.2,
+  "wordsHeard": 0.927,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.28
+ },
+ "video": "356f27cfea0ddf23a83e9517",
+ "text": "e876502770c5ffe2"
+}
