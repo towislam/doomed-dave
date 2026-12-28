@@ -1,0 +1,38 @@
+[
+ {
+  "id": "eyes",
+  "claim": "Black caiman eyes shine reddish in a light at night",
+  "url": "https://www.discoverwildlife.com/animal-facts/reptiles/black-caiman-guide",
+  "quote": "This also produces the reddish eyeshine that biologists look for when surveying the species after dark"
+ },
+ {
+  "id": "ant",
+  "claim": "Bullet ant pain continues for up to 24 hours",
+  "url": "https://en.wikipedia.org/wiki/Bullet_ant",
+  "quote": "all-consuming pain that continues unabated for up to 24 hours"
+ },
+ {
+  "id": "bat",
+  "claim": "Heat sensors in the vampire bat's nose help it to detect blood vessels",
+  "url": "https://en.wikipedia.org/wiki/Common_vampire_bat",
+  "quote": "heat sensors in the nose help it to detect blood vessels near the surface of the skin"
+ },
+ {
+  "id": "eel",
+  "claim": "Electric eels give shocks of up to 860 volts",
+  "url": "https://en.wikipedia.org/wiki/Electric_eel",
+  "quote": "delivering shocks at up to 860 volts"
+ },
+ {
+  "id": "roar",
+  "claim": "A howler monkey's call can be heard from about 4.8 km away",
+  "url": "https://nationalzoo.si.edu/animals/black-howler-monkey",
+  "quote": "a howler's call can be heard from about 3 miles (4.8 kilometers) away"
+ },
+ {
+  "id": "leaf",
+  "claim": "Howler monkeys eat leaves, flowers and fruit",
+  "url": "https://nationalzoo.si.edu/animals/black-howler-monkey",
+  "quote": "Howlers also eat flowers and fruit, which are far less abundant than leaves"
+ }
+]

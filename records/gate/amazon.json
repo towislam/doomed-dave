@@ -1,0 +1,20 @@
+{
+ "id": "amazon",
+ "pass": true,
+ "checked": "2026-12-28T03:18:09.753Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.6,
+  "mb": 16,
+  "longestShot": 3.3,
+  "averageShot": 1.9,
+  "firstSecondMovement": 57.3,
+  "loudness": -14.1,
+  "peak": -2.3,
+  "wordsHeard": 0.938,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.31
+ },
+ "video": "db6657ab6f7546ab7a9d8518",
+ "text": "8f4c78403de85934"
+}

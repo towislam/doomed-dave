@@ -1,0 +1,14 @@
+{
+ "script": "8f4c78403de85934",
+ "pass": true,
+ "checked": "2026-12-28",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "eyes: the source says \"reddish\" eyeshine, and the line says \"shine red\". This is fine in speech, but \"shine red\" could become \"shine reddish\" if you want to match the source exactly.",
+  "ant: the line says \"the pain can last up to twenty-four hours\" without saying it is the sting. The evidence supports it, but \"The sting can hurt for up to twenty-four hours\" would be clearer.",
+  "roar: the source says a howler's call can be heard from about 4.8 km \"under certain conditions\". \"Can carry almost five kilometres\" is a fair rounding.",
+  "YouTube description: \"gives the jungle two stars\" is a review joke the video does not show. It is clearly a joke and not misleading, so it is allowed.",
+  "end: the anaconda reveal is a complete punchline, and \"Dave on Holiday, part 2\" is only a series label, so the ending is acceptable."
+ ]
+}

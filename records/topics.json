@@ -23,7 +23,7 @@
  { "topic": "Landing on the Sun", "theme": "space", "format": "short", "id": "sun", "status": "made", "followLine": true, "series": "Dave in Space", "part": 1 },
  { "topic": "Mexico's giant crystal cave", "theme": "extreme places", "format": "short", "id": "crystals", "status": "made", "followLine": false, "series": "Dave on Holiday", "part": 1 },
  { "topic": "A Viking raid", "theme": "history", "format": "short", "id": "vikings", "status": "made", "followLine": false, "series": "Dave in History", "part": 1 },
- { "topic": "A night alone in the Amazon", "theme": "extreme places", "format": "short", "status": "open" },
+ { "topic": "A night alone in the Amazon", "theme": "extreme places", "format": "short", "id": "amazon", "status": "made", "followLine": false, "series": "Dave on Holiday", "part": 2 },
  { "topic": "One day on Mercury", "theme": "space", "format": "short", "id": "mercury", "status": "made", "followLine": true, "series": "Dave in Space", "part": 2 },
  { "topic": "Chased by killer bees", "theme": "nature attacks", "format": "short", "status": "open" }
 ]
