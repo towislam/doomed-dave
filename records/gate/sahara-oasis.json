@@ -1,0 +1,20 @@
+{
+ "id": "sahara-oasis",
+ "pass": true,
+ "checked": "2026-12-29T03:20:18.896Z",
+ "problems": [],
+ "info": {
+  "seconds": 47.1,
+  "mb": 13.2,
+  "longestShot": 2.9,
+  "averageShot": 2,
+  "firstSecondMovement": 61.9,
+  "loudness": -14.3,
+  "peak": -1.6,
+  "wordsHeard": 0.977,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.24
+ },
+ "video": "d5f136f106076ef2a50e28cd",
+ "text": "4f33c8b764fc9e23"
+}

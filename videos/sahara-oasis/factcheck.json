@@ -1,0 +1,16 @@
+{
+ "script": "4f33c8b764fc9e23",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "o4: 'the biggest store of ancient water that we know of' matches the source, which says the Nubian Sandstone Aquifer System under the Sahara is the largest known accumulation of fossil water.",
+  "o6: The source says external accounts of the Tuareg exist from at least the 10th century, written by historians and geographers. It does not call them 'travellers'. 'Writers' would be safer, but the line is acceptable as it stands.",
+  "o9: 'Usually at least three glasses' matches the source's 'Typically, at least three glasses'.",
+  "o10: 'More than sixty percent sugar' is supported by the source's 63-64% for dried dates. 'Hear colours' is an obvious joke.",
+  "hook and o8: 'You've seen four lakes' and 'the ring' refer to the longer video. Someone watching this cut on its own may not know what they mean. They are jokes, not factual claims, so this is not a failure.",
+  "Instagram caption: it says Dave hears 'the colour orange', but the video only says 'hear colours', and the dates cause it, not only the tea. It is a harmless joke, but 'he can hear colours' would match the video more closely.",
+  "Facebook caption: 'The kindest hosts in the desert' is a cheerful opinion about the Tuareg, not a checkable claim. It is fine, but it is the only place the posts generalise about a real people."
+ ]
+}

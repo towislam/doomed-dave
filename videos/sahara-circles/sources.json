@@ -1,0 +1,20 @@
+[
+ {
+  "id": "circ1",
+  "claim": "People were tested for several hours in the Sahara desert in Tunisia",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "walked for several hours in the Sahara desert (Tunisia)"
+ },
+ {
+  "id": "circ2",
+  "claim": "They kept a straight path only with the sun or moon visible",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "only able to keep a straight path when the sun or moon was visible"
+ },
+ {
+  "id": "circ3",
+  "claim": "Otherwise they walked in circles without noticing",
+  "url": "https://www.mpg.de/596269/pressRelease200908171",
+  "quote": "people started to walk in circles without even noticing it"
+ }
+]

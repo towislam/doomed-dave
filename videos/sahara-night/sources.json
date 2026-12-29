@@ -1,0 +1,20 @@
+[
+ {
+  "id": "scor1",
+  "claim": "The deathstalker is one of the most dangerous scorpions",
+  "url": "https://en.wikipedia.org/wiki/Deathstalker",
+  "quote": "The deathstalker is one of the most dangerous species of scorpion."
+ },
+ {
+  "id": "glow",
+  "claim": "Scorpions glow blue-green under ultraviolet light",
+  "url": "https://en.wikipedia.org/wiki/Scorpion",
+  "quote": "Scorpions glow a vibrant blue-green when exposed to certain wavelengths of ultraviolet light"
+ },
+ {
+  "id": "sing",
+  "claim": "Some sand dunes make sounds of up to 105 decibels",
+  "url": "https://en.wikipedia.org/wiki/Singing_sand",
+  "quote": "up to 105 decibels, lasting as long as several minutes, that occurs in about 35 desert locations"
+ }
+]

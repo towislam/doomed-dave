@@ -1,0 +1,88 @@
+{
+ "title": "This Scorpion Glows, and Dave Wants to Dance",
+ "format": "cut",
+ "from": "sahara",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "a glowing scorpion and singing sand",
+ "accent": "#36F2C8",
+ "music": {
+  "seed": 377,
+  "bpm": 118,
+  "root": 42,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "screen": [
+  "a countdown clock",
+  "a scorpion glowing blue-green under ultraviolet light",
+  "a snake in the sand",
+  "Dave standing on a bucket at night",
+  "a sand dune that hums"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 100800
+  },
+  {
+   "line": "n10",
+   "on": "snake",
+   "v": 79200,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Something is *glowing* in the desert at night. And you really shouldn't *touch* it.",
+   "claims": [
+    "glow"
+   ]
+  },
+  {
+   "id": "n6",
+   "say": "And this is a scorpion. It's called the *deathstalker*. You don't get that name for being *nice*.",
+   "claims": [
+    "scor1"
+   ]
+  },
+  {
+   "id": "n8",
+   "say": "It also has a *party trick*. Under ultraviolet light, scorpions *glow*. Bright blue-*green*.",
+   "claims": [
+    "glow"
+   ]
+  },
+  {
+   "id": "n9",
+   "say": "Dave thinks it's a *disco*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "n10",
+   "say": "So he backs away. Slowly. Carefully. And he sits down on a *snake*.",
+   "claims": []
+  },
+  {
+   "id": "n13",
+   "say": "He spends the rest of the night standing on his *bucket*. And then, the sand starts to *sing*.",
+   "claims": []
+  },
+  {
+   "id": "n14",
+   "say": "That's *real*, too. In about thirty-five places around the world, sliding dunes make a deep, booming *hum*. It can be as loud as a hundred and five *decibels*.",
+   "claims": [
+    "sing"
+   ]
+  },
+  {
+   "id": "n15",
+   "say": "Dave asks it to keep the noise *down*.",
+   "claims": [],
+   "pause": 0.35
+  }
+ ]
+}

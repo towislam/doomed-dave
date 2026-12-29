@@ -1,0 +1,96 @@
+{
+ "title": "Dave Threw His Shoe at an Oasis",
+ "format": "cut",
+ "from": "sahara",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "finding a real oasis and drinking mint tea",
+ "accent": "#FFA36B",
+ "music": {
+  "seed": 388,
+  "bpm": 114,
+  "root": 42,
+  "mood": "silly"
+ },
+ "autoCut": 3,
+ "screen": [
+  "a countdown clock",
+  "a palm tree next to a pool",
+  "Tuareg people in blue veils serving tea"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 43200
+  },
+  {
+   "line": "o3",
+   "on": "splash",
+   "v": 172800,
+   "gain": true
+  },
+  {
+   "line": "o10",
+   "on": "eleven",
+   "v": 259200,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You've seen *four* lakes in the desert. None of them were *real*. So what about this *one*?",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "o2",
+   "say": "Dave isn't falling for *that* again. He throws his shoe at it, to prove it isn't *there*.",
+   "claims": []
+  },
+  {
+   "id": "o3",
+   "say": "*Splash*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "o4",
+   "say": "It's an *oasis*. The water comes up from under the *ground*. And below the Sahara is the biggest store of ancient water that we know *of*.",
+   "claims": [
+    "oasis",
+    "fossil"
+   ]
+  },
+  {
+   "id": "o6",
+   "say": "And there are *people*! They're *Tuareg*. Travellers were already writing about them a thousand years *ago*.",
+   "claims": [
+    "tua1"
+   ]
+  },
+  {
+   "id": "o8",
+   "say": "They look at Dave. They look at the *ring*. And they very kindly don't *ask*.",
+   "claims": []
+  },
+  {
+   "id": "o9",
+   "say": "They make *tea*. Here, mint tea is a way to welcome a *guest*, and you usually get at least three *glasses*.",
+   "claims": [
+    "tea1",
+    "tea2"
+   ]
+  },
+  {
+   "id": "o10",
+   "say": "Dave has *eleven*. Then he finds the dried *dates*. They're more than sixty percent *sugar*. Dave can now hear *colours*.",
+   "claims": [
+    "dates"
+   ],
+   "joke": true,
+   "pause": 0.35
+  }
+ ]
+}

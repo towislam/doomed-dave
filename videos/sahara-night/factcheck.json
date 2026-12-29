@@ -1,0 +1,14 @@
+{
+ "script": "bb2020e7d88e34ca",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Every real-world claim is supported. Scorpions glow blue-green under UV light. Singing dunes occur in about 35 places and reach up to 105 decibels, which the line words as 'about thirty-five' and 'as loud as'. The 'deathstalker' joke fits the evidence that it is one of the most dangerous scorpions.",
+  "The YouTube tag 'horned viper' names a species that the script and pictures never identify (the video only says 'a snake'). Consider removing it or replacing it with 'desert snake'.",
+  "The title says Dave 'wants to dance', but the video only has him thinking the glow is a disco and then backing away. This is a harmless cartoon joke, so it is not a fail. Something like 'Dave Thinks It's a Disco' would match the video more closely.",
+  "The ending ('Dave asks it to keep the noise down.') is a complete sentence and a clear punchline, so the video does not read as cut off.",
+  "The posts' safety lines ('Never go near a wild scorpion or snake', 'admire both from far away') are good."
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "oasis",
+  "claim": "Oases get water from springs, underground rivers or aquifers",
+  "url": "https://en.wikipedia.org/wiki/Oasis",
+  "quote": "springs, underground rivers, or aquifers"
+ },
+ {
+  "id": "fossil",
+  "claim": "The largest known store of fossil water lies under the Sahara",
+  "url": "https://en.wikipedia.org/wiki/Desert",
+  "quote": "under the Sahara Desert is the largest known accumulation of fossil water"
+ },
+ {
+  "id": "tua1",
+  "claim": "The Tuareg were described from the 10th century on",
+  "url": "https://en.wikipedia.org/wiki/Tuareg_people",
+  "quote": "available from at least the 10th century onwards"
+ },
+ {
+  "id": "tea1",
+  "claim": "Mint tea is offered to guests and is popular with the Tuareg",
+  "url": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+  "quote": "offered to guests as a sign of hospitality"
+ },
+ {
+  "id": "tea2",
+  "claim": "Usually at least three glasses",
+  "url": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+  "quote": "Typically, at least three glasses of tea are served."
+ },
+ {
+  "id": "dates",
+  "claim": "Dried dates are 63 to 64% sugar",
+  "url": "https://en.wikipedia.org/wiki/Date_(fruit)",
+  "quote": "Containing 63-64% sugar by mass when dried"
+ }
+]

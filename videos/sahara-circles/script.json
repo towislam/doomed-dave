@@ -1,0 +1,72 @@
+{
+ "title": "Why Lost People Walk in Circles",
+ "format": "cut",
+ "from": "sahara",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "why people walk in circles",
+ "accent": "#5BE0B0",
+ "music": {
+  "seed": 366,
+  "bpm": 112,
+  "root": 42,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "screen": [
+  "a countdown clock",
+  "Dave walking in a circle in the desert",
+  "footprints that lead to his own sandcastle"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 100800
+  },
+  {
+   "line": "b10",
+   "on": "sandcastle",
+   "v": 79200,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You built a *sandcastle*, and then you got *lost*. So whose *footprints* are these?",
+   "claims": []
+  },
+  {
+   "id": "b6",
+   "say": "Then the clouds roll in. Finally, some *shade*! But now he can't see the *sun*. And that does something very strange to *people*.",
+   "claims": []
+  },
+  {
+   "id": "b7",
+   "say": "Scientists really *tested* this, and part of the test was in the *Sahara*. People had to walk in a straight line for *hours*. When they could see the sun or the moon, they *did*.",
+   "claims": [
+    "circ1",
+    "circ2"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "When they couldn't, they walked in *circles*. And they didn't even *notice*.",
+   "claims": [
+    "circ2",
+    "circ3"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "But Dave has found something *amazing*. *Footprints*! Somebody else is *here*!",
+   "claims": []
+  },
+  {
+   "id": "b10",
+   "say": "He follows them all *afternoon*. And at the end, there it *is*. Somebody has built a *sandcastle*.",
+   "claims": []
+  }
+ ]
+}

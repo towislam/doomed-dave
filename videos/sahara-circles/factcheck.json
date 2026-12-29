@@ -1,0 +1,13 @@
+{
+ "script": "7c4242f88a44f6cf",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Lines b7 and b8 match the Max Planck press release: the study ran for several hours in the Sahara, people kept a straight path only with the sun or moon visible, and they walked in circles without noticing when the sun was hidden.",
+  "The last line, 'Somebody has built a sandcastle.', is a complete sentence and the gag resolves the hook, so I did not fail it. The reveal that the sandcastle is Dave's own rests on the hook and the picture. Consider 'Somebody has built a sandcastle. It's his own.' so the ending lands without relying on the opening line.",
+  "The title 'Why Lost People Walk in Circles' promises a 'why'. The video only says that people circle when they lose the sun or moon as a cue, and does not explain the cause. This is a mild stretch, not a fail. A title like 'Lost People Walk in Circles. Here's When.' would be more exact.",
+  "The 'stay where you are and wait for help' line in the YouTube description is general safety advice, not medical advice, so it is fine."
+ ]
+}

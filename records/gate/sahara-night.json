@@ -1,0 +1,20 @@
+{
+ "id": "sahara-night",
+ "pass": true,
+ "checked": "2026-12-29T03:19:50.120Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.5,
+  "mb": 11.4,
+  "longestShot": 2.9,
+  "averageShot": 2.1,
+  "firstSecondMovement": 27.1,
+  "loudness": -14.1,
+  "peak": -2.1,
+  "wordsHeard": 0.958,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.29
+ },
+ "video": "33e71977a0f8dd9f56c49bbd",
+ "text": "bb2020e7d88e34ca"
+}
