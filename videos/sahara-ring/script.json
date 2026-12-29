@@ -1,0 +1,89 @@
+{
+ "title": "A Rubber Ring in the Desert? Genius.",
+ "format": "cut",
+ "from": "sahara",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "a flash flood in a dry valley",
+ "accent": "#4FC8FF",
+ "music": {
+  "seed": 410,
+  "bpm": 120,
+  "root": 42,
+  "mood": "silly"
+ },
+ "autoCut": 3,
+ "screen": [
+  "a countdown clock",
+  "a flash flood racing down a dry desert valley",
+  "Dave floating in a rubber ring"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 32400
+  },
+  {
+   "line": "r5",
+   "on": "not",
+   "v": 3600,
+   "hit": true
+  },
+  {
+   "line": "r6",
+   "on": "ring",
+   "v": 43200,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're lost in a *desert*. So why would you need a *rubber ring*?",
+   "claims": []
+  },
+  {
+   "id": "r1",
+   "say": "Day *four*. Something lands on Dave's head. It's small. It's *wet*. It's *rain*!",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "r2",
+   "say": "He dances in the bottom of a lovely smooth *valley*. And then he wonders what made it so *smooth*.",
+   "claims": []
+  },
+  {
+   "id": "r3",
+   "say": "*Water* did.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "r4",
+   "say": "When a storm does come, a dry riverbed can turn into a raging *flash flood*. And the rain can be many kilometres *away*. So you might not see it *coming*.",
+   "claims": [
+    "flood"
+   ]
+  },
+  {
+   "id": "r5",
+   "say": "Dave does *not* see it coming.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "r6",
+   "say": "He should be in *terrible* trouble. But there is only one man in the whole Sahara who's wearing a *rubber ring*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "r7",
+   "say": "For the first time in his *life*, Dave has packed the right *thing*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

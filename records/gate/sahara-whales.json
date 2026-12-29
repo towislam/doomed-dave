@@ -1,0 +1,20 @@
+{
+ "id": "sahara-whales",
+ "pass": true,
+ "checked": "2026-12-29T03:19:34.665Z",
+ "problems": [],
+ "info": {
+  "seconds": 49.5,
+  "mb": 10.9,
+  "longestShot": 2.9,
+  "averageShot": 2,
+  "firstSecondMovement": 20.6,
+  "loudness": -14.2,
+  "peak": -1.7,
+  "wordsHeard": 0.985,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.21
+ },
+ "video": "40372d8f57aedfa61cad4754",
+ "text": "1c44c0473a7c741b"
+}

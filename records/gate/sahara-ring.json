@@ -1,0 +1,20 @@
+{
+ "id": "sahara-ring",
+ "pass": true,
+ "checked": "2026-12-29T03:18:56.028Z",
+ "problems": [],
+ "info": {
+  "seconds": 40.6,
+  "mb": 11.5,
+  "longestShot": 2.9,
+  "averageShot": 1.9,
+  "firstSecondMovement": 49.2,
+  "loudness": -14.5,
+  "peak": -1.8,
+  "wordsHeard": 0.991,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.24
+ },
+ "video": "7be9401e2306779bad77f059",
+ "text": "3ccddb31be1c9191"
+}

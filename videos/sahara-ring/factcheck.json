@@ -1,0 +1,14 @@
+{
+ "script": "3ccddb31be1c9191",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "r4 matches the evidence: dry channels can become raging torrents after a storm that may be many kilometres away. The wording \"might not see it coming\" is a fair reading and is not stronger than the source.",
+  "r2/r3: \"Water did\" (water smoothed the valley) has no source. It is general knowledge and is told as part of the joke, so it is acceptable. A short evidence entry on wadis being cut by water would make it stronger.",
+  "Instagram says \"Everyone laughed at his packing list.\" The video never shows anyone laughing at it. It reads as a cartoon joke, so it is not a fail, but \"Nobody understood his packing list\" would match the video more closely.",
+  "The ending (\"For the first time in his life, Dave has packed the right thing.\") is a complete sentence and closes the story. Dave survives the flood in his ring, so the video does not look cut off.",
+  "The posts add the safety line about dry riverbeds, and the video makes it clear the rubber ring is a joke. Nobody is likely to copy it as real advice."
+ ]
+}

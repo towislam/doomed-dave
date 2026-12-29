@@ -1,0 +1,95 @@
+{
+ "title": "Fossil Whales With Toes, in the Sahara?",
+ "format": "cut",
+ "from": "sahara",
+ "voice": "long",
+ "tempo": 1.21,
+ "topic": "fossil whales and painted swimmers",
+ "accent": "#7FB6FF",
+ "music": {
+  "seed": 399,
+  "bpm": 106,
+  "root": 42,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "screen": [
+  "a countdown clock",
+  "an old cave painting of swimming people",
+  "a fossil whale with small back legs"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 32400
+  },
+  {
+   "line": "v5",
+   "on": "late",
+   "v": 28800,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're in the middle of the *Sahara*. So who painted all these *swimmers*?",
+   "claims": [
+    "cave1",
+    "cave2"
+   ]
+  },
+  {
+   "id": "v1",
+   "say": "He wakes up somewhere dark, and cool, and *quiet*. It's a *cave*. And on the wall, there are little people. *Swimming*.",
+   "claims": []
+  },
+  {
+   "id": "v2",
+   "say": "There's a real cave like this, in *Egypt*. The paintings are thousands of years *old*. And yes, the people really do look like they're *swimming*.",
+   "claims": [
+    "cave1",
+    "cave2"
+   ]
+  },
+  {
+   "id": "v3",
+   "say": "Swimming! In the *Sahara*! Dave *knew* it!",
+   "claims": []
+  },
+  {
+   "id": "v4",
+   "say": "And here's the annoying *part*. He's nearly *right*. Until five or six thousand years ago, much of this desert was grass, trees and *lakes*. With *hippos*.",
+   "claims": [
+    "green1",
+    "green2",
+    "green3"
+   ]
+  },
+  {
+   "id": "v5",
+   "say": "So Dave did come to the right *beach*. He's just five thousand years *late*.",
+   "claims": [
+    "green2"
+   ],
+   "joke": true
+  },
+  {
+   "id": "v6",
+   "say": "It gets *stranger*. Another part of this desert is full of fossil *whales*. And they've found some with back *legs*. And feet. And *toes*.",
+   "claims": [
+    "whale1",
+    "whale2",
+    "whale3",
+    "whale4"
+   ]
+  },
+  {
+   "id": "v7",
+   "say": "Dave wonders if they'd like his *shoes*.",
+   "claims": [],
+   "pause": 0.35
+  }
+ ]
+}

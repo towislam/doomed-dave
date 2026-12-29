@@ -1,0 +1,56 @@
+[
+ {
+  "id": "cave1",
+  "claim": "The Cave of Swimmers shows people who seem to swim",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+  "quote": "depictions of people with their limbs bent as if they were swimming"
+ },
+ {
+  "id": "cave2",
+  "claim": "The paintings are thousands of years old",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+  "quote": "It contains Neolithic pictographs"
+ },
+ {
+  "id": "green1",
+  "claim": "Grass, trees and lakes covered much of the Sahara",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "most of North Africa was covered by grass, trees, and lakes"
+ },
+ {
+  "id": "green2",
+  "claim": "This ended 6,000 to 5,000 years ago",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "The AHP ended 6,000-5,000 years ago"
+ },
+ {
+  "id": "green3",
+  "claim": "Hippos lived there",
+  "url": "https://en.wikipedia.org/wiki/African_humid_period",
+  "quote": "hippopotamuses"
+ },
+ {
+  "id": "whale1",
+  "claim": "Hundreds of early whale fossils at Wadi al-Hitan",
+  "url": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+  "quote": "hundreds of fossils of some of the earliest forms of whale"
+ },
+ {
+  "id": "whale2",
+  "claim": "Whales there had hind legs, feet and toes",
+  "url": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+  "quote": "the unexpected presence of hind legs, feet, and toes"
+ },
+ {
+  "id": "whale3",
+  "claim": "Wadi al-Hitan is in the Western Desert of Egypt",
+  "url": "https://whc.unesco.org/en/list/1186",
+  "quote": "Wadi Al-Hitan, Whale Valley, in the Western Desert of Egypt, contains invaluable fossil remains"
+ },
+ {
+  "id": "whale4",
+  "claim": "Egypt's Western Desert is an area of the Sahara",
+  "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+  "quote": "the Western Desert is an area of the Sahara that lies west of the river Nile"
+ }
+]
