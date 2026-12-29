@@ -21,6 +21,17 @@ Copy the structure of `videos/tornado` (Short) or `videos/caveman` (long).
 - Dave survives about 1 time in 5.
 - Do not write a guide to anything dangerous.
 
+### Story loop (owner, 29 Dec 2026)
+Every new story runs through these four steps. They sit on top of the rules above (length, clock, facts, complete last sentence).
+1. **Stakes:** by second 8 we know what Dave wants or could lose, and how little time he has. Make it small, personal and funny ("Dave only came for lunch"), not only "or he dies". Different every video.
+2. **Big question:** one clear question the viewer waits for, set up by about second 12 and never answered before the end. "Does he survive?" alone is not enough. Better: "Why did he bring a banana?"
+3. **Head fake:** let the viewer expect one ending, then give the opposite. It must follow from something already shown, and stay true to the sources.
+4. **Next hook:** as soon as one problem is solved, the next starts in the same or the next line. In a Short, once in the middle. In a long video, at the end of every part, and at least one question from the first minute is only answered in the last part.
+- Something is missing in the middle: show or say that a piece is still missing, instead of only listing facts.
+- Always answer the big question. Never hold back safety advice for suspense, never fake a fact for a twist, never joke about real victims.
+- Look at the last five scripts before writing. Do not use the same kind of plan, head fake or ending again.
+- Before section 4, write the four steps in one line each in `script.json` as `"loop": {"stakes": "", "question": "", "headFake": "", "nextHook": ""}`. If one is weak, rewrite the script first.
+
 ### Follow line (owner, 26 Dec 2026)
 - About 1 in every 3 new videos ends with one short, funny line that gives a reason to follow. Look at the last two topics made since this rule: if neither has `"followLine": true` in `records/topics.json`, this video gets one. Otherwise leave it out.
 - It comes after the surprise, takes about 2 seconds, and is a complete sentence. It counts towards the length.
