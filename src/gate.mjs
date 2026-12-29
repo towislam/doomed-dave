@@ -39,14 +39,21 @@ export function checkText(id) {
 export function checkPost(id) {
   const bad = [], s = loadScript(id), f = `videos/${id}/post.json`; if (!existsSync(ROOT + f)) return ["no titles and captions"]; const p = readJson(f), need = s.format === "long" ? ["youtube"] : s.format === "clip" ? ["facebook"] : ["youtube", "instagram", "tiktok", "facebook"], text = {};
   for (const a of need) { const x = p[a]; if (!x) { bad.push(`${a}: text missing`); continue; } const cap = (x.caption ?? x.description ?? "").trim(), tags = x.hashtags ?? []; text[a] = cap; if (!cap) bad.push(`${a}: empty text`); if (BANNED.test(cap + (x.title ?? ""))) bad.push(`${a}: banned words`); if (tags.some(t => !/^#[A-Za-z0-9]+$/.test(t)) || new Set(tags.map(t => t.toLowerCase())).size !== tags.length) bad.push(`${a}: broken or repeated hashtag`);
-    if (a === "youtube") { if (!x.title || x.title.length > 100 || x.title.length < 10) bad.push("youtube: title length"); if (/[<>]/.test(x.title + cap)) bad.push("youtube: < or > is not allowed"); if (youtubeText(id).length > 4900) bad.push("youtube: description too long"); if (/https?:|\bsources?\b|\bestimates?\b/i.test(cap)) bad.push("youtube: no sources, links or estimate notes in the description"); if ((x.tags ?? []).join(",").length > 480) bad.push("youtube: too many tags"); if (tags.length > 5) bad.push("youtube: too many hashtags"); }
+    if (a === "youtube") { if (!x.title || x.title.length > 100 || x.title.length < 10) bad.push("youtube: title length"); if (/[<>]/.test(x.title + cap)) bad.push("youtube: < or > is not allowed"); if (youtubeText(id).length > 4900) bad.push("youtube: description too long"); if (x.chapters && !chapters(id).length) bad.push("youtube: chapters are wrong (at least 3, each 10 seconds or longer, real line ids)"); if (/[<>]/.test((x.chapters ?? []).map(c => c.title).join())) bad.push("youtube: < or > in a chapter"); if (/https?:|\bsources?\b|\bestimates?\b/i.test(cap)) bad.push("youtube: no sources, links or estimate notes in the description"); if ((x.tags ?? []).join(",").length > 480) bad.push("youtube: too many tags"); if (tags.length > 5) bad.push("youtube: too many hashtags"); }
     else { if (tags.length < 3 || tags.length > 5) bad.push(`${a}: needs 3 to 5 hashtags`); if (!cap.includes("?")) bad.push(`${a}: no question for comments`); if (cap.length + tags.join(" ").length > 2000) bad.push(`${a}: too long`); } }
   const v = Object.entries(text); for (let i = 0; i < v.length; i++) for (let j = i + 1; j < v.length; j++) if (overlap(grams(toks(v[i][1]), 3), grams(toks(v[j][1]), 3)) > .35) bad.push(`${v[i][0]} and ${v[j][0]} text is nearly the same`);
   for (const o of readdirSync(ROOT + "videos")) if (o !== id && existsSync(ROOT + `videos/${o}/post.json`)) { const q = readJson(`videos/${o}/post.json`); for (const a of need) if (p[a]?.hashtags && a !== "youtube" && q[a]?.hashtags && [...q[a].hashtags].sort().join() === [...p[a].hashtags].sort().join()) bad.push(`${a}: same hashtag block as "${o}"`); }
   return bad;
 }
 // Sources go to the owner on Telegram, never into the post
-export const youtubeText = id => { const p = readJson(`videos/${id}/post.json`).youtube; return `${p.description.trim()}\n\n${p.hashtags.join(" ")}`; };
+// Chapters of a long video: post.json names the first line of each part, the finished video gives the time. YouTube wants 0:00 first, at least 3, each 10 seconds or longer.
+export function chapters(id) {
+  const c = readJson(`videos/${id}/post.json`).youtube?.chapters, f = ROOT + `output/${id}.timeline.json`; if (!c?.length || !existsSync(f)) return [];
+  const t = JSON.parse(readFileSync(f, "utf8")), list = c.map(x => ({ title: x.title.trim(), t: t.words.find(w => w.line === x.line)?.a })); if (list[0].t != null) list[0].t = 0;
+  const ends = [...list.slice(1).map(x => x.t), t.end]; if (list.length < 3 || list.some((x, i) => x.t == null || !(Math.floor(ends[i]) - Math.floor(x.t) >= 10))) return [];
+  return list.map(x => `${Math.floor(x.t / 60)}:${String(Math.floor(x.t % 60)).padStart(2, "0")} ${x.title}`);
+}
+export const youtubeText = id => { const p = readJson(`videos/${id}/post.json`).youtube, c = chapters(id); return [p.description.trim(), ...(c.length ? [c.join("\n")] : []), p.hashtags.join(" ")].join("\n\n"); };
 export const fullCaption = (id, app) => { const x = readJson(`videos/${id}/post.json`)[app]; return `${x.caption.trim()}\n\n${x.hashtags.join(" ")}`; };
 export function checkPicture(id, file) {
   const bad = [], info = {}, s = loadScript(id), [W, H] = SIZE[s.format], tl = JSON.parse(readFileSync(file.replace(/\.mp4$/, ".timeline.json"), "utf8"));

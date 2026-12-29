@@ -14,7 +14,7 @@ Find 6 to 12 facts for a Short, 25 to 35 for a long video. Prefer museums, space
 
 ## 3. Script (`script.json`)
 Copy the structure of `videos/tornado` (Short) or `videos/caveman` (long).
-- Short: 700 to 850 characters, 30 to 45 seconds. Danger and "you" in the first line. Clock by second 8. "Dave has a plan" by second 15. Two or three steps worse, each with a real fact. A surprise at the end. The last sentence must be complete: never stop halfway to loop back to the start.
+- Short: 700 to 850 characters, 30 to 45 seconds. Danger and "you" in the first line. Clock by second 8. Dave's bad plan by second 15. Two or three steps worse, each with a real fact. A surprise at the end. The last sentence must be complete: never stop halfway to loop back to the start.
 - Long: 6,500 to 7,300 characters, 8 to 10 minutes. Five or six problems, each costs clock time. The clock can go up. Each part ends on a new problem. A joke every 20 to 30 seconds. End with Dave's time and "Would you beat Dave?"
 - Short sentences, simple words. Callum stays calm. The joke is Dave's bad plan, never a victim.
 - Every fact lists its source id in `claims`. A guess gets `estimate: true` and says "about", "guess" or "probably". A number that is only a joke gets `joke: true`.
@@ -31,6 +31,16 @@ Every new story runs through these four steps. They sit on top of the rules abov
 - Always answer the big question. Never hold back safety advice for suspense, never fake a fact for a twist, never joke about real victims.
 - Look at the last five scripts before writing. Do not use the same kind of plan, head fake or ending again.
 - Before section 4, write the four steps in one line each in `script.json` as `"loop": {"stakes": "", "question": "", "headFake": "", "nextHook": ""}`. If one is weak, rewrite the script first.
+
+### What viewers taught us (owner, 29 Dec 2026)
+- Read `records/retention.json` first. It shows, for each video, the lines where YouTube viewers left (`worst`) and stayed (`best`), and `finish`, the percent who saw the end. Do not repeat what made people leave. A few hundred views is a hint, not proof.
+- First 4 videos: the biggest loss was always the second line, seconds 4 to 10, when Dave stopped the action to list measurements and "we'd give you X seconds". So in a Short, seconds 3 to 10 must keep moving: something happens to Dave, or he wants something, in one short sentence at a time. At most one number there, and never two facts in a row. The clock may still start by second 8, but in the middle of the action.
+- "Dave has a plan" lost viewers in 3 of the 4. Do not use those words every time. Show the bad plan instead, or say it in a new way.
+- Strong: jokes shown while something happens, a sudden silence before the danger returns, a surprising fact about the danger itself.
+
+### Titles and openings (owner, 29 Dec 2026)
+- Write 3 different openings (the result first, the danger first, the strangest moment first) and choose the strongest. The first picture must already show the danger.
+- Write 10 titles, each of a different kind (a question, "why", "X vs Y", a false belief, a strange object, a time limit). Choose the one that is true, clear on a small phone and makes people curious. Compare with the last ten titles: not the same kind twice in a row.
 
 ### Follow line (owner, 26 Dec 2026)
 - About 1 in every 3 new videos ends with one short, funny line that gives a reason to follow. Look at the last two topics made since this rule: if neither has `"followLine": true` in `records/topics.json`, this video gets one. Otherwise leave it out.
@@ -49,7 +59,11 @@ Every new story runs through these four steps. They sit on top of the rules abov
 ## 4. Pictures (`shots.mjs`)
 A new picture every 2 to 3 seconds. Its own places, danger, colours, music and jokes: draw new things, do not only change a colour. Look at them yourself: `node src/render.mjs <id> --budget 400 --sheet` writes `tmp/sheet-<id>.png`. Check that nothing covers the clock, the captions or Dave's face. A long video also needs `thumb.mjs` and a vertical clip (`format: "clip"`, `from: "<long id>"`, see `videos/caveman-clip`). Lines copied from the long video cost no new voice credits when `voice` is `"long"`.
 
+A long video: try 3 clearly different ideas for `thumb.mjs`, look at all three small, keep the best. At most four words, which add to the title instead of repeating it.
+
 ## 5. Text (`post.json`)
+YouTube: the first sentence says what people would type to find the video, in a natural way. A long video needs `"chapters": [{ "line": "h1", "title": "..." }]` with 6 to 10 parts: `line` is the first line of the part, the time is filled in by the program. No chapter title gives away the ending.
+
 Written separately for each app, no copying between apps. Never put sources, web links or notes like "our estimate" in a post: the owner gets the sources on Telegram. Keep a short safety line where a viewer could get hurt. Follow section 11 of `DECISIONS.md`. AI labels: off on all apps, set by `src/apps.mjs`; leave `aiLabel` out of `post.json`. A clip uses `{full video}` where the YouTube link belongs.
 
 ## 6. Make and check

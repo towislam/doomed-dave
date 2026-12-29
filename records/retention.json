@@ -1,0 +1,201 @@
+{
+ "updated": "2026-12-29T01:52:19.140Z",
+ "videos": {
+  "ocean": {
+   "format": "short",
+   "views": 1156,
+   "finish": 29,
+   "worst": [
+    {
+     "line": "clock",
+     "text": "It's pitch black, just above freezing, and almost eleven kilometres down. Let's call it sixty seconds.",
+     "at": 4.2,
+     "seconds": 6.6,
+     "lost": 39.3,
+     "perSecond": 5.9
+    },
+    {
+     "line": "hook",
+     "text": "You are at the bottom of the ocean. And you have one breath.",
+     "at": 0.1,
+     "seconds": 4.1,
+     "lost": 15.3,
+     "perSecond": 3.7
+    },
+    {
+     "line": "pressure",
+     "text": "Then there's the pressure. More than a thousand times what you feel at sea level.",
+     "at": 17.1,
+     "seconds": 4.5,
+     "lost": 13.2,
+     "perSecond": 2.9
+    }
+   ],
+   "best": [
+    {
+     "line": "end",
+     "text": "Even the fish think this is a bad idea. And nobody can hear Dave scream.",
+     "at": 38.8,
+     "seconds": 4.5,
+     "lost": 3.7,
+     "perSecond": 0.8
+    },
+    {
+     "line": "fish",
+     "text": "Dave looks for a fish to help. But the deepest fish ever filmed was over two kilometres above him.",
+     "at": 32.6,
+     "seconds": 6.2,
+     "lost": 5.4,
+     "perSecond": 0.9
+    }
+   ]
+  },
+  "quicksand": {
+   "format": "short",
+   "views": 509,
+   "finish": 20,
+   "worst": [
+    {
+     "line": "clock",
+     "text": "It's quicksand. In films, that means about two minutes left. Films are wrong.",
+     "at": 3.8,
+     "seconds": 5.8,
+     "lost": 32.7,
+     "perSecond": 5.6
+    },
+    {
+     "line": "end",
+     "text": "It works! Dave got free in ten minutes. The tide took nine.",
+     "at": 36.6,
+     "seconds": 4.5,
+     "lost": 20,
+     "perSecond": 4.5
+    },
+    {
+     "line": "plan",
+     "text": "Dave has a plan. He's going to jump. Really hard.",
+     "at": 9.7,
+     "seconds": 4.3,
+     "lost": 17.5,
+     "perSecond": 4.1
+    }
+   ],
+   "best": [
+    {
+     "line": "trick",
+     "text": "The trick is to wriggle your legs slowly, so water gets in, and lie back.",
+     "at": 31.6,
+     "seconds": 5,
+     "lost": 9,
+     "perSecond": 1.8
+    },
+    {
+     "line": "hook",
+     "text": "You're sinking. And the more you kick, the deeper you go.",
+     "at": 0.1,
+     "seconds": 3.7,
+     "lost": 10.6,
+     "perSecond": 2.8
+    }
+   ]
+  },
+  "mars": {
+   "format": "short",
+   "views": 134,
+   "finish": 19,
+   "worst": [
+    {
+     "line": "clock",
+     "text": "This is Mars. The air pressure is less than one percent of ours. We'd guess you have fourteen seconds before you pass out.",
+     "at": 3.6,
+     "seconds": 7.3,
+     "lost": 57.2,
+     "perSecond": 7.8
+    },
+    {
+     "line": "plan",
+     "text": "Dave has a plan. He's going to hold his breath.",
+     "at": 10.9,
+     "seconds": 3.4,
+     "lost": 17.2,
+     "perSecond": 5.1
+    },
+    {
+     "line": "breath",
+     "text": "Terrible. With no air pushing back, that breath stretches his lungs.",
+     "at": 14.3,
+     "seconds": 4.8,
+     "lost": 17.8,
+     "perSecond": 3.7
+    }
+   ],
+   "best": [
+    {
+     "line": "swell",
+     "text": "Then he stretches. Your body can puff up to twice its normal size.",
+     "at": 19.1,
+     "seconds": 4.6,
+     "lost": 2.1,
+     "perSecond": 0.5
+    },
+    {
+     "line": "test",
+     "text": "How do we know about the spit? A NASA suit test once went wrong. The man was fine, and he remembered one thing.",
+     "at": 33.2,
+     "seconds": 7,
+     "lost": 7.2,
+     "perSecond": 1
+    }
+   ]
+  },
+  "tornado": {
+   "format": "short",
+   "views": 322,
+   "finish": 37,
+   "worst": [
+    {
+     "line": "clock",
+     "text": "Most tornadoes last less than ten minutes. We'd give you one minute.",
+     "at": 4.5,
+     "seconds": 4.3,
+     "lost": 25.5,
+     "perSecond": 6
+    },
+    {
+     "line": "plan",
+     "text": "Dave has a plan. Dave has an umbrella.",
+     "at": 8.7,
+     "seconds": 3.4,
+     "lost": 12.6,
+     "perSecond": 3.7
+    },
+    {
+     "line": "hook",
+     "text": "You are inside a tornado. And that is somebody's fridge.",
+     "at": 0.1,
+     "seconds": 4.3,
+     "lost": 10.4,
+     "perSecond": 2.4
+    }
+   ],
+   "best": [
+    {
+     "line": "wall",
+     "text": "Lovely. The other side arrives... now.",
+     "at": 34.4,
+     "seconds": 3.4,
+     "lost": -0.5,
+     "perSecond": -0.1
+    },
+    {
+     "line": "calm",
+     "text": "But right in the middle, it may be... calm.",
+     "at": 30.7,
+     "seconds": 3.7,
+     "lost": 5.2,
+     "perSecond": 1.4
+    }
+   ]
+  }
+ }
+}

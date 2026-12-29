@@ -6,6 +6,7 @@ import { google, gql, FB, forgetBuffer } from "./apps.mjs";
 import { get, okJson, secret } from "./net.mjs";
 import { alert } from "./alert.mjs";
 import { loadScript } from "./timeline.mjs";
+import { collectRetention, retentionReport } from "./retention.mjs";
 
 const HOUR = 3600e3, DAY = 24 * HOUR, NAMES = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", facebook: "Facebook" };
 const FOLLOW_DAYS = 35; // older posts keep their last numbers
@@ -97,6 +98,7 @@ export function report(d, now = new Date()) {
   const per = {}; for (const e of all) { const x = per[e.video] ??= { views: 0, watched: null }; x.views += gained(e); if (latest(e).watched != null) x.watched = latest(e).watched; }
   const rank = Object.entries(per).sort((a, b) => b[1].views - a[1].views), line = ([id, x]) => `"${title(id)}": ${n(x.views)} views${x.watched != null ? `, YouTube viewers watched ${x.watched}% on average` : ""}`;
   if (rank.length) L.push("Most watched this week:", ...rank.slice(0, 3).map((x, i) => `${i + 1}. ${line(x)}`), "");
+  try { L.push(...retentionReport(read("records/retention.json", {}))); } catch (e) { console.log(e.message); }
   const bad = Object.entries(posts()).flatMap(([id, apps]) => Object.entries(apps).filter(([, p]) => ["missed", "failed", "rejected", "unclear", "blocked"].includes(p.state) && Date.parse(p.updated) > start).map(([app, p]) => `- ${NAMES[app]}: "${title(id)}" (${p.state})`));
   if (bad.length) L.push("Posts with a problem:", ...bad, "");
   const s = lessons(d); L.push("What I learned:");
@@ -109,6 +111,7 @@ export function report(d, now = new Date()) {
 export async function daily({ live = false, now = new Date() } = {}) {
   const d = await gather(read("records/results.json", {}), now), date = londonDate(now), monday = londonDate(new Date(Date.parse(date + "T12:00:00Z") - ((weekday(date) + 6) % 7) * DAY));
   save("records/results.json", d); save("records/lessons.json", { updated: now.toISOString(), ...lessons(d) }); console.log(`${now.toISOString()} numbers saved for ${Object.keys(d.posts).length} posts`);
+  try { save("records/retention.json", await collectRetention(read("records/retention.json", {}), now)); } catch (e) { console.log("Viewer curves: " + e.message); } // extra: never stops the report
   const sent = read("records/reports.json", []); if (sent.includes(monday) || ![1, 2, 3, 4].includes(weekday(date)) || now < london(monday, "09:00") || !Object.keys(d.posts).length) return false;
   if (!await alert(report(d, now), { live })) return false; // not sent: tomorrow's run tries again
   save("records/reports.json", [...sent, monday]); console.log("Weekly report sent"); return true;
