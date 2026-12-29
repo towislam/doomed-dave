@@ -1,0 +1,14 @@
+{
+ "script": "a8245390e715ea5d",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "cold: the video says \"minus a hundred and eighty degrees\" without \"Celsius\". The evidence says -179 °C, so the rounding is fine, but adding \"Celsius\" would be clearer for viewers.",
+  "shallow: the evidence gives Ontario Lacus an average depth of 0.4 to 3.2 m, so \"parts ... may only reach your knees\" is supported and properly hedged. Saying \"one lake\" instead of implying every lake is shallow is correct. Keep it that way.",
+  "Instagram caption: \"fall in slow motion\" is looser than the evidence (about a fifth of Earth's speed). It reads as normal speech, so it is acceptable, but \"fall about five times slower\" would be more exact.",
+  "drop: \"people fall slowly here too\" is supported by the Scientific American source (terminal velocity about a tenth of Earth's, easy landings), and the low-gravity and thick-air evidence fits it.",
+  "The story is complete: jump, sink, fly, fall, freeze, splash. The last line is a full sentence and a clear joke ending."
+ ]
+}

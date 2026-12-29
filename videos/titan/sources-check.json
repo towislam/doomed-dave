@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-29",
+ "sources": "c65d3caa7ebf86c4",
+ "results": {
+  "lake": "found",
+  "sink": "found",
+  "cold": "found",
+  "shallow": "found",
+  "fly": "found",
+  "rain": "found",
+  "easy": "found"
+ }
+}

@@ -1,0 +1,9 @@
+[
+ { "id": "lake", "claim": "Titan's liquid is mostly methane, which fills up seas", "url": "https://www.planetary.org/worlds/titan", "quote": "in Titan's case the liquid is mostly methane, which fills up seas" },
+ { "id": "sink", "claim": "Methane has a low density, so a person doing a cannonball would sink", "url": "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan", "quote": "If you did a cannonball into a Titanian lake, you'd sink like an actual cannonball" },
+ { "id": "cold", "claim": "Titan is about minus 179 degrees Celsius", "url": "https://science.nasa.gov/saturn/moons/titan/facts/", "quote": "-179 degrees Celsius" },
+ { "id": "shallow", "claim": "Ontario Lacus, a lake on Titan, is extremely shallow, on average 0.4 to 3.2 m deep", "url": "https://en.wikipedia.org/wiki/Lakes_of_Titan", "quote": "Ontario Lacus is extremely shallow, with an average depth of 0.4-3.2 m" },
+ { "id": "fly", "claim": "With low gravity and thick air, a person could possibly flap strapped-on wings and take off", "url": "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan", "quote": "it could even be possible for a human to strap wings onto their spacesuit, flap those wings, get a running start, and take off" },
+ { "id": "rain", "claim": "Rain on Titan falls at about a fifth of the speed of rain on Earth", "url": "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan", "quote": "causes rain to fall at about a fifth the speed of rain on Earth" },
+ { "id": "easy", "claim": "Even if the wings fall off, landing on Titan is easy, because of weak gravity and thick air", "url": "https://www.scientificamerican.com/blog/guest-blog/lets-colonize-titan/", "quote": "If the wings fall off, no worry, landing will be easy" }
+]

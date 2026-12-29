@@ -1,0 +1,137 @@
+{
+ "title": "You Can't Swim Here, But You Might Fly",
+ "format": "short",
+ "tempo": 1.33,
+ "topic": "swimming on Titan, Saturn's moon",
+ "accent": "#FFB02E",
+ "music": {
+  "seed": 271,
+  "bpm": 116,
+  "root": 44,
+  "mood": "silly"
+ },
+ "screen": [
+  "Dave in a space helmet sinking in a dark lake",
+  "the planet Saturn and its orange moon Titan",
+  "three small alien judges with score cards",
+  "Dave flying with strapped-on wings in slow orange rain",
+  "Dave frozen in an ice cube",
+  "the label Dave in Space, part 3"
+ ],
+ "daveSurvives": false,
+ "loop": {
+  "stakes": "Dave only wants a ten for his cannonball, and his suit will soon give up",
+  "question": "Why did he pack wings, and does he ever get his ten?",
+  "headFake": "He reaches the perfect height for the perfect jump, but falls so slowly that he freezes, and the ice cube gets the ten",
+  "nextHook": "The lake turns out to be knee-deep, but the judges give him a two, so he needs a higher jump"
+ },
+ "clock": [
+  {
+   "line": "want",
+   "on": "ten",
+   "v": 90,
+   "rate": 0
+  },
+  {
+   "line": "cold",
+   "on": "ninety",
+   "v": 90,
+   "rate": 1
+  },
+  {
+   "line": "score",
+   "on": "two",
+   "v": 45,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "drop",
+   "on": "jumps",
+   "v": 12,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "freeze",
+   "on": "up",
+   "v": 0,
+   "hit": true,
+   "label": "BRRR!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You just jumped into a *lake* on a moon of *Saturn*. And you're *sinking*.",
+   "claims": []
+  },
+  {
+   "id": "want",
+   "say": "Dave only wanted a *ten* for his *cannonball*. So why did he pack *wings*?",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "methane",
+   "say": "The lake is mostly liquid *methane*, so you sink like a *real* cannonball.",
+   "claims": [
+    "lake",
+    "sink"
+   ]
+  },
+  {
+   "id": "cold",
+   "say": "And at about *minus* a hundred and eighty degrees, we'd guess his suit lasts *ninety* seconds.",
+   "claims": [
+    "cold"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "shallow",
+   "say": "Then he hits the *bottom*. Parts of one lake here may only reach your *knees*.",
+   "claims": [
+    "shallow"
+   ]
+  },
+  {
+   "id": "score",
+   "say": "The judges give him a *two*. He needs a *higher* jump.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "fly",
+   "say": "*That's* why he packed wings. Weak gravity, *thick* air. You *might* even be able to flap and take off.",
+   "claims": [
+    "fly"
+   ]
+  },
+  {
+   "id": "rain",
+   "say": "Up he goes, past the *rain*. It falls about *five* times slower than ours.",
+   "claims": [
+    "rain"
+   ]
+  },
+  {
+   "id": "drop",
+   "say": "Perfect! Dave *jumps*. But people fall *slowly* here too.",
+   "claims": [
+    "easy"
+   ]
+  },
+  {
+   "id": "freeze",
+   "say": "Halfway down, his suit gives *up*.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "Splash! It's a perfect *ten*. For the *ice cube*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}
