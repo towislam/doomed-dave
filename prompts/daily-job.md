@@ -14,7 +14,7 @@ Read the Claude limits with your usage tool (`mcp__ccd_session_mgmt__get_usage`;
 - `git status --short`. Unfinished work in `videos/` from an earlier run: finish that first. If another session changed files in the last 30 minutes, stop: it may be working here.
 - `node src/publish.mjs plan 7`. Slots with "(no video ready)" are missing. Nothing missing: stop, no message.
 - Fill the earliest date first. For each date, a missing long video comes before the Shorts. A long video needs its thumbnail and Facebook clip too.
-- Three Shorts go out every day. At most 4 Shorts, or 1 long video with its clip and 2 Shorts, in one run. One at a time.
+- Three Shorts go out every day. Two long videos a week also need 5 cuts each, ready before the day after the long video goes out. At most 4 Shorts, or 5 cuts and 2 Shorts, or 1 long video with its clip and 2 Shorts, in one run. New Shorts come before cuts when time or the limits are short. One at a time.
 - A video that cannot be ready an hour before its slot is made for the next free slot instead. Never rush a check.
 
 ## 3. Make them

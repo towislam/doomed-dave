@@ -66,6 +66,13 @@ YouTube: the first sentence says what people would type to find the video, in a 
 
 Written separately for each app, no copying between apps. Never put sources, web links or notes like "our estimate" in a post: the owner gets the sources on Telegram. Keep a short safety line where a viewer could get hurt. Follow section 11 of `DECISIONS.md`. AI labels: off on all apps, set by `src/apps.mjs`; leave `aiLabel` out of `post.json`. A clip uses `{full video}` where the YouTube link belongs.
 
+### Five cuts of each long video (owner, 29 Dec 2026)
+After a long video and its clip are ready, make 5 cuts: `"format": "cut"`, `"from": "<long id>"`, `"voice": "long"`, ids like `sahara-camel`. See `videos/caveman-carrot`.
+- Each cut is one complete small story from a different part, 25 to 50 seconds, 6 lines or more, that makes sense without the long video. Not the scenes of the Facebook clip, and not the ending of the long video.
+- A new first line of its own (about 60 characters, says "you", danger or question first). All other lines are copied word for word, so they cost nothing. Leave out lines that need something the viewer has not seen. End on a joke or a surprise, in a complete sentence.
+- Pictures come from the long video. The first picture shows what the first line says.
+- Own title and texts for all four apps. YouTube and Facebook may use `{full video}`; Instagram and TikTok say that the full story is on YouTube.
+
 ## 6. Make and check
 `node src/make.mjs <id> --budget <credits>` opens the sources, asks a separate Claude session for a fact check, makes the video and runs the quality gate. A pass puts the video in the queue. If it fails, fix the real problem and run it again. After 3 failed versions it is skipped by itself: take another topic. Never weaken a check to get a video through.
 

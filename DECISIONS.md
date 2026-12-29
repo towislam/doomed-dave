@@ -89,6 +89,11 @@ All times are UK time (Europe/London, so they follow the clock changes).
 - Everything must be finished and checked before its first posting time.
 - Long videos on Facebook (agreed): post a vertical clip of up to 90 seconds as a Reel, pointing to the full video on YouTube. The original reason was that no AI label is documented for longer Page videos; the label has been off since 27 Dec 2026 (section 8).
 
+### Shorts cut from the long videos (owner, 29 Dec 2026)
+- Every long video gives 5 cuts (`format: "cut"`, `from: "<long id>"`), one a day on all four apps, starting the day after it. They come on top of the 3 new Shorts. Monday, Tuesday and Friday have two, each from a different long video.
+- UK times: YouTube and TikTok 1 PM, Instagram 4 PM, Facebook 9 PM (Thursday 10 PM). The second one: YouTube 11 AM, TikTok 10 AM, Instagram 2 PM, Facebook 3:30 PM. Chosen only to stay 2 hours from every other post, not proven best.
+- On 12 Jan 2027 `src/results.mjs` compares them with the new Shorts and tells the owner on Telegram if they help or hurt. Nothing is changed without the owner.
+
 ## 11. Captions and hashtags (agreed 25 Dec 2026)
 - Dave writes the text for every video, separately for each app. No copy-paste between apps.
 - YouTube: title, short description, a few hashtags. No sources, links or "our estimate" notes in any post (owner, 25 Dec 2026). The sources stay on file and go to the owner on Telegram with the links. Short safety lines stay. Shorts that match a long video point to it.

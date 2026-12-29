@@ -85,6 +85,24 @@ export function lessons(d) {
   return { compared: list.length, ready, best, themes, videos: list.map(x => ({ ...x, score: +x.score.toFixed(2) })) };
 }
 
+// Owner, 29 Dec 2026: after two weeks, are the Shorts cut from long videos worth it? Compares views at about 2 days old, app by app.
+export const CUTS_START = "2026-12-29", CUTS_CHECK = "2027-01-12";
+export function cutsVerdict(d) {
+  const start = +london(CUTS_START, "00:00"), apps = {};
+  for (const e of Object.values(d.posts)) { const f = loadScript(e.video).format, v = early(e); if (v === null || !["short", "cut"].includes(f)) continue; const g = f === "cut" ? "cuts" : Date.parse(e.when) < start ? "before" : "after"; ((apps[e.app] ??= { cuts: [], before: [], after: [] })[g]).push(v); }
+  const rows = Object.entries(apps).map(([app, g]) => ({ app, ...Object.fromEntries(Object.entries(g).map(([k, a]) => [k, a.length >= 4 ? median(a) : null])) }));
+  const cut = rows.filter(r => r.cuts !== null && r.after > 0).map(r => r.cuts / r.after), old = rows.filter(r => r.before > 0 && r.after !== null).map(r => r.after / r.before);
+  return { rows, cut: cut.length ? median(cut) : null, normal: old.length ? median(old) : null };
+}
+export function cutsReport(d) {
+  const r = cutsVerdict(d), x = v => v === null ? "too few" : n(v), L = ["Two-week check: Shorts cut from the long videos", "", "Typical views after about 2 days:", ...r.rows.map(q => `- ${NAMES[q.app]}: cuts ${x(q.cuts)}, new Shorts ${x(q.after)}, new Shorts before the change ${x(q.before)}`), ""];
+  if (r.cut === null) L.push("Too early to say: not enough posts to compare fairly. I keep going and look again next week."); else {
+    L.push(r.cut >= .8 ? "The cuts do about as well as the new Shorts, or better." : r.cut >= .4 ? "The cuts get clearly fewer views than the new Shorts, but still add some." : "The cuts do badly.");
+    if (r.normal !== null) L.push(r.normal >= .8 ? "The new Shorts did not get worse since the cuts started." : "The new Shorts get fewer views since the cuts started. The cuts may be the reason, but it can also be the topics or the holidays.");
+    L.push("", r.cut >= .4 && (r.normal === null || r.normal >= .8) ? "My advice: keep the cuts." : "My advice: go down to one cut a day, or stop them. Tell Claude what you want. I change nothing by myself."); }
+  return L.join("\n");
+}
+
 const n = x => Math.round(x).toLocaleString("en-GB"), title = id => loadScript(id).title;
 const day = t => new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", day: "numeric", month: "short" }).format(t);
 export function report(d, now = new Date()) {
@@ -112,6 +130,7 @@ export async function daily({ live = false, now = new Date() } = {}) {
   const d = await gather(read("records/results.json", {}), now), date = londonDate(now), monday = londonDate(new Date(Date.parse(date + "T12:00:00Z") - ((weekday(date) + 6) % 7) * DAY));
   save("records/results.json", d); save("records/lessons.json", { updated: now.toISOString(), ...lessons(d) }); console.log(`${now.toISOString()} numbers saved for ${Object.keys(d.posts).length} posts`);
   try { save("records/retention.json", await collectRetention(read("records/retention.json", {}), now)); } catch (e) { console.log("Viewer curves: " + e.message); } // extra: never stops the report
+  if (date >= CUTS_CHECK && !read("records/reports.json", []).includes("cuts") && (cutsVerdict(d).cut !== null || weekday(date) === 2)) { const ready = cutsVerdict(d).cut !== null; if (await alert(cutsReport(d), { live }) && ready) save("records/reports.json", [...read("records/reports.json", []), "cuts"]); }
   const sent = read("records/reports.json", []); if (sent.includes(monday) || ![1, 2, 3, 4].includes(weekday(date)) || now < london(monday, "09:00") || !Object.keys(d.posts).length) return false;
   if (!await alert(report(d, now), { live })) return false; // not sent: tomorrow's run tries again
   save("records/reports.json", [...sent, monday]); console.log("Weekly report sent"); return true;

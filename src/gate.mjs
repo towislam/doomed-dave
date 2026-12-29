@@ -7,7 +7,7 @@ import { listen } from "./listen.mjs";
 export const sha = s => createHash("sha256").update(s).digest("hex").slice(0, 16);
 export const scriptHash = id => { const s = readJson(`videos/${id}/script.json`); return sha(JSON.stringify([s.title, s.lines]) + readFileSync(ROOT + `videos/${id}/sources.json`, "utf8") + readFileSync(ROOT + `videos/${id}/post.json`, "utf8")); };
 export const fileHash = f => createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 24);
-const LIMIT = { short: [25, 46], clip: [20, 88], long: [470, 640] };
+const LIMIT = { short: [25, 46], clip: [20, 88], long: [470, 640], cut: [20, 60] };
 const NUM = /\d|\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fourteen|fifteen|eighteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|percent|half|twice|double)\b/i;
 const BANNED = /\b(suicide|self-harm|overdose|cocaine|heroin|vape|bulimi|anorexi|gore|corpse|behead|smash that like|like and subscribe|follow for more)\b/i;
 const toks = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]/g, " ").split(/\s+/).filter(Boolean);
@@ -33,7 +33,7 @@ export function checkText(id) {
   bad.push(...ending(s.lines.at(-1).say)); if (s.lines.length < 6) bad.push("script too short"); if (!s.clock?.length) bad.push("no survival clock"); if (!/dave/i.test(s.lines.map(l => l.say).join(" "))) bad.push("Dave is missing");
   // too close to an earlier video?
   const mine = toks(s.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), g = grams(mine, 4);
-  for (const o of readdirSync(ROOT + "videos")) { if (o === id || o === s.from || !existsSync(ROOT + `videos/${o}/script.json`)) continue; const q = loadScript(o); if (q.from === id) continue; const k = overlap(g, grams(toks(q.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), 4)); if (k > .12) bad.push(`script too close to "${o}" (${Math.round(k * 100)}%)`); if (overlap(new Set(toks(s.topic)), new Set(toks(q.topic))) > .7) bad.push(`same topic as "${o}"`); if (q.title === s.title) bad.push(`same title as "${o}"`); if (q.accent === s.accent && q.music?.seed === s.music?.seed) bad.push(`same look and music as "${o}"`); }
+  for (const o of readdirSync(ROOT + "videos")) { if (o === id || o === s.from || !existsSync(ROOT + `videos/${o}/script.json`)) continue; const q = loadScript(o); if (q.from === id || (s.from && q.from === s.from && q.title !== s.title)) continue; const k = overlap(g, grams(toks(q.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), 4)); if (k > .12) bad.push(`script too close to "${o}" (${Math.round(k * 100)}%)`); if (overlap(new Set(toks(s.topic)), new Set(toks(q.topic))) > .7) bad.push(`same topic as "${o}"`); if (q.title === s.title) bad.push(`same title as "${o}"`); if (q.accent === s.accent && q.music?.seed === s.music?.seed) bad.push(`same look and music as "${o}"`); }
   return bad;
 }
 export function checkPost(id) {
