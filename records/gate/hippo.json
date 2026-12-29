@@ -1,0 +1,20 @@
+{
+ "id": "hippo",
+ "pass": true,
+ "checked": "2026-12-29T03:16:19.283Z",
+ "problems": [],
+ "info": {
+  "seconds": 45,
+  "mb": 11.7,
+  "longestShot": 2.8,
+  "averageShot": 1.7,
+  "firstSecondMovement": 65.1,
+  "loudness": -14.1,
+  "peak": -1.9,
+  "wordsHeard": 0.978,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.24
+ },
+ "video": "e1e845d7860b9dd0192b736e",
+ "text": "18b811bc26de5503"
+}
