@@ -1,0 +1,15 @@
+{
+ "script": "eeb3d01b11522cc3",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Line i4: the claim that flint was struck against pyrite about 400,000 years ago at a Neanderthal site in England matches the source. The source says the pyrite fragments were 'used to strike sparks with flint', so 'oldest evidence' is fair.",
+  "Line i2: the wood-spinning claim is supported. The source describes spinning a shaft in a fireboard notch to get a glowing coal, and the line says 'spin', so it is accurate.",
+  "The title says 'Two Sticks', but the sticks fail and the fire comes from rocks. Since the title says 'Tried', and the YouTube description mentions 'sticks, stones and finally his temper', this is not misleading.",
+  "Line i6 is a cartoon version of striking flint on pyrite, with a tantrum as the joke. Naming the rocks (flint and pyrite) in the script would link i4 and i6 more clearly, but this is optional.",
+  "The Facebook caption ('Somebody could already do this about 400,000 years ago') is supported by the evidence, because the video shows spark-making. The 'Please don't try this at home' line in the YouTube description is a good safety touch.",
+  "The ending ('He names it Kevin.') is a complete sentence and a complete story beat."
+ ]
+}

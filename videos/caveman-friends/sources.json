@@ -1,0 +1,20 @@
+[
+ {
+  "id": "howl",
+  "claim": "Howls can be heard over up to 130 square km (about 6 km in every direction)",
+  "url": "https://en.wikipedia.org/wiki/Wolf",
+  "quote": "wolf howls can be heard over areas of up to 130 km"
+ },
+ {
+  "id": "group",
+  "claim": "Hunter-gatherer groups are usually a few dozen people",
+  "url": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+  "quote": "usually a tribe of only a few dozen people"
+ },
+ {
+  "id": "share",
+  "claim": "Sharing is important",
+  "url": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+  "quote": "Mutual exchange and sharing of resources are important in the economic systems of hunter-gatherer societies."
+ }
+]

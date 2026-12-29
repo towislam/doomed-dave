@@ -1,0 +1,85 @@
+{
+ "title": "Something Was Watching Dave. It Had a Plan.",
+ "format": "cut",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "how stone age people lived in groups",
+ "accent": "#FFC24D",
+ "music": {
+  "seed": 355,
+  "bpm": 104,
+  "root": 43,
+  "mood": "silly"
+ },
+ "autoCut": 3.0,
+ "screen": [
+  "a countdown clock",
+  "wolves in the dark",
+  "Stone Age people sharing a fire"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 7200
+  },
+  {
+   "line": "n2",
+   "on": "helping",
+   "v": 3600,
+   "hit": true
+  },
+  {
+   "line": "n7",
+   "on": "fire",
+   "v": 43200,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're alone in the *dark*. And something is *watching* you.",
+   "claims": []
+  },
+  {
+   "id": "n1",
+   "say": "First come the *wolves*. A wolf's howl can carry for *kilometres*. This one doesn't have *far* to go.",
+   "claims": [
+    "howl"
+   ]
+  },
+  {
+   "id": "n2",
+   "say": "Dave sees two eyes. Then *four*. Then he stops counting, because it isn't *helping*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "n3",
+   "say": "But something *else* has seen the light. Something far more dangerous than a *wolf*. It has spears. It has a *plan*. A *good* one.",
+   "claims": []
+  },
+  {
+   "id": "n4",
+   "say": "*People*!",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "n6",
+   "say": "Hunter-gatherers mostly live in groups of a few *dozen* people. And *sharing* is a very important part of how it all works.",
+   "claims": [
+    "group",
+    "share"
+   ]
+  },
+  {
+   "id": "n7",
+   "say": "So they share. Dave gets hot food, a proper *coat*, and the best place by the *fire*. In return, he teaches them the *high five*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

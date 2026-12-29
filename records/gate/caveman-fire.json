@@ -1,0 +1,20 @@
+{
+ "id": "caveman-fire",
+ "pass": true,
+ "checked": "2026-12-29T02:10:13.886Z",
+ "problems": [],
+ "info": {
+  "seconds": 49.4,
+  "mb": 11.9,
+  "longestShot": 2.7,
+  "averageShot": 2,
+  "firstSecondMovement": 21.5,
+  "loudness": -14.3,
+  "peak": -2.2,
+  "wordsHeard": 0.985,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.25
+ },
+ "video": "9cc8b8a5f1b2599fc0311d20",
+ "text": "eeb3d01b11522cc3"
+}

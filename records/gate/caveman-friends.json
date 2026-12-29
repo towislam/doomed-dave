@@ -1,0 +1,20 @@
+{
+ "id": "caveman-friends",
+ "pass": true,
+ "checked": "2026-12-29T02:10:20.505Z",
+ "problems": [],
+ "info": {
+  "seconds": 42.2,
+  "mb": 12.1,
+  "longestShot": 3.1,
+  "averageShot": 1.9,
+  "firstSecondMovement": 16.9,
+  "loudness": -14.3,
+  "peak": -2.1,
+  "wordsHeard": 1,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.28
+ },
+ "video": "dc73dad56818f82670d3c59b",
+ "text": "f06223471621c35a"
+}

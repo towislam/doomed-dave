@@ -1,0 +1,20 @@
+[
+ {
+  "id": "hemlock2",
+  "claim": "All parts are toxic",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "All parts of the plant are toxic"
+ },
+ {
+  "id": "hemlock3",
+  "claim": "Mix-ups can be fatal",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "Hemlock can be confused with several other species in the parsley family with potentially fatal results."
+ },
+ {
+  "id": "hemlock",
+  "claim": "Wild carrot is often confused with hemlock",
+  "url": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "quote": "is often confused with poison hemlock"
+ }
+]

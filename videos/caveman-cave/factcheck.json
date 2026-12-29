@@ -1,0 +1,14 @@
+{
+ "script": "eebdcd924e27c7a0",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "k2: 'Some prehistoric people lived in caves. Most of them did not.' matches the Cave dweller page ('Some prehistoric humans were cave dwellers, but most were not').",
+  "k8: 'bigger than the spotted hyenas alive today' matches 'considerably larger in size', and 'probably lived in groups' keeps the source's hedge.",
+  "Facebook: 'Dave learned why the fast way' is slightly loose, because the video's reason not to sleep in a cave is the hyenas, not the reason most people didn't live in caves. It is a joke and does not need to fail. A tighter version would be: 'Most cavemen didn't even live in caves. Dave found out what else does.'",
+  "YouTube description: 'ice age' is not stated in the script lines. It is general knowledge for cave hyenas and the cartoon setting, so it is acceptable.",
+  "The ending ('One star. Too many teeth.') is a complete sentence and a complete story beat: Dave enters, meets the hyenas and runs. It does not read as cut off."
+ ]
+}

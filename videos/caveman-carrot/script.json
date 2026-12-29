@@ -1,0 +1,75 @@
+{
+ "title": "One of These Plants Could Kill Dave",
+ "format": "cut",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "wild carrot or poison hemlock",
+ "accent": "#B6F23C",
+ "music": {
+  "seed": 322,
+  "bpm": 116,
+  "root": 43,
+  "mood": "silly"
+ },
+ "autoCut": 3.0,
+ "screen": [
+  "a countdown clock",
+  "wild carrot and poison hemlock next to each other"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 43200
+  },
+  {
+   "line": "f5",
+   "on": "back",
+   "v": 28800,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "One of these plants could *kill* you. And Dave is very *hungry*.",
+   "claims": [
+    "hemlock2",
+    "hemlock3"
+   ]
+  },
+  {
+   "id": "f1",
+   "say": "It's noon, and Dave is *starving*. The nearest snack machine is forty thousand *years* away.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "f2",
+   "say": "But look! A wild *carrot*! White flowers. Feathery leaves. Dave is a *genius*.",
+   "claims": []
+  },
+  {
+   "id": "f3",
+   "say": "Dave is not a genius. Wild carrot is often confused with poison *hemlock*. Every part of hemlock is *toxic*, and mixing them up can *kill* you.",
+   "claims": [
+    "hemlock",
+    "hemlock2",
+    "hemlock3"
+   ]
+  },
+  {
+   "id": "f4",
+   "say": "Then, one second before the first bite, Dave *sneezes*. The plant lands in the river. It is the smartest thing he does all *day*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "f5",
+   "say": "He spends the next three hours trying to get it *back*.",
+   "claims": [],
+   "joke": true
+  }
+ ]
+}

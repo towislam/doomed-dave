@@ -1,0 +1,14 @@
+[
+ {
+  "id": "drill",
+  "claim": "Spinning wood on wood makes a glowing coal",
+  "url": "https://en.wikipedia.org/wiki/Fire_making",
+  "quote": "eventually creating a hot, glowing coal"
+ },
+ {
+  "id": "pyrite",
+  "claim": "Fire-making evidence of about 400,000 years at a Neanderthal site in England",
+  "url": "https://en.wikipedia.org/wiki/Fire_making",
+  "quote": "The earliest evidence for fire-making dates to about 400,000 years ago at a Neanderthal site in eastern England where burnt soil was found along with fire-cracked flint handaxes and two fragments of iron pyrite, used to strike sparks with flint."
+ }
+]

@@ -1,0 +1,86 @@
+{
+ "title": "Dave's Ice Age Outfit Lasted Four Minutes",
+ "format": "cut",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "ice age clothes and falling in a freezing river",
+ "accent": "#6FD3FF",
+ "music": {
+  "seed": 311,
+  "bpm": 108,
+  "root": 43,
+  "mood": "silly"
+ },
+ "autoCut": 3.0,
+ "screen": [
+  "a countdown clock",
+  "Dave in a tiny leopard skin",
+  "a stone scraper and a bone needle"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 50400
+  },
+  {
+   "line": "c6",
+   "on": "river",
+   "v": 36000,
+   "hit": true
+  },
+  {
+   "line": "c10",
+   "on": "life",
+   "v": 43200,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You wake up in the *ice age*. And this is all you have to *wear*.",
+   "claims": []
+  },
+  {
+   "id": "c5",
+   "say": "He's wearing the official caveman outfit. One *tiny* leopard skin, from a party shop. The label says: keep away from *weather*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c6",
+   "say": "Four minutes later, he falls in a *river*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c7",
+   "say": "And this is *serious*. Wet clothes and cold air can give you *hypothermia*. First you shiver. Then you get *confused*.",
+   "claims": [
+    "wet",
+    "shiver"
+   ]
+  },
+  {
+   "id": "c8",
+   "say": "Dave was confused *before* the river. So it's hard to *tell*.",
+   "claims": []
+  },
+  {
+   "id": "c9",
+   "say": "Real people here dressed much *better*. They cleaned animal skins with stone *scrapers*. And around this time, people were making bone *needles*, with an eye for the thread. Just like the one in your *drawer*.",
+   "claims": [
+    "scraper",
+    "needle"
+   ]
+  },
+  {
+   "id": "c10",
+   "say": "Dave finds an old *fur*. It smells like a wet goat that has given *up*. He puts it on, and it probably saves his *life*.",
+   "claims": [],
+   "pause": 0.3
+  }
+ ]
+}

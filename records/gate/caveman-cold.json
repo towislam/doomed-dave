@@ -1,0 +1,20 @@
+{
+ "id": "caveman-cold",
+ "pass": true,
+ "checked": "2026-12-29T02:09:14.442Z",
+ "problems": [],
+ "info": {
+  "seconds": 46.8,
+  "mb": 12.9,
+  "longestShot": 2.9,
+  "averageShot": 2,
+  "firstSecondMovement": 49.9,
+  "loudness": -14.7,
+  "peak": -2.4,
+  "wordsHeard": 0.993,
+  "captionOffset": 0.08,
+  "captionOffset95": 0.22
+ },
+ "video": "fc18044b7e35eea8334eb6e0",
+ "text": "bc410b38cec8ec40"
+}

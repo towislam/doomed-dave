@@ -1,0 +1,26 @@
+[
+ {
+  "id": "wet",
+  "claim": "Wet clothes and cold can cause hypothermia",
+  "url": "https://www.nhs.uk/conditions/hypothermia/",
+  "quote": "have wet clothes and get cold"
+ },
+ {
+  "id": "shiver",
+  "claim": "Mild hypothermia: shivering and confusion; later confusion increases",
+  "url": "https://en.wikipedia.org/wiki/Hypothermia",
+  "quote": "In mild hypothermia, there is shivering and mental confusion."
+ },
+ {
+  "id": "scraper",
+  "claim": "Stone scrapers were used to work hides",
+  "url": "https://en.wikipedia.org/wiki/Scraper_(archaeology)",
+  "quote": "This edge is often used to soften hides or to clean meat off of the hides"
+ },
+ {
+  "id": "needle",
+  "claim": "Eyed bone needles are 45,000 to 25,000 years old",
+  "url": "https://en.wikipedia.org/wiki/Sewing_needle",
+  "quote": "archaeological sites with eyed bone needles aged between 45,000 and 25,000 years BP"
+ }
+]

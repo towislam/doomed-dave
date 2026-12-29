@@ -1,0 +1,20 @@
+{
+ "id": "caveman-carrot",
+ "pass": true,
+ "checked": "2026-12-29T02:09:20.564Z",
+ "problems": [],
+ "info": {
+  "seconds": 39.4,
+  "mb": 10.7,
+  "longestShot": 2.9,
+  "averageShot": 2.2,
+  "firstSecondMovement": 16.6,
+  "loudness": -14.1,
+  "peak": -1.6,
+  "wordsHeard": 0.99,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.28
+ },
+ "video": "04c2da717bfdabc7f43e655a",
+ "text": "1e48afad83ff03d1"
+}

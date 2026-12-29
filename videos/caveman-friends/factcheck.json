@@ -1,0 +1,15 @@
+{
+ "script": "f06223471621c35a",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "n1: The source says howls can be heard over up to 130 sq km, which is roughly 6 km in every direction. 'Carry for kilometres' is a fair, slightly cautious wording.",
+  "n6: 'Mostly' matches the source's 'usually', and 'very important' is only slightly stronger than 'important'. This is acceptable.",
+  "n7: 'So they share' presents a general tendency as what happens here. It is marked as a joke, so it is fine.",
+  "YouTube tags: 'ice age wolves' is not backed by anything in the script or the evidence. Consider replacing it with 'wolves' or 'stone age'.",
+  "The 'DoomedDaveYT' handle in the Instagram caption and the {full video} placeholders in the YouTube and Facebook posts should be checked to make sure they are filled in correctly before publishing.",
+  "The hook uses 'you' while the rest of the script is about Dave. This is a style point only."
+ ]
+}

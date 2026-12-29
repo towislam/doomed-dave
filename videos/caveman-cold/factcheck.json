@@ -1,0 +1,16 @@
+{
+ "script": "bc410b38cec8ec40",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Facebook post: \"Late in the ice age, people had bone needles\" is looser than the evidence. The source gives 45,000 to 25,000 years ago, which is during the last ice age but not clearly late in it. Safer wording: \"During the ice age, people already had bone needles.\"",
+  "c9: \"Real people here dressed much better\" is a comparison with Dave's party-shop outfit, not something a source states. It is fair as a joke and is backed by the scrapers and needles, so I left it.",
+  "c7: The sources say mild hypothermia has both shivering and confusion, with confusion increasing later. \"First you shiver, then you get confused\" is a fair simplification for speech.",
+  "Title and TikTok caption: \"Lasted four minutes\" and \"how long the outfit stayed dry\" match c6 (he falls in the river four minutes later). The four minutes is a cartoon joke, not a survival estimate, so it needs no guess label.",
+  "YouTube description: \"If someone is very cold and confused, get medical help\" is a harmless safety pointer, not treatment advice.",
+  "Instagram and TikTok point to a full video on YouTube. Make sure it is live when these go out. The {full video} placeholders need to be filled in.",
+  "The NHS page's \"next review due\" date (June 2026) has passed. The content is still standard and correct."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "title": "Dave Tried to Make Fire With Two Sticks",
+ "format": "cut",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "making fire in the stone age",
+ "accent": "#FF8A1F",
+ "music": {
+  "seed": 344,
+  "bpm": 110,
+  "root": 43,
+  "mood": "dark"
+ },
+ "autoCut": 3.0,
+ "screen": [
+  "a countdown clock",
+  "two sticks, a flint and a glowing fire"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 14400
+  },
+  {
+   "line": "i3",
+   "on": "stick",
+   "v": 1800,
+   "hit": true
+  },
+  {
+   "line": "i6",
+   "on": "spark",
+   "v": 18000,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You have no *matches*. No *lighter*. And the sun has just gone *down*.",
+   "claims": []
+  },
+  {
+   "id": "i1",
+   "say": "Now it's dark. Not city dark. *Dark* dark. If Dave wants to see tomorrow, he needs *fire*.",
+   "claims": []
+  },
+  {
+   "id": "i2",
+   "say": "His plan is to rub two sticks *together*. And that's a *real* method. Spin wood against wood for long enough, and you can get a tiny, glowing *coal*.",
+   "claims": [
+    "drill"
+   ]
+  },
+  {
+   "id": "i3",
+   "say": "Dave rubs for an *hour*. He gets two blisters, and one slightly warm *stick*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "i4",
+   "say": "There was *another* way. Somebody hit flint against a stone called *pyrite*, and made *sparks*. The oldest evidence comes from a Neanderthal site in England. It's about four hundred *thousand* years old.",
+   "claims": [
+    "pyrite"
+   ]
+  },
+  {
+   "id": "i6",
+   "say": "He loses his temper, and throws a rock at another *rock*. And then... *spark*!",
+   "claims": []
+  },
+  {
+   "id": "i7",
+   "say": "*Fire*! Light! Heat! Dave has never been so *proud*. He names it *Kevin*.",
+   "claims": []
+  }
+ ]
+}

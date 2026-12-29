@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cave",
+  "claim": "Most prehistoric people were not cave dwellers",
+  "url": "https://en.wikipedia.org/wiki/Cave_dweller",
+  "quote": "Some prehistoric humans were cave dwellers, but most were not"
+ },
+ {
+  "id": "hy1",
+  "claim": "Cave hyenas were considerably larger than spotted hyenas",
+  "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+  "quote": "(though considerably larger in size)"
+ },
+ {
+  "id": "hy2",
+  "claim": "Cave hyenas probably lived in groups",
+  "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+  "quote": "cave hyenas probably lived in groups"
+ }
+]

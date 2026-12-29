@@ -1,0 +1,14 @@
+{
+ "script": "1e48afad83ff03d1",
+ "pass": true,
+ "checked": "2026-12-29",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "f3: \"Every part of hemlock is toxic\" matches \"All parts of the plant are toxic\", and \"can kill you\" fits \"potentially fatal results\". Both are supported.",
+  "YouTube description and Facebook caption: \"look almost the same\" and \"look this alike\" are a little stronger than the source, which says the plants are \"often confused\" and that they can be told apart (hairy stem, no purple markings). This is acceptable as a casual claim. A safer wording is \"They are easy to mix up\".",
+  "The video never shows how to tell the plants apart. It only warns, which is the safer choice. The posts' \"never eat wild plants\" lines cover the safety message well.",
+  "The ending is a complete sentence and a complete mini-story: Dave is saved by the sneeze and then wastes three hours. It does not read as cut off.",
+  "The plant that falls in the river is not named. This is fine, because the hook says \"one of these plants\" and the screen shows both."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Why You Shouldn't Sleep in an Empty Cave",
+ "format": "cut",
+ "from": "caveman",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "sleeping in a cave with hyenas",
+ "accent": "#C79BFF",
+ "music": {
+  "seed": 333,
+  "bpm": 112,
+  "root": 43,
+  "mood": "dark"
+ },
+ "autoCut": 3.0,
+ "screen": [
+  "a countdown clock",
+  "cave hyenas in a den with bones"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 18000
+  },
+  {
+   "line": "k8",
+   "on": "leftovers",
+   "v": 5400,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You found a nice, empty *cave*. So why are there *bones* in it?",
+   "claims": []
+  },
+  {
+   "id": "k1",
+   "say": "Page two of the notes says: cavemen live in *caves*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "k2",
+   "say": "Mostly, they *didn't*. Some prehistoric people lived in caves. Most of them did *not*. It's a bit like calling us *car park* people.",
+   "claims": [
+    "cave"
+   ]
+  },
+  {
+   "id": "k3",
+   "say": "And here's the trouble with a nice, dry *cave*. You are not the only one who *likes* it.",
+   "claims": []
+  },
+  {
+   "id": "k7",
+   "say": "Next cave. It's dark. It's quiet. There are *bones* all over the floor. Dave thinks: free *furniture*!",
+   "claims": []
+  },
+  {
+   "id": "k8",
+   "say": "It isn't furniture. It's *leftovers*. These are cave *hyenas*. They were bigger than the spotted hyenas alive today, and they probably lived in *groups*.",
+   "claims": [
+    "hy1",
+    "hy2"
+   ]
+  },
+  {
+   "id": "k10",
+   "say": "Dave leaves the cave at a new personal *best*. He also leaves a *review*. One star. Too many *teeth*.",
+   "claims": [],
+   "joke": true,
+   "pause": 0.35
+  }
+ ]
+}
