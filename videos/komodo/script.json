@@ -1,0 +1,150 @@
+{
+ "title": "A Real Dragon Just Licked Your Neck",
+ "format": "short",
+ "tempo": 1.38,
+ "topic": "meeting a Komodo dragon",
+ "accent": "#C6FF4A",
+ "music": {
+  "seed": 467,
+  "bpm": 116,
+  "root": 40,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "a very big lizard with a long yellow forked tongue",
+  "Dave with a beach bucket",
+  "Dave in a tree with three small lizards",
+  "a big lizard digging a hole with a spade",
+  "the label Dave vs Nature, part 5"
+ ],
+ "daveSurvives": false,
+ "loop": {
+  "stakes": "Dave only wants his beach spade back, and he has about thirty seconds",
+  "question": "What does a dragon want with a spade?",
+  "headFake": "The dragon ignores Dave and plays sweetly with the spade, but the hole it digs is exactly Dave's size",
+  "nextHook": "The tree is safe from the big dragon, but it is already full of little ones"
+ },
+ "clockScale": "log",
+ "clock": [
+  {
+   "line": "why",
+   "on": "thirty",
+   "v": 30,
+   "rate": 1
+  },
+  {
+   "line": "spray",
+   "on": "pudding",
+   "v": 9,
+   "hit": true,
+   "rate": 0.4
+  },
+  {
+   "line": "safe",
+   "on": "genius",
+   "v": 300,
+   "gain": true,
+   "label": "SAFE!",
+   "rate": 1
+  },
+  {
+   "line": "snap",
+   "on": "snaps",
+   "v": 4,
+   "hit": true,
+   "rate": 0.3
+  },
+  {
+   "line": "play",
+   "on": "playing",
+   "v": 600,
+   "gain": true,
+   "label": "PHEW!",
+   "rate": 1
+  },
+  {
+   "line": "end",
+   "on": "exactly",
+   "v": 0,
+   "hit": true,
+   "label": "UH-OH"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Something just licked your *neck*. It's a *dragon*.",
+   "claims": []
+  },
+  {
+   "id": "want",
+   "say": "And it's standing on Dave's *spade*.",
+   "claims": []
+  },
+  {
+   "id": "why",
+   "say": "We'd guess he has *thirty* seconds to get it back. But what does a dragon want with a *spade*?",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "sniff",
+   "say": "That lick was a *sniff*. It smells with its *tongue*. In a good wind, it might smell dead meat *four* kilometres away.",
+   "claims": [
+    "tongue",
+    "far"
+   ]
+  },
+  {
+   "id": "spray",
+   "say": "So Dave sprays on some *perfume*. Now he smells like *pudding*.",
+   "claims": []
+  },
+  {
+   "id": "eat",
+   "say": "A big one can eat up to *eighty* percent of its own weight in one *meal*.",
+   "claims": [
+    "eat"
+   ]
+  },
+  {
+   "id": "run",
+   "say": "It can sprint at *twenty* kilometres an hour. So Dave climbs a *tree*.",
+   "claims": [
+    "speed"
+   ]
+  },
+  {
+   "id": "safe",
+   "say": "*Genius*! The big ones are too *heavy* to climb well.",
+   "claims": [
+    "heavy"
+   ]
+  },
+  {
+   "id": "babies",
+   "say": "But the little ones *live* up there. To hide from the *big* ones.",
+   "claims": [
+    "young"
+   ]
+  },
+  {
+   "id": "snap",
+   "say": "And then, the branch *snaps*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "play",
+   "say": "But the dragon is *playing* with the spade! Real ones have been *seen* doing that.",
+   "claims": [
+    "play"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "How *sweet*. It's digging a *hole*. It's exactly *Dave-sized*.",
+   "claims": []
+  }
+ ]
+}

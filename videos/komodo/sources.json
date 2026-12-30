@@ -1,0 +1,44 @@
+[
+ {
+  "id": "tongue",
+  "claim": "A Komodo dragon uses its forked tongue to smell the air",
+  "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+  "quote": "using their forked tongues to sample the air"
+ },
+ {
+  "id": "far",
+  "claim": "With a favourable wind it may detect a dead animal from 4 to 9.5 km away",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "quote": "may be able to detect carrion from 4-9.5 km (2.5-5.9 mi) away"
+ },
+ {
+  "id": "eat",
+  "claim": "An adult can eat up to 80 percent of its own weight in one meal",
+  "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+  "quote": "enabling an adult to consume up to 80 percent of its own body weight in a single meal"
+ },
+ {
+  "id": "speed",
+  "claim": "It can briefly run at up to 20 km/h",
+  "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+  "quote": "Komodo dragons can briefly run at speeds of up to 13 mph (20 kph)"
+ },
+ {
+  "id": "heavy",
+  "claim": "A grown one is too big to climb well",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "quote": "its great size makes climbing impractical"
+ },
+ {
+  "id": "young",
+  "claim": "The young live in trees to avoid predators, including adult dragons",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "quote": "dwell in trees to avoid predators, including cannibalistic adults"
+ },
+ {
+  "id": "play",
+  "claim": "They have been seen playing with objects, including shovels",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "quote": "Komodo dragons have also been observed to play with diverse objects, including shovels"
+ }
+]

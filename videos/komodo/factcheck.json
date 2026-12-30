@@ -1,0 +1,14 @@
+{
+ "script": "e6f329f7b9b2c919",
+ "pass": true,
+ "checked": "2026-12-30",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "The 'run' line says the dragon 'can sprint at twenty kilometres an hour'. The sources say 'up to' 20 km/h in brief sprints. 'Sprint' already implies short bursts, so this passes. 'It can sprint at up to twenty kilometres an hour' would be safer.",
+  "The 'sniff' line says 'might ... four kilometres away'. The source gives 4 to 9.5 km with a favourable wind, so the line is on the cautious side and is supported.",
+  "The 'play' line says 'Real ones have been seen doing that.' The source describes captive dragons, which is fine. 'Zoo dragons have been seen doing that' would be more exact.",
+  "The ending (the dragon digging a hole 'exactly Dave-sized') is a complete cartoon joke that resolves the story, and it does not depend on the video looping.",
+  "The posts promise only what the video shows: the lick, the smelling, the tree and the spade. Each carries a sensible safety reminder to keep away from real dragons."
+ ]
+}

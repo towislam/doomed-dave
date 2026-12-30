@@ -1,0 +1,20 @@
+{
+ "id": "komodo",
+ "pass": true,
+ "checked": "2026-12-30T03:28:15.907Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.9,
+  "mb": 12.4,
+  "longestShot": 3.3,
+  "averageShot": 1.6,
+  "firstSecondMovement": 50.9,
+  "loudness": -14.2,
+  "peak": -2.1,
+  "wordsHeard": 0.986,
+  "captionOffset": 0.08,
+  "captionOffset95": 0.21
+ },
+ "video": "b068376ac30b0a57412bf5a0",
+ "text": "e6f329f7b9b2c919"
+}

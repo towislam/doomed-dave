@@ -7,7 +7,7 @@
  { "topic": "One day as a caveman", "theme": "history", "format": "long", "id": "caveman", "clip": "caveman-clip", "status": "made" },
  { "topic": "The Titanic's last night", "theme": "history", "format": "long", "status": "open", "note": "never joke about the victims" },
  { "topic": "Lost in the Sahara for a week", "theme": "extreme places", "format": "long", "id": "sahara", "clip": "sahara-clip", "status": "made", "followLine": true },
- { "topic": "First night alone on Mars", "theme": "space", "format": "long", "status": "open", "note": "must differ clearly from the Mars Short" },
+ { "topic": "First night alone on Mars", "theme": "space", "format": "long", "id": "marsnight", "clip": "marsnight-clip", "status": "made", "followLine": false, "note": "must differ clearly from the Mars Short" },
  { "topic": "Falling into Jupiter", "theme": "space", "format": "short", "id": "jupiter", "status": "made" },
  { "topic": "One minute on Venus", "theme": "space", "format": "short", "id": "venus", "status": "made" },
  { "topic": "The Titanic's icy water", "theme": "history", "format": "short", "status": "open", "note": "never joke about the victims" },
@@ -31,6 +31,6 @@
  { "topic": "Building a pyramid in ancient Egypt", "theme": "history", "format": "short", "id": "pyramid", "status": "made", "followLine": true, "series": "Dave in History", "part": 2 },
  { "topic": "Defending a medieval castle", "theme": "history", "format": "short", "status": "open", "note": "must differ clearly from the Viking raid" },
  { "topic": "Too close to a hippo", "theme": "nature attacks", "format": "short", "id": "hippo", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 4 },
- { "topic": "Meeting a Komodo dragon", "theme": "nature attacks", "format": "short", "status": "open" },
+ { "topic": "Meeting a Komodo dragon", "theme": "nature attacks", "format": "short", "id": "komodo", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 5 },
  { "topic": "Adrift at sea on a raft", "theme": "extreme places", "format": "long", "status": "open", "note": "never joke about real victims" }
 ]
