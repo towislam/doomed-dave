@@ -1,0 +1,39 @@
+{
+ "title": "Could You Build a Pyramid With One Shoe?",
+ "format": "short",
+ "tempo": 1.34,
+ "topic": "building a pyramid in ancient Egypt",
+ "accent": "#3FF0D0",
+ "music": { "seed": 421, "bpm": 114, "root": 43, "mood": "silly" },
+ "screen": ["a heavy stone block sliding down a ramp", "Dave with only one sandal", "a gang of builders pulling a sledge", "Dave on top of a finished white pyramid", "the label Dave in History, part 2"],
+ "daveSurvives": true,
+ "loop": {
+  "stakes": "Dave has lost a sandal and won't go home without it, but the next block is due in two minutes",
+  "question": "Where is the other sandal?",
+  "headFake": "Finishing the pyramid looks like Dave's big win, but from the top he spots his sandal under the bottom row, and one tiny pull undoes everything",
+  "nextHook": "The spilled water makes the block easy to pull, and at once there are about two million more to go"
+ },
+ "clockScale": "log",
+ "clock": [
+  { "line": "where", "on": "two", "v": 120, "rate": 1 },
+  { "line": "push", "on": "wins", "v": 30, "hit": true, "rate": 1 },
+  { "line": "water", "on": "spills", "v": 5, "hit": true, "rate": 0.4 },
+  { "line": "easier", "on": "easier", "v": 120, "gain": true, "rate": 1 },
+  { "line": "years", "on": "finished", "v": 600, "gain": true, "label": "DONE!", "rate": 1 },
+  { "line": "pull", "on": "pull", "v": 3, "hit": true, "label": "OH NO", "rate": 0.5 }
+ ],
+ "lines": [
+  { "id": "hook", "say": "You're building the *Great Pyramid*. And your block is sliding back *down*.", "claims": ["ramps"] },
+  { "id": "sandal", "say": "Dave jumps *clear*. But now he's only got *one* sandal.", "claims": [], "joke": true },
+  { "id": "where", "say": "So where's the *other* one? No time to look! We'd guess the next block is due in *two* minutes.", "claims": ["rate"], "estimate": true },
+  { "id": "push", "say": "The average block is about two and a half *tonnes*. Dave pushes. It *wins*.", "claims": ["weight"] },
+  { "id": "gang", "say": "He needs a *gang*. One seems to have been called the *Drunkards* of Menkaure.", "claims": ["drunk", "names"] },
+  { "id": "water", "say": "They let him carry the *water*. He *spills* it. Everybody *stares*.", "claims": [] },
+  { "id": "easier", "say": "But now the sledge is *easier* to pull! Slightly *damp* sand can cut the effort in *half*.", "claims": ["damp", "sledge"] },
+  { "id": "more", "say": "Dave's a *hero*! Only about two *million* blocks to go.", "claims": ["count"] },
+  { "id": "years", "say": "About *twenty* years later, it's *finished*. And from the top, Dave sees his *sandal*.", "claims": ["years"] },
+  { "id": "under", "say": "It's *under* the *bottom* row.", "claims": [] },
+  { "id": "pull", "say": "So he gives it one tiny *pull*.", "claims": [], "joke": true, "pause": 0.75 },
+  { "id": "follow", "say": "Follow Dave. He owes Egypt a *pyramid*.", "claims": [] }
+ ]
+}

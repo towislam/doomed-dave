@@ -1,0 +1,11 @@
+[
+ { "id": "rate", "claim": "Stones were delivered at about one every two minutes", "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/", "quote": "the stones were delivered at a rate of one every two minutes or so" },
+ { "id": "weight", "claim": "The average block weighs about 2.5 tonnes", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza", "quote": "about 2.5 tonnes (the average block size used for the Great Pyramid)" },
+ { "id": "drunk", "claim": "A real work gang name seems to translate as the Drunkards of Menkaure", "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/", "quote": "the Drunks (or the Drunkards) of Menkaure" },
+ { "id": "names", "claim": "Workers' graffiti gives gang names like Drunkards of Menkaure", "url": "https://harvardmagazine.com/2003/07/who-built-the-pyramids-html", "quote": "organized into labor units with names like" },
+ { "id": "damp", "claim": "The right amount of damp in the sand halves the pulling force for a sledge", "url": "https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html", "quote": "the correct amount of dampness in the sand halves the pulling force required" },
+ { "id": "sledge", "claim": "Heavy stones were pulled over the sand on a sledge", "url": "https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html", "quote": "placed the heavy objects on a sledge that workers pulled over the sand" },
+ { "id": "count", "claim": "The Great Pyramid has about 2.3 million blocks", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza", "quote": "The Great Pyramid consists of an estimated 2.3 million blocks" },
+ { "id": "years", "claim": "Building took an estimated 20 years", "url": "https://www.britannica.com/topic/Great-Pyramid-of-Giza", "quote": "with the entire process estimated to have taken 20 years" },
+ { "id": "ramps", "claim": "It is believed that ramps and sledges were used", "url": "https://www.britannica.com/topic/Great-Pyramid-of-Giza", "quote": "it is believed that Egyptians used ramps made of earth and brick to haul massive stone blocks into place using sledges" }
+]

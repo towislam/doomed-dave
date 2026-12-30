@@ -1,0 +1,14 @@
+{
+ "script": "815d744f181a7b77",
+ "pass": true,
+ "checked": "2026-12-30",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "'Only about two million blocks to go' rounds the 2.3 million in the evidence down a little. It is acceptable with 'about', but 'over two million' would be more exact. The same applies to the TikTok caption.",
+  "'Slightly damp sand' is looser than the source's 'the correct amount of dampness'. The word 'can' keeps it fair, but 'The right amount of damp sand can cut the effort in half' would match the source more closely.",
+  "The two-minute block rate is presented as a guess ('We'd guess'), which is right. The NOVA source calls it a commonly quoted figure and says the stones did not arrive one after another.",
+  "The Instagram line 'that bit is real science' is fair. The damp-sand research is real, though the source says the Egyptians 'probably' wetted the sand, and the spilled water is a cartoon device.",
+  "The ending (the sandal under the bottom row, one tiny pull, then 'He owes Egypt a pyramid') is a complete joke ending followed by an allowed follow line."
+ ]
+}
