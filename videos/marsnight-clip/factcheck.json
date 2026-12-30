@@ -1,0 +1,14 @@
+{
+ "script": "e2cdbf91d00b19e0",
+ "pass": true,
+ "checked": "2026-12-30",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "h3: 'about twelve hours in the dark' is marked as an estimate and fits the evidence (24.6-hour day, so a night near the equator is about 12 hours). Night length varies with place and season, but the loose wording is fine for a cartoon.",
+  "b7: 'And he's found one!' follows straight on from the MOXIE facts, so 'one' reads as 'one of those machines'. The line ids skip b5 and b6, so please check that no line that introduces Dave's search was dropped by accident.",
+  "b9: 'it did make ten minutes of air first' is a joke about the real first run, and the evidence supports the ten-minute figure ('roughly ten minutes').",
+  "The ending is a complete sentence and a question to viewers. It states that Dave lasted the night, so the story is resolved and the video does not look cut off.",
+  "The Facebook caption matches the video: the machine makes oxygen, and the potato goes in it. The '{full video}' placeholder must be filled in before posting."
+ ]
+}

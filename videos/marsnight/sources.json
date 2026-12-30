@@ -1,0 +1,188 @@
+[
+ {
+  "id": "day",
+  "claim": "Mars turns once every 24.6 hours, so a night near the equator is about 12 hours",
+  "url": "https://science.nasa.gov/mars/facts/",
+  "quote": "it completes one rotation every 24.6 hours"
+ },
+ {
+  "id": "blue1",
+  "claim": "Martian sunsets are blue",
+  "url": "https://science.nasa.gov/solar-system/what-does-a-sunrise-sunset-look-like-on-mars/",
+  "quote": "Martian sunsets typically stand out for their distinctive blue color"
+ },
+ {
+  "id": "blue2",
+  "claim": "Fine dust is the right size to let blue light through slightly better",
+  "url": "https://science.nasa.gov/solar-system/what-does-a-sunrise-sunset-look-like-on-mars/",
+  "quote": "the very fine dust is the right size so that blue light penetrates the atmosphere slightly more efficiently"
+ },
+ {
+  "id": "temp",
+  "claim": "Up to 20 °C on a summer day near the equator, about -73 °C at night",
+  "url": "https://www.space.com/16907-what-is-the-temperature-of-mars.html",
+  "quote": "at night the temperature can plummet to about minus 100 degrees F (minus 73 degrees C)"
+ },
+ {
+  "id": "feet",
+  "claim": "At noon on the equator: spring at your feet, winter at your head",
+  "url": "https://science.nasa.gov/mars/facts/",
+  "quote": "it would feel like spring at your feet"
+ },
+ {
+  "id": "co2",
+  "claim": "Mars air is about 95% carbon dioxide",
+  "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Mars",
+  "quote": "It is primarily composed of carbon dioxide (95%)"
+ },
+ {
+  "id": "moxie1",
+  "claim": "MOXIE made oxygen from the carbon dioxide in Mars air",
+  "url": "https://en.wikipedia.org/wiki/Mars_Oxygen_ISRU_Experiment",
+  "quote": "MOXIE produced oxygen from carbon dioxide in the Martian atmosphere"
+ },
+ {
+  "id": "moxie2",
+  "claim": "MOXIE is about the size of a microwave oven",
+  "url": "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+  "quote": "a microwave-oven-size device"
+ },
+ {
+  "id": "moxie3",
+  "claim": "The first run made about 10 minutes of oxygen for an astronaut",
+  "url": "https://en.wikipedia.org/wiki/Mars_Oxygen_ISRU_Experiment",
+  "quote": "equivalent to what an astronaut on Mars would need to breathe for roughly 10 minutes"
+ },
+ {
+  "id": "moxie4",
+  "claim": "In total it made about what a small dog breathes in 10 hours",
+  "url": "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+  "quote": "about what a small dog breathes in 10 hours"
+ },
+ {
+  "id": "quiet",
+  "claim": "It was so quiet that scientists thought the microphone was broken",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "we thought the microphone was broken, it was so quiet"
+ },
+ {
+  "id": "eight",
+  "claim": "Sound drops off after about 65 m on Earth but 8 m on Mars",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "sound might drop off after about 213 feet (65 meters); on Mars, it falters at just 26 feet (8 meters)"
+ },
+ {
+  "id": "high",
+  "claim": "High-pitched sounds hardly carry on Mars",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "higher-pitched tones carry hardly at all"
+ },
+ {
+  "id": "delay",
+  "claim": "A message takes 4 to 24 minutes one way",
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/space-communications-7-things-you-need-to-know/",
+  "quote": "will have four to 24 minutes of latency"
+ },
+ {
+  "id": "perc",
+  "claim": "Martian soil has perchlorates at a level toxic to humans",
+  "url": "https://en.wikipedia.org/wiki/Martian_soil",
+  "quote": "a level considered toxic to humans"
+ },
+ {
+  "id": "ice",
+  "claim": "There is a lot of ice on and under the surface, and hardly any liquid water",
+  "url": "https://en.wikipedia.org/wiki/Water_on_Mars",
+  "quote": "large quantities of ice are present on and under the surface"
+ },
+ {
+  "id": "hole",
+  "claim": "A 2021 impact made a crater about 150 m across",
+  "url": "https://www.jpl.nasa.gov/news/nasas-insight-lander-detects-stunning-meteoroid-impact-on-mars/",
+  "quote": "blasted a crater roughly 492 feet (150 meters) across"
+ },
+ {
+  "id": "lumps",
+  "claim": "It threw out boulder-size chunks of ice",
+  "url": "https://www.jpl.nasa.gov/news/nasas-insight-lander-detects-stunning-meteoroid-impact-on-mars/",
+  "quote": "excavated boulder-size chunks of ice"
+ },
+ {
+  "id": "wind",
+  "claim": "The strongest Martian storms reach about 60 miles per hour",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "top out at about 60 miles per hour"
+ },
+ {
+  "id": "dense",
+  "claim": "Mars air is about 1 percent as dense as ours",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "about 1 percent as dense as Earth's atmosphere"
+ },
+ {
+  "id": "static",
+  "claim": "The dust is slightly electrostatic and sticks like packing peanuts",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "slightly electrostatic, so they stick to the surfaces they contact like Styrofoam packing peanuts"
+ },
+ {
+  "id": "oppy1",
+  "claim": "The 2018 dust storm ended contact with the rover Opportunity",
+  "url": "https://en.wikipedia.org/wiki/Opportunity_(rover)",
+  "quote": "Due to the planetary 2018 dust storm on Mars, Opportunity ceased communications on June 10"
+ },
+ {
+  "id": "oppy2",
+  "claim": "Opportunity was planned for 90 sols and worked for over 14 years",
+  "url": "https://en.wikipedia.org/wiki/Opportunity_(rover)",
+  "quote": "Opportunity was operational on Mars for 5111 sols (14 years, 138 days on Earth)"
+ },
+ {
+  "id": "grav",
+  "claim": "Mars gravity is about 38% of Earth's",
+  "url": "https://en.wikipedia.org/wiki/Mars",
+  "quote": "about 38% of Earth's surface gravity"
+ },
+ {
+  "id": "west",
+  "claim": "Phobos rises in the west and crosses the sky in about four hours",
+  "url": "https://www.space.com/20346-phobos-moon.html",
+  "quote": "Crossing the sky in about four hours, the moon appears to rise in the west and set in the east"
+ },
+ {
+  "id": "twice",
+  "claim": "It does so about twice each Martian day",
+  "url": "https://en.wikipedia.org/wiki/Phobos_(moon)",
+  "quote": "approximately twice each Martian day"
+ },
+ {
+  "id": "spud",
+  "claim": "NASA describes Phobos as potato-shaped",
+  "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-captures-video-of-solar-eclipse-on-mars/",
+  "quote": "Mars' potato-shaped moon"
+ },
+ {
+  "id": "quake",
+  "claim": "The largest marsquake recorded was about magnitude 5",
+  "url": "https://www.jpl.nasa.gov/news/nasas-insight-records-monster-quake-on-mars/",
+  "quote": "Estimated to be magnitude 5, the quake is the biggest ever detected on another planet"
+ },
+ {
+  "id": "sing1",
+  "claim": "On the first anniversary of its landing, Curiosity sang Happy Birthday",
+  "url": "https://svs.gsfc.nasa.gov/11331",
+  "quote": "on the first anniversary of the landing, engineers at NASA's Goddard Space Flight Center are using SAM to \"sing\" Happy Birthday to Curiosity"
+ },
+ {
+  "id": "sing2",
+  "claim": "Curiosity sang Happy Birthday to itself",
+  "url": "https://www.theatlantic.com/science/archive/2017/08/why-the-curiosity-rover-stopped-singing-happy-birthday-to-itself/536487/",
+  "quote": "Curiosity sang \"Happy Birthday\" to itself"
+ },
+ {
+  "id": "trip",
+  "claim": "The trip between Mars and Earth takes roughly nine months",
+  "url": "https://www.space.com/24701-how-long-does-it-take-to-get-to-mars.html",
+  "quote": "would get you to the planet in roughly nine months"
+ }
+]

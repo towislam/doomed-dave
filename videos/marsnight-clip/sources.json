@@ -1,0 +1,32 @@
+[
+ {
+  "id": "day",
+  "claim": "Mars turns once every 24.6 hours, so a night near the equator is about 12 hours",
+  "url": "https://science.nasa.gov/mars/facts/",
+  "quote": "it completes one rotation every 24.6 hours"
+ },
+ {
+  "id": "co2",
+  "claim": "Mars air is about 95% carbon dioxide",
+  "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Mars",
+  "quote": "It is primarily composed of carbon dioxide (95%)"
+ },
+ {
+  "id": "moxie1",
+  "claim": "MOXIE made oxygen from the carbon dioxide in Mars air",
+  "url": "https://en.wikipedia.org/wiki/Mars_Oxygen_ISRU_Experiment",
+  "quote": "MOXIE produced oxygen from carbon dioxide in the Martian atmosphere"
+ },
+ {
+  "id": "moxie2",
+  "claim": "MOXIE is about the size of a microwave oven",
+  "url": "https://www.jpl.nasa.gov/news/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+  "quote": "a microwave-oven-size device"
+ },
+ {
+  "id": "moxie3",
+  "claim": "The first run made about 10 minutes of oxygen for an astronaut",
+  "url": "https://en.wikipedia.org/wiki/Mars_Oxygen_ISRU_Experiment",
+  "quote": "equivalent to what an astronaut on Mars would need to breathe for roughly 10 minutes"
+ }
+]

@@ -1,0 +1,661 @@
+{
+ "title": "You're Alone on Mars. Then Somebody Knocks.",
+ "format": "long",
+ "topic": "the first night alone on Mars",
+ "accent": "#6FE3FF",
+ "music": {
+  "seed": 452,
+  "bpm": 106,
+  "root": 44,
+  "mood": "sneaky"
+ },
+ "autoCut": 3.3,
+ "tail": 1.4,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "Dave in a round space helmet with a paper hat and a potato",
+  "a blue sunset on Mars",
+  "a small potato-shaped moon",
+  "a rover with a party hat and balloons",
+  "a rocket with a big red button"
+ ],
+ "daveSurvives": true,
+ "loop": {
+  "stakes": "Dave has eight hours of air for a twelve-hour night, and only a potato called Gary for company",
+  "question": "What does the note say that Dave folded into a hat, and who is knocking?",
+  "headFake": "The four dusty figures look like Martians, but they are his own crew, who were only next door for pizza; Dave escapes in the only rocket and leaves them behind",
+  "nextHook": "Every part ends on a new problem: the open door, the knock, the silent radio, the stars going out, the dark, the singing outside"
+ },
+ "clock": [
+  {
+   "line": "h4",
+   "on": "eight",
+   "v": 28800
+  },
+  {
+   "line": "a8",
+   "on": "open",
+   "v": 21600,
+   "hit": true
+  },
+  {
+   "line": "b9",
+   "on": "minutes",
+   "v": 22200,
+   "gain": true
+  },
+  {
+   "line": "c9",
+   "on": "this",
+   "v": 18600,
+   "hit": true
+  },
+  {
+   "line": "d8",
+   "on": "hour",
+   "v": 14400,
+   "hit": true
+  },
+  {
+   "line": "s9",
+   "on": "out",
+   "v": 10800,
+   "hit": true
+  },
+  {
+   "line": "f9",
+   "on": "one",
+   "v": 3600,
+   "hit": true,
+   "rate": 0
+  },
+  {
+   "line": "g5",
+   "on": "bed",
+   "v": 25200,
+   "gain": true
+  },
+  {
+   "line": "g11",
+   "on": "balloons",
+   "v": 300,
+   "hit": true,
+   "rate": 1
+  },
+  {
+   "line": "z1",
+   "on": "one",
+   "v": 60,
+   "hit": true,
+   "label": "",
+   "rate": 0.45
+  },
+  {
+   "line": "z6",
+   "on": "button",
+   "v": 36000,
+   "gain": true,
+   "label": "PHEW!"
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "say": "You've just woken up on *Mars*. The sun is going down. And everybody else has *gone*.",
+   "claims": []
+  },
+  {
+   "id": "h2",
+   "say": "The beds are empty. The suits are missing. There's just you, a *rocket*, and a big red *button*.",
+   "claims": []
+  },
+  {
+   "id": "h3",
+   "say": "All you have to do is survive *one* night. That's about twelve hours in the *dark*.",
+   "claims": [
+    "day"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "h4",
+   "say": "Small problem. We'd guess there's only enough *air* for *eight*.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "h5",
+   "say": "And this is *Dave*. He was allowed to bring one personal *item*. He brought a *potato*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h6",
+   "say": "Its name is *Gary*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "h7",
+   "say": "The crew did leave a *note*. But Dave doesn't read notes. He folds it into a *hat*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "h8",
+   "say": "Remember the *hat*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "a1",
+   "say": "First, Dave goes outside to watch the *sunset*. And it's *blue*.",
+   "claims": [
+    "blue1"
+   ]
+  },
+  {
+   "id": "a2",
+   "say": "That's *real*. The dust in the air here is just the right size to let *blue* light through a bit better. So on the red planet, the sunset is the *wrong* colour.",
+   "claims": [
+    "blue1",
+    "blue2"
+   ]
+  },
+  {
+   "id": "a3",
+   "say": "Gary thinks it's *beautiful*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "a4",
+   "say": "Then it gets *cold*. A summer's day near the equator can reach *twenty* degrees. But at night, it can drop to about minus *seventy-three*.",
+   "claims": [
+    "temp"
+   ]
+  },
+  {
+   "id": "a5",
+   "say": "Even at noon, it's *strange*. NASA says it would feel like spring at your *feet*, and winter at your *head*.",
+   "claims": [
+    "feet"
+   ]
+  },
+  {
+   "id": "a6",
+   "say": "So Dave stands on his *head*. Now his feet are *furious*.",
+   "claims": []
+  },
+  {
+   "id": "a7",
+   "say": "He runs back inside, and gets under every *blanket*. Lovely. But there's a terrible *draught*.",
+   "claims": []
+  },
+  {
+   "id": "a8",
+   "say": "Dave left the *door* open.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "a9",
+   "say": "On Mars, that isn't rude. It's *expensive*. Two hours of air, *gone*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "b1",
+   "say": "So Dave needs more *air*. And there's a whole *planet* of it outside! He goes and catches some in a *jar*.",
+   "claims": []
+  },
+  {
+   "id": "b2",
+   "say": "It's about ninety-five *percent* carbon dioxide. You can't *breathe* that. Dave has caught a jar of *useless*.",
+   "claims": [
+    "co2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But here's something *clever*. NASA really sent a machine to Mars that makes *oxygen* out of that gas. It's about the size of a *microwave*.",
+   "claims": [
+    "moxie1",
+    "moxie2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Its first try made enough for an astronaut to breathe for roughly ten *minutes*.",
+   "claims": [
+    "moxie3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "And by the end of its *mission*, it had made about as much as a small dog breathes in ten *hours*.",
+   "claims": [
+    "moxie4"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Dave is not a small *dog*. He just *eats* like one.",
+   "claims": []
+  },
+  {
+   "id": "b7",
+   "say": "And he's found one! But Dave thinks it really *is* a microwave. So he puts *Gary* in it.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "b8",
+   "say": "Gary comes out *fine*. The machine does *not*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "b9",
+   "say": "But it did make ten minutes of *air* first. Rest in *peace*, little machine.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "b10",
+   "say": "And then, in the dark, on an empty *planet*, somebody knocks on the *door*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "say": "*Knock*. *Knock*. *Knock*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "c2",
+   "say": "Dave looks out. There's *nobody* there. So he opens his mouth, and he *screams*.",
+   "claims": []
+  },
+  {
+   "id": "c3",
+   "say": "That won't *help*. Mars is so quiet that scientists once thought their microphone was *broken*.",
+   "claims": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "c4",
+   "say": "On Earth, a sound might fade after sixty-five *metres*. Here, it fades after about *eight*. And high notes hardly travel at *all*.",
+   "claims": [
+    "eight",
+    "high"
+   ]
+  },
+  {
+   "id": "c5",
+   "say": "Dave has a *very* high scream.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "c6",
+   "say": "So he runs to the *radio*. He calls Earth, and he says one word. *Help*!",
+   "claims": []
+  },
+  {
+   "id": "c7",
+   "say": "But Earth is a long way *off*. A message takes between four and twenty-four *minutes* to get there. And then the answer has to come all the way *back*.",
+   "claims": [
+    "delay"
+   ]
+  },
+  {
+   "id": "c8",
+   "say": "So Dave waits. And *waits*. Forty minutes later, Earth finally *answers*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c9",
+   "say": "It says: who is *this*?",
+   "claims": [],
+   "pause": 0.45
+  },
+  {
+   "id": "d1",
+   "say": "Now Dave is *hungry*. He looks at Gary. Gary looks at *him*.",
+   "claims": []
+  },
+  {
+   "id": "d2",
+   "say": "No. *Never*. But what if Gary had *children*?",
+   "claims": []
+  },
+  {
+   "id": "d3",
+   "say": "So Dave goes out to plant a potato on *Mars*. It's only *dirt*. What could go *wrong*?",
+   "claims": []
+  },
+  {
+   "id": "d4",
+   "say": "The dirt is *toxic*. It has salts in it called *perchlorates*, and there's enough of them to be bad for *people*.",
+   "claims": [
+    "perc"
+   ]
+  },
+  {
+   "id": "d5",
+   "say": "Gary has been in the ground for nine *seconds*. Dave digs him up, and says *sorry*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "d6",
+   "say": "So what about *water*? Mars has *loads* of it. The trouble is, most of it is *ice*.",
+   "claims": [
+    "ice"
+   ]
+  },
+  {
+   "id": "d7",
+   "say": "In 2021, a space rock hit Mars, and blasted a hole about a hundred and fifty metres *wide*. Out came lumps of ice as big as *boulders*.",
+   "claims": [
+    "hole",
+    "lumps"
+   ]
+  },
+  {
+   "id": "d8",
+   "say": "So Dave digs for ice, *too*. He digs for a whole *hour*. And he finds a *rock*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "d9",
+   "say": "He calls it Gary *Two*. Gary is not *happy*.",
+   "claims": [],
+   "pause": 0.35,
+   "joke": true
+  },
+  {
+   "id": "d10",
+   "say": "And then, one by one, the stars start to go *out*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "s1",
+   "say": "It's a *dust storm*. In films, this is the part where everything gets *smashed* to pieces.",
+   "claims": []
+  },
+  {
+   "id": "s2",
+   "say": "So Dave ties himself to the *rocket*. He says goodbye to Gary. He shuts his *eyes*.",
+   "claims": []
+  },
+  {
+   "id": "s3",
+   "say": "And it hits him, like a wet *tissue*.",
+   "claims": [],
+   "pause": 0.45
+  },
+  {
+   "id": "s4",
+   "say": "The strongest storms here reach about sixty *miles* an hour. But the air is only about one *percent* as thick as ours. So there's hardly any *push*.",
+   "claims": [
+    "wind",
+    "dense"
+   ]
+  },
+  {
+   "id": "s5",
+   "say": "Dave fights it *bravely*. Then he fights the *knot*. The knot *wins*.",
+   "claims": []
+  },
+  {
+   "id": "s6",
+   "say": "The real trouble is the *dust*. It's a little bit *electric*, so it sticks to everything, like the foam peanuts in a *parcel*.",
+   "claims": [
+    "static"
+   ]
+  },
+  {
+   "id": "s7",
+   "say": "In 2018, a giant dust storm silenced a rover called *Opportunity*. It was built to last about ninety *days*. It lasted more than *fourteen* years.",
+   "claims": [
+    "oppy1",
+    "oppy2"
+   ]
+  },
+  {
+   "id": "s8",
+   "say": "Dave was built to stay *indoors*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "s9",
+   "say": "And now there's dust on every solar *panel*. The batteries are *empty*. And the lights go *out*.",
+   "claims": []
+  },
+  {
+   "id": "f1",
+   "say": "But then he *sees* it. A light! Coming up over the hills, and moving *fast*. It's the *rescue* ship!",
+   "claims": []
+  },
+  {
+   "id": "f2",
+   "say": "Dave waves. He *jumps*. And gravity here is only about thirty-eight percent of *ours*, so he jumps really, really *well*.",
+   "claims": [
+    "grav"
+   ]
+  },
+  {
+   "id": "f3",
+   "say": "A bit *too* well.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "say": "He waves for two *hours*. The ship just floats past, and doesn't even *slow down*. How *rude*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "f5",
+   "say": "It isn't a ship. It's a *moon*. It's called *Phobos*. It comes up in the *west*, crosses the sky in about four hours, and shows up about *twice* a day.",
+   "claims": [
+    "west",
+    "twice"
+   ]
+  },
+  {
+   "id": "f6",
+   "say": "And NASA calls it *potato*-shaped.",
+   "claims": [
+    "spud"
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "f7",
+   "say": "Dave looks at the *moon*. He looks at *Gary*. And very slowly, he takes off his *hat*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "f8",
+   "say": "There's *writing* on it! But it's much too *dark* to read. So he puts it back *on*.",
+   "claims": []
+  },
+  {
+   "id": "f9",
+   "say": "And he only has *one* hour of air left.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "g1",
+   "say": "That's when the ground starts to *shake*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "g2",
+   "say": "Yes, Mars has *quakes*. The biggest one we've ever recorded there was about magnitude *five*.",
+   "claims": [
+    "quake"
+   ]
+  },
+  {
+   "id": "g3",
+   "say": "The lamps fall. The beds fall. *Dave* falls. And a cupboard door swings *open*.",
+   "claims": []
+  },
+  {
+   "id": "g4",
+   "say": "It's full of *air* tanks. And on the front, in very big letters, it says... *air*.",
+   "claims": []
+  },
+  {
+   "id": "g5",
+   "say": "It was next to his *bed*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "g6",
+   "say": "Dave is *saved*! All he has to do now is sit still, and breathe *slowly*.",
+   "claims": []
+  },
+  {
+   "id": "g7",
+   "say": "But outside, something is *singing*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "g8",
+   "say": "It's a *rover*. And this part is *true*. One year after it landed, a real rover called Curiosity hummed Happy *Birthday*. To *itself*.",
+   "claims": [
+    "sing1",
+    "sing2"
+   ]
+  },
+  {
+   "id": "g9",
+   "say": "All *alone*. On *Mars*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "g10",
+   "say": "Dave can't *bear* it. So he throws it a *party*. With a cake, a hat, and *ninety* balloons.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "g11",
+   "say": "Guess what he used to blow up the *balloons*.",
+   "claims": [],
+   "pause": 0.45
+  },
+  {
+   "id": "z1",
+   "say": "So now it's nearly *morning*. The party is *over*. And Dave has about one minute of air *left*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "z2",
+   "say": "And then, at the edge of the world, there's a little *blue* light. The sun is coming *up*. He's almost *done* it!",
+   "claims": [
+    "blue1"
+   ]
+  },
+  {
+   "id": "z3",
+   "say": "*Knock*. *Knock*. Knock.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "z4",
+   "say": "Dave looks out. There are *four* of them. They're tall. They're covered in red *dust*. And they're *waving*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "z5",
+   "say": "*Martians*!",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "z6",
+   "say": "He grabs Gary. He runs to the *rocket*. And he does what anybody would do with a big red *button*.",
+   "claims": [],
+   "pause": 0.5
+  },
+  {
+   "id": "z7",
+   "say": "The engines roar. The planet gets *smaller*. And in the bright morning *light*, Dave finally reads his *hat*.",
+   "claims": []
+  },
+  {
+   "id": "z8",
+   "say": "It says: gone to the *other* base, for pizza. It's just behind the *hill*. Back in the *morning*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "z9",
+   "say": "And at the bottom: please don't touch the *button*.",
+   "claims": [],
+   "pause": 0.45
+  },
+  {
+   "id": "z10",
+   "say": "So who knocked in the *night*? That was the crew, *too*. They'd brought him a *slice*.",
+   "claims": []
+  },
+  {
+   "id": "z11",
+   "say": "Dave's final time: the whole *night*. He *did* it. He actually beat *Mars*.",
+   "claims": []
+  },
+  {
+   "id": "z12",
+   "say": "Now for the trip *home*. That takes roughly nine *months*. And all he has to eat... is *Gary*.",
+   "claims": [
+    "trip"
+   ]
+  },
+  {
+   "id": "z13",
+   "say": "Gary looks *nervous*.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "z14",
+   "say": "And back on Mars, four people have plenty of *pizza*, and no *rocket*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "z15",
+   "say": "So what would really *help* you up there? Keep the door *shut*. Know where your *air* is. And always, always read the *note*.",
+   "claims": []
+  },
+  {
+   "id": "z16",
+   "say": "So... would *you* beat Dave?",
+   "claims": []
+  }
+ ]
+}

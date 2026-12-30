@@ -1,0 +1,20 @@
+{
+ "id": "marsnight-clip",
+ "pass": true,
+ "checked": "2026-12-30T03:27:59.203Z",
+ "problems": [],
+ "info": {
+  "seconds": 69.9,
+  "mb": 14.4,
+  "longestShot": 2.7,
+  "averageShot": 2.1,
+  "firstSecondMovement": 37.8,
+  "loudness": -14.3,
+  "peak": -2.1,
+  "wordsHeard": 0.98,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.25
+ },
+ "video": "4254d069c80bceebba66fb28",
+ "text": "e2cdbf91d00b19e0"
+}

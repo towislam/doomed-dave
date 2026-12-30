@@ -1,0 +1,119 @@
+{
+ "title": "Dave Put a Potato in a Mars Machine",
+ "format": "clip",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.17,
+ "topic": "the first night alone on Mars",
+ "accent": "#6FE3FF",
+ "music": {
+  "seed": 453,
+  "bpm": 108,
+  "root": 44,
+  "mood": "sneaky"
+ },
+ "autoCut": 3.3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "a potato inside a machine that makes oxygen",
+  "a gravestone for the broken machine"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "h4",
+   "on": "eight",
+   "v": 28800
+  },
+  {
+   "line": "b9",
+   "on": "minutes",
+   "v": 29400,
+   "gain": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "say": "You've just woken up on *Mars*. The sun is going down. And everybody else has *gone*.",
+   "claims": []
+  },
+  {
+   "id": "h3",
+   "say": "All you have to do is survive *one* night. That's about twelve hours in the *dark*.",
+   "claims": [
+    "day"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "h4",
+   "say": "Small problem. We'd guess there's only enough *air* for *eight*.",
+   "claims": [],
+   "estimate": true
+  },
+  {
+   "id": "h5",
+   "say": "And this is *Dave*. He was allowed to bring one personal *item*. He brought a *potato*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h6",
+   "say": "Its name is *Gary*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "b1",
+   "say": "So Dave needs more *air*. And there's a whole *planet* of it outside! He goes and catches some in a *jar*.",
+   "claims": []
+  },
+  {
+   "id": "b2",
+   "say": "It's about ninety-five *percent* carbon dioxide. You can't *breathe* that. Dave has caught a jar of *useless*.",
+   "claims": [
+    "co2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But here's something *clever*. NASA really sent a machine to Mars that makes *oxygen* out of that gas. It's about the size of a *microwave*.",
+   "claims": [
+    "moxie1",
+    "moxie2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Its first try made enough for an astronaut to breathe for roughly ten *minutes*.",
+   "claims": [
+    "moxie3"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "And he's found one! But Dave thinks it really *is* a microwave. So he puts *Gary* in it.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "b8",
+   "say": "Gary comes out *fine*. The machine does *not*.",
+   "claims": [],
+   "pause": 0.3
+  },
+  {
+   "id": "b9",
+   "say": "But it did make ten minutes of *air* first. Rest in *peace*, little machine.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "out",
+   "say": "Dave did last the *night*. But not thanks to that *machine*. The full story is on *YouTube*. Would *you* trust him with your dinner?",
+   "claims": []
+  }
+ ]
+}

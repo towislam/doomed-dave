@@ -1,0 +1,14 @@
+{
+ "script": "04e5b8e61f02a3cc",
+ "pass": true,
+ "checked": "2026-12-30",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "z2: The 'little blue light' at sunrise is backed by the NASA page, but the quoted sentence says 'sunsets'. The same dust physics applies at dawn, and the page covers sunrise and sunset together, so this is acceptable. If you want it airtight, cite a sentence about sunrises.",
+  "z12: The nine-month figure comes from a page about travel to Mars. A trip home is roughly the same, so 'roughly nine months' is fair, but 'a trip like that takes roughly nine months' would match the source more closely.",
+  "s7: The source says Opportunity's planned duration was 90 sols, which is about 92 Earth days. 'About ninety days' is normal rounding. Also, the source says the storm coincided with Opportunity going silent and that dust on its panels was the suspected cause, so 'silenced' is fair but not certain.",
+  "h4 and the YouTube description: The video says the eight hours of air is a guess ('We'd guess'). The description states 'eight hours of air' as the setup without that word. This is acceptable because it is the show's premise, and the video itself flags it as an estimate.",
+  "The ending is complete. Dave beats the night, escapes, and the note is explained. The closing question to viewers is an allowed ending."
+ ]
+}
