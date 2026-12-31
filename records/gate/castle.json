@@ -1,0 +1,20 @@
+{
+ "id": "castle",
+ "pass": true,
+ "checked": "2026-12-31T03:12:58.033Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.7,
+  "mb": 12.8,
+  "longestShot": 2.5,
+  "averageShot": 1.7,
+  "firstSecondMovement": 66.9,
+  "loudness": -14.4,
+  "peak": -1.6,
+  "wordsHeard": 0.924,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.22
+ },
+ "video": "fcc92eb73005d19a57f553da",
+ "text": "a6d74b71b32b3ac6"
+}

@@ -1,0 +1,8 @@
+[
+ { "id": "order", "claim": "In 1215 King John ordered forty of the fattest pigs to be sent to the siege of Rochester Castle", "url": "https://en.wikipedia.org/wiki/Rochester_Castle", "quote": "send to us with all speed by day and night forty of the fattest pigs of the sort least good for eating to bring fire beneath the tower" },
+ { "id": "wolf", "claim": "A chronicle claims the giant trebuchet Warwolf sent a single stone through two castle walls", "url": "https://en.wikipedia.org/wiki/Warwolf", "quote": "sent a single stone through two of the castle's walls" },
+ { "id": "oil", "claim": "Hot oil was much less common than boiling water or hot sand, which were cheap", "url": "https://en.wikipedia.org/wiki/Boiling_oil", "quote": "Hot oil was considerably less common than boiling water or heated sand" },
+ { "id": "loo", "claim": "Besiegers used a latrine shaft to get into Château Gaillard in France in 1203-4", "url": "https://www.worldhistory.org/article/1239/toilets-in-a-medieval-castle/", "quote": "besiegers used just such a latrine shaft in 1203-4 CE to gain entry to Chateau Gaillard" },
+ { "id": "fat", "claim": "The attackers burned pig fat to fire the timber props, and brought down a corner of the keep", "url": "https://www.english-heritage.org.uk/visit/places/rochester-castle/history/", "quote": "to fire the timber props they had used to support the undermined masonry, the attackers brought down the south-east corner of the keep" },
+ { "id": "props", "claim": "The tunnel was dug under the keep and its wooden props were set alight", "url": "https://en.wikipedia.org/wiki/Rochester_Castle", "quote": "The wooden props supporting the tunnel dug beneath the keep were set alight to collapse the mine" }
+]

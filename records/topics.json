@@ -29,7 +29,7 @@
  { "topic": "Swimming on Titan, Saturn's moon", "theme": "space", "format": "short", "id": "titan", "status": "made", "followLine": false, "series": "Dave in Space", "part": 3 },
  { "topic": "The windy planet Neptune", "theme": "space", "format": "short", "status": "open", "note": "must differ clearly from Jupiter" },
  { "topic": "Building a pyramid in ancient Egypt", "theme": "history", "format": "short", "id": "pyramid", "status": "made", "followLine": true, "series": "Dave in History", "part": 2 },
- { "topic": "Defending a medieval castle", "theme": "history", "format": "short", "status": "open", "note": "must differ clearly from the Viking raid" },
+ { "topic": "Defending a medieval castle", "theme": "history", "format": "short", "id": "castle", "status": "made", "followLine": true, "series": "Dave in History", "part": 3 },
  { "topic": "Too close to a hippo", "theme": "nature attacks", "format": "short", "id": "hippo", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 4 },
  { "topic": "Meeting a Komodo dragon", "theme": "nature attacks", "format": "short", "id": "komodo", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 5 },
  { "topic": "Adrift at sea on a raft", "theme": "extreme places", "format": "long", "status": "open", "note": "never joke about real victims" }

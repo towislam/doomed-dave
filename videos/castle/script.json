@@ -1,0 +1,40 @@
+{
+ "title": "Why Did This Army Order Forty Pigs?",
+ "format": "short",
+ "tempo": 1.46,
+ "topic": "defending a medieval castle",
+ "accent": "#FF8FA8",
+ "music": { "seed": 523, "bpm": 118, "root": 41, "mood": "epic" },
+ "screen": ["an army with tents and a king outside a castle", "a herd of pigs", "Dave emptying his bath over the gate", "Dave sitting on a castle toilet", "a tunnel with wooden props and a fire, and the words Rochester, 1215", "the label Dave in History, part 3"],
+ "daveSurvives": false,
+ "loop": {
+  "stakes": "Dave hasn't had bacon in weeks, and the walls may only hold for ten minutes",
+  "question": "Why does an army want forty pigs?",
+  "headFake": "The pigs look like a present and Dave expects breakfast, but they are the fuel that brings his tower down",
+  "nextHook": "The gate is safe, but in the same breath nobody is guarding the toilet"
+ },
+ "clockScale": "log",
+ "clock": [
+  { "line": "why", "on": "ten", "v": 600, "rate": 1 },
+  { "line": "stone", "on": "two", "v": 120, "hit": true, "rate": 1 },
+  { "line": "bath", "on": "bath", "v": 900, "gain": true, "rate": 1 },
+  { "line": "toilet", "on": "toilet", "v": 60, "hit": true, "rate": 1 },
+  { "line": "sit", "on": "sitting", "v": 600, "gain": true, "label": "PHEW!", "rate": 1 },
+  { "line": "fuel", "on": "fuel", "v": 9, "hit": true, "rate": 0.5 },
+  { "line": "end", "on": "under", "v": 0, "hit": true, "label": "UH-OH" }
+ ],
+ "lines": [
+  { "id": "hook", "say": "There's an *army* outside your castle. And it's just ordered *forty* pigs.", "claims": ["order"] },
+  { "id": "want", "say": "Dave hasn't had *bacon* in weeks. He *waves*.", "claims": [] },
+  { "id": "why", "say": "But why does an army want *pigs*? We'd guess the walls will last *ten* minutes.", "claims": [], "estimate": true },
+  { "id": "stone", "say": "Here comes a *stone*! One giant catapult was said to send one through *two* castle walls.", "claims": ["wolf"] },
+  { "id": "bath", "say": "Dave needs boiling *oil*. But hot *water* was far more common. So he pours out his *bath*.", "claims": ["oil"] },
+  { "id": "toilet", "say": "The gate is *safe*! But who's guarding the *toilet*? Attackers once got into a French castle *that* way.", "claims": ["loo"] },
+  { "id": "sit", "say": "Luckily, Dave is *sitting* on it.", "claims": [], "pause": 0.25 },
+  { "id": "pigs", "say": "Then the *pigs* arrive. How *kind*! Dave gets his *fork*.", "claims": [] },
+  { "id": "fuel", "say": "But they're *fuel*! King John's men once dug under a castle, and used pig *fat* to burn the props.", "claims": ["fat", "props"] },
+  { "id": "fall", "say": "One whole *corner* came down.", "claims": ["fat"], "pause": 0.2 },
+  { "id": "end", "say": "At last, Dave can smell *bacon*. It's coming from *under* him.", "claims": [] },
+  { "id": "follow", "say": "Follow Dave. He'll be *down* in a moment.", "claims": [] }
+ ]
+}
