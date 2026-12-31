@@ -25,10 +25,17 @@ export function slots(date) { // agreed times, section 10 of DECISIONS.md. A rec
   const long = { 0: "10:00", 4: "18:00" }[day]; if (long) out.push({ kind: "long", n: 1, app: "youtube", date, when: london(date, long) }, { kind: "clip", n: 1, app: "facebook", date, when: london(date, long) });
   return out.sort((a, b) => a.when - b.when);
 }
+// Owner, 31 Dec 2026: never part 2 before part 1, on any app. A part waits until every earlier waiting part has a slot, and two parts share a day only when the order is right on all apps.
+export function inOrder(id, slot, date, day, order, used, topics = read("records/topics.json", [])) {
+  const about = x => topics.find(t => t.id === x), me = about(id); if (!me?.series) return true;
+  if (order.some(x => { const t = about(x); return !used.has(x) && t?.series === me.series && t.part < me.part && passed(x); })) return false;
+  const all = slots(date), time = (key, app) => all.find(s => s.kind + s.n === key && s.app === app)?.when;
+  return Object.entries(day).every(([key, x]) => { const t = about(x); return t?.series !== me.series || APPS.short.every(app => (time(key, app) < time(slot, app)) === (t.part < me.part)); });
+}
 export function passed(id) { const g = read(`records/gate/${id}.json`), f = at(`output/${id}.mp4`); return !!g?.pass && existsSync(f) && g.video === fileHash(f) && g.text === scriptHash(id); }
 export function assign(date) { // gives each slot of the day a video once, and remembers it
-  const plan = read("records/plan.json", {}), used = new Set(Object.values(plan).flatMap(d => Object.values(d))), day = plan[date] ??= {}, order = read("records/ready.json", []), free = kind => order.find(id => !used.has(id) && loadScript(id).format === kind && passed(id));
-  for (const s of cutsLast(slots(date))) { const k = s.kind + s.n; if (day[k]) continue; const id = s.kind === "clip" ? order.find(x => loadScript(x).from === day.long1 && day.long1 && !used.has(x) && passed(x)) : s.kind === "cut" ? nextCut(date, day, plan, order, used, l => posts()[l]?.youtube?.state === "public") : free(s.kind); if (id) { day[k] = id; used.add(id); } } return { plan, day };
+  const plan = read("records/plan.json", {}), used = new Set(Object.values(plan).flatMap(d => Object.values(d))), day = plan[date] ??= {}, order = read("records/ready.json", []), free = (kind, k) => order.find(id => !used.has(id) && loadScript(id).format === kind && passed(id) && inOrder(id, k, date, day, order, used));
+  for (const s of cutsLast(slots(date))) { const k = s.kind + s.n; if (day[k]) continue; const id = s.kind === "clip" ? order.find(x => loadScript(x).from === day.long1 && day.long1 && !used.has(x) && passed(x)) : s.kind === "cut" ? nextCut(date, day, plan, order, used, l => posts()[l]?.youtube?.state === "public") : free(s.kind, k); if (id) { day[k] = id; used.add(id); } } return { plan, day };
 }
 export function content(id, app) {
   const p = readJson(`videos/${id}/post.json`), s = loadScript(id); let text = app === "youtube" ? youtubeText(id) : fullCaption(id, app);
@@ -87,4 +94,4 @@ if (process.argv[1]?.endsWith("publish.mjs")) { const [cmd, x] = process.argv.sl
   else if (cmd === "tick") await tick({ live });
   else if (cmd === "dry") { console.log(`Quality pass valid: ${passed(x)}`); for (const app of APPS[loadScript(x).format]) { const v = content(x, app); console.log(`\n=== ${app} (dry run, nothing sent)`); console.log(JSON.stringify(describe(app, v, new Date(Date.now() + 36e5)), null, 1)); } }
   else console.log("Use: plan [days] | tick [--live] | dry <id>"); }
-function previewDay(date, used, day, future) { const order = read("records/ready.json", []), done = new Set([...Object.values(read("records/plan.json", {})).flatMap(d => Object.values(d)), ...used]); for (const s of cutsLast(slots(date))) { const k = s.kind + s.n; if (day[k]) continue; const id = s.kind === "cut" ? nextCut(date, day, future, order, done, () => true) : order.find(x => !done.has(x) && loadScript(x).format === s.kind && passed(x) && (s.kind !== "clip" || loadScript(x).from === day.long1)); if (id) { day[k] = id; done.add(id); used.add(id); } } return day; }
+function previewDay(date, used, day, future) { const order = read("records/ready.json", []), done = new Set([...Object.values(read("records/plan.json", {})).flatMap(d => Object.values(d)), ...used]); for (const s of cutsLast(slots(date))) { const k = s.kind + s.n; if (day[k]) continue; const id = s.kind === "cut" ? nextCut(date, day, future, order, done, () => true) : order.find(x => !done.has(x) && loadScript(x).format === s.kind && passed(x) && inOrder(x, k, date, day, order, done) && (s.kind !== "clip" || loadScript(x).from === day.long1)); if (id) { day[k] = id; done.add(id); used.add(id); } } return day; }
