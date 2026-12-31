@@ -1,0 +1,20 @@
+{
+ "id": "romanloo",
+ "pass": true,
+ "checked": "2026-12-31T03:17:29.866Z",
+ "problems": [],
+ "info": {
+  "seconds": 43.1,
+  "mb": 14.2,
+  "longestShot": 2.5,
+  "averageShot": 1.7,
+  "firstSecondMovement": 81,
+  "loudness": -14.2,
+  "peak": -2.1,
+  "wordsHeard": 0.986,
+  "captionOffset": 0.08,
+  "captionOffset95": 0.2
+ },
+ "video": "0fdafa04f037d2a2679d9072",
+ "text": "b498bc17592b7526"
+}
