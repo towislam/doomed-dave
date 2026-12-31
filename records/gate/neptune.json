@@ -1,0 +1,20 @@
+{
+ "id": "neptune",
+ "pass": true,
+ "checked": "2026-12-31T03:18:13.519Z",
+ "problems": [],
+ "info": {
+  "seconds": 43.5,
+  "mb": 14.2,
+  "longestShot": 2.6,
+  "averageShot": 1.6,
+  "firstSecondMovement": 69.6,
+  "loudness": -14.9,
+  "peak": -2.2,
+  "wordsHeard": 0.964,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.22
+ },
+ "video": "48d4c948786ee1331cf48b77",
+ "text": "cdd0c375ce08dd26"
+}

@@ -1,0 +1,14 @@
+{
+ "script": "cdd0c375ce08dd26",
+ "pass": true,
+ "checked": "2026-12-31",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "cold: \"about minus two hundred degrees\" matches the evidence (-201 °C where the pressure equals Earth's at 1 bar; cloud tops are colder, about -218 °C). The line does not say Celsius, which is fine for a cartoon. \"About minus two hundred degrees Celsius\" would be tighter.",
+  "return: \"about three days\" fits the evidence (about 74 to 78 hours, a little over three days). It is marked as an estimate and begins \"At that speed\", which covers the assumption that the cake keeps a constant top speed all the way round. Neptune's fastest winds are not found all the way round the planet, but the line is hedged enough.",
+  "gems: \"it may be raining diamonds\" is properly hedged, and \"far below\" matches the evidence (about 7,000 km deep).",
+  "Facebook caption: \"Nobody came to Dave's party\" is not shown in the video. It reads as a cartoon joke, not a promise, so it is not a failure, but the video never shows a party with no guests.",
+  "Ending: \"Follow Dave. His next birthday here is in a hundred and sixty-five years.\" is a complete sentence and an allowed follow-joke ending. The 165-year figure matches NASA's evidence. The story is complete (cake caught, Dave frozen, cake returns), and \"part 4\" is only a label."
+ ]
+}
