@@ -1,0 +1,10 @@
+[
+ { "id": "squid", "claim": "Sperm whales eat giant squid and sometimes swallow them whole", "url": "https://www.nationalgeographic.com/animals/article/most-whales-cant-really-swallow-a-human-heres-why", "quote": "larger prey such as giant squid, which they sometimes swallow whole" },
+ { "id": "throat", "claim": "Sperm whales are the only whales with a throat big enough to swallow a human", "url": "https://www.nationalgeographic.com/animals/article/most-whales-cant-really-swallow-a-human-heres-why", "quote": "sperm whales are the only species with throats large enough to technically swallow a human" },
+ { "id": "crush", "claim": "The first stomach chamber has no gastric juices and crushes the food, since whales cannot chew", "url": "https://en.wikipedia.org/wiki/Sperm_whale", "quote": "has very thick muscular walls to crush the food (since whales cannot chew)" },
+ { "id": "vomit", "claim": "Indigestible parts such as squid beaks are vomited out in most cases", "url": "https://www.nhm.ac.uk/discover/what-is-ambergris.html", "quote": "In most cases the indigestible elements of their prey, such as the beaks and pens, are vomited out before digestion" },
+ { "id": "gut", "claim": "The intestine of a 17 metre sperm whale is estimated at about 152 metres", "url": "https://en.wikipedia.org/wiki/Sperm_whale", "quote": "has an intestine approximately 152 metres (500 ft) long" },
+ { "id": "passed", "claim": "Ambergris forms in the gut, smells of faeces when fresh and is passed like faecal matter", "url": "https://en.wikipedia.org/wiki/Ambergris", "quote": "Ambergris is passed like faecal matter" },
+ { "id": "value", "claim": "A 127 kg piece found in 2021 was valued at 1.5 million US dollars", "url": "https://en.wikipedia.org/wiki/Ambergris", "quote": "valued at US$1.5 million" },
+ { "id": "dive", "claim": "Typical sperm whale dives are around 400 metres deep", "url": "https://en.wikipedia.org/wiki/Sperm_whale", "quote": "More typical dives are around 400 metres" }
+]

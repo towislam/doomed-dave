@@ -1,0 +1,37 @@
+{
+ "title": "Two Ways Out of a Whale. Pick One.",
+ "format": "short",
+ "tempo": 1.42,
+ "topic": "being swallowed by a sperm whale",
+ "accent": "#FF9AD5",
+ "music": { "seed": 619, "bpm": 110, "root": 38, "mood": "sneaky" },
+ "screen": ["a sperm whale swallowing Dave and a squid", "a signpost with FRONT and BACK inside a pink stomach", "Dave wearing a squid beak", "Dave sliding through a long pink tunnel", "Dave holding a grey lump in the deep dark sea", "the label Dave vs Nature, part 6"],
+ "daveSurvives": false,
+ "loop": {
+  "stakes": "Dave wants to be out before his air runs out, in about ninety seconds",
+  "question": "Which way does he get out: the front or the back?",
+  "headFake": "His beak disguise works and the whale starts to throw up, but Dave slips the other way; then he comes out rich, and hundreds of metres down",
+  "nextHook": "The beaks go up and out, and at the same moment Dave goes down into the gut"
+ },
+ "clock": [
+  { "line": "clock", "on": "ninety", "v": 90, "rate": 1 },
+  { "line": "squeeze", "on": "squeezes", "v": 45, "hit": true, "rate": 1 },
+  { "line": "works", "on": "works", "v": 80, "gain": true, "rate": 1 },
+  { "line": "back", "on": "down", "v": 20, "hit": true, "rate": 0.5 },
+  { "line": "end", "on": "metres", "v": 1, "hit": true, "label": "UH-OH", "rate": 0.4 }
+ ],
+ "lines": [
+  { "id": "hook", "say": "A whale just *swallowed* you. It was aiming for the *squid*.", "claims": ["squid"] },
+  { "id": "want", "say": "Dave wants to get *out*. And there are only *two* exits.", "claims": [], "joke": true },
+  { "id": "clock", "say": "We'd guess he has air for *ninety* seconds. So, which is it? The *front*, or the *back*?", "claims": [], "estimate": true },
+  { "id": "rare", "say": "He's very *unlucky*. Only *one* kind of whale has a throat this big. It's a *sperm* whale.", "claims": ["throat"] },
+  { "id": "squeeze", "say": "And it doesn't *chew*. The first part of its stomach just *squeezes*.", "claims": ["crush"] },
+  { "id": "beaks", "say": "But it can't digest squid *beaks*. So it usually throws *those* up.", "claims": ["vomit"] },
+  { "id": "plan", "say": "So Dave puts on a *beak*.", "claims": [], "pause": 0.35 },
+  { "id": "works", "say": "It *works*! The whale burps. Up go the *beaks*!", "claims": [] },
+  { "id": "back", "say": "And *down* goes Dave. The gut could be about a hundred and fifty metres *long*.", "claims": ["gut"] },
+  { "id": "lump", "say": "It's the *back*, then. He comes out holding a smelly *lump*.", "claims": ["passed"] },
+  { "id": "rich", "say": "It's *ambergris*! One big piece was valued at one and a half *million* dollars.", "claims": ["value"] },
+  { "id": "end", "say": "Dave's *rich*! He's also four hundred *metres* under the sea.", "claims": ["dive"] }
+ ]
+}
