@@ -1,0 +1,36 @@
+{
+ "title": "Your Medieval Dentist Wears a Necklace of Teeth",
+ "format": "short",
+ "tempo": 1.45,
+ "topic": "toothache and a tooth puller in the Middle Ages",
+ "accent": "#FFB52E",
+ "music": { "seed": 713, "bpm": 116, "root": 43, "mood": "silly" },
+ "screen": ["a tooth puller in a plumed hat with a necklace of teeth, on a market stage", "Dave with a bandage round his head, holding a pie", "a lute with no strings", "a cartoon worm inside a tooth", "a bowl of water with wriggling lute strings", "a band with a horn and a drum", "the label Dave in History, part 5"],
+ "daveSurvives": true,
+ "loop": {
+  "stakes": "Dave only wants to finish his pie, and in about sixty seconds his tooth will be on a stranger's necklace",
+  "question": "Why does the lute have no strings?",
+  "headFake": "The smoke cure works and real-looking worms fall out, but they are the missing lute strings; then the tooth is out and Dave is happy, until the pie takes the next one",
+  "nextHook": "The worms are out and the crowd cheers, and in the same moment he bites the pie and it still hurts"
+ },
+ "clock": [
+  { "line": "why", "on": "sixty", "v": 60, "rate": 1 },
+  { "line": "smoke", "on": "poisonous", "v": 30, "hit": true, "rate": 0.5 },
+  { "line": "lute", "on": "aren't", "v": 8, "hit": true, "rate": 0.6 },
+  { "line": "out", "on": "out", "v": 0, "hit": true, "label": "PULLED" }
+ ],
+ "lines": [
+  { "id": "hook", "say": "Your *medieval* dentist is wearing a *necklace*. It's made of *teeth*.", "claims": ["necklace"] },
+  { "id": "want", "say": "Dave only wants to finish his *pie*. But his tooth really *hurts*.", "claims": [] },
+  { "id": "why", "say": "We'd guess it's on that necklace in *sixty* seconds. And why has the *lute* got no strings?", "claims": [], "estimate": true },
+  { "id": "worm", "say": "It's the *Middle Ages*. People blame toothache on a tiny *worm*.", "claims": ["worm"] },
+  { "id": "smoke", "say": "So the tooth puller burns *henbane* seeds, to smoke it out. Henbane is *poisonous*.", "claims": ["smoke", "poison"] },
+  { "id": "works", "say": "But it *works*! Worms drop into the bowl. They even *wriggle*!", "claims": ["wriggle"] },
+  { "id": "pie", "say": "The crowd goes *wild*. Dave bites his pie. *Ow*.", "claims": [], "pause": 0.3 },
+  { "id": "lute", "say": "Those *aren't* worms. An old plant book gave the trick away. They're bits of *lute* string.", "claims": ["lute"] },
+  { "id": "band", "say": "So out come the *pliers*. And the *band* starts to play. That's to drown out your *screams*.", "claims": ["band"] },
+  { "id": "out", "say": "One tug, and it's *out*! Dave feels *wonderful*.", "claims": [], "joke": true },
+  { "id": "bite", "say": "So he goes back to his *pie*. *Crunch*.", "claims": ["grit"], "pause": 0.35 },
+  { "id": "end", "say": "That necklace is going to need more *string*.", "claims": [] }
+ ]
+}

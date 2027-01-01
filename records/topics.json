@@ -35,7 +35,7 @@
  { "topic": "Adrift at sea on a raft", "theme": "extreme places", "format": "long", "status": "open", "note": "never joke about real victims" },
  { "topic": "Using a public toilet in ancient Rome", "theme": "history", "format": "short", "id": "romanloo", "status": "made", "followLine": false, "series": "Dave in History", "part": 4 },
  { "topic": "Swallowed by a sperm whale", "theme": "nature attacks", "format": "short", "id": "whale", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 6 },
- { "topic": "A trip to the dentist in the Middle Ages", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; no gore, no medical advice" },
+ { "topic": "A trip to the dentist in the Middle Ages", "theme": "history", "format": "short", "id": "dentist", "status": "made", "followLine": false, "series": "Dave in History", "part": 5 },
  { "topic": "Camping on the edge of a volcano", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Pompeii; no recent accidents" },
  { "topic": "Swimming with a box jellyfish", "theme": "nature attacks", "format": "short", "status": "open", "note": "no medical advice beyond 'get help'" },
  { "topic": "A day on Pluto", "theme": "space", "format": "short", "status": "open", "note": "must differ clearly from Titan and Neptune" },

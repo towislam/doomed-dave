@@ -1,0 +1,20 @@
+{
+ "id": "dentist",
+ "pass": true,
+ "checked": "2027-01-01T03:12:29.449Z",
+ "problems": [],
+ "info": {
+  "seconds": 44.5,
+  "mb": 14.3,
+  "longestShot": 3,
+  "averageShot": 1.8,
+  "firstSecondMovement": 64,
+  "loudness": -14.3,
+  "peak": -2.2,
+  "wordsHeard": 0.93,
+  "captionOffset": 0.09,
+  "captionOffset95": 0.2
+ },
+ "video": "bf1608b6e34fe44301ea634a",
+ "text": "97ba8b9dd1099d9b"
+}
