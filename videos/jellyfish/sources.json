@@ -1,0 +1,10 @@
+[
+ { "id": "eyes", "claim": "A box jellyfish has 24 eyes", "url": "https://en.wikipedia.org/wiki/Box_jellyfish", "quote": "creating a total of 24 eyes" },
+ { "id": "clear", "claim": "The Australian box jellyfish is almost see-through and very hard to spot in the water", "url": "https://en.wikipedia.org/wiki/Chironex_fleckeri", "quote": "Since it is virtually transparent, the creature is nearly impossible to see in its habitat" },
+ { "id": "long", "claim": "Its tentacles can be up to 3 metres long", "url": "https://en.wikipedia.org/wiki/Chironex_fleckeri", "quote": "has tentacles up to 3 m (10 ft) long" },
+ { "id": "drift", "claim": "Most species of jellyfish float where the current takes them", "url": "https://oceanservice.noaa.gov/facts/box-jellyfish.html", "quote": "whereas most species of jellyfish float wherever the current takes them" },
+ { "id": "fast", "claim": "Box jellyfish can swim at up to about 4 knots, 7.4 km/h", "url": "https://en.wikipedia.org/wiki/Box_jellyfish", "quote": "about 4 knots (7.4 km/h; 4.6 mph)" },
+ { "id": "tights", "claim": "Wearing pantyhose (tights) is a protection against box jellyfish stings", "url": "https://en.wikipedia.org/wiki/Box_jellyfish", "quote": "Wearing pantyhose, full body lycra suits, dive skins, or wetsuits is an effective protection against box jellyfish stings" },
+ { "id": "turtle", "claim": "Green sea turtles and leatherback turtles eat the Australian box jellyfish", "url": "https://en.wikipedia.org/wiki/Chironex_fleckeri", "quote": "Their only known predators are green sea turtles and leatherback turtles" },
+ { "id": "bag", "claim": "A floating plastic bag can look like a jellyfish to a sea turtle", "url": "https://www.worldwildlife.org/stories/what-do-sea-turtles-eat-unfortunately-plastic-bags", "quote": "a floating plastic bag can look like a lot of jellyfish" }
+]

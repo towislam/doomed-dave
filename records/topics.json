@@ -37,7 +37,12 @@
  { "topic": "Swallowed by a sperm whale", "theme": "nature attacks", "format": "short", "id": "whale", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 6 },
  { "topic": "A trip to the dentist in the Middle Ages", "theme": "history", "format": "short", "id": "dentist", "status": "made", "followLine": false, "series": "Dave in History", "part": 5 },
  { "topic": "Camping on the edge of a volcano", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Pompeii; no recent accidents" },
- { "topic": "Swimming with a box jellyfish", "theme": "nature attacks", "format": "short", "status": "open", "note": "no medical advice beyond 'get help'" },
+ { "topic": "Swimming with a box jellyfish", "theme": "nature attacks", "format": "short", "status": "made", "id": "jellyfish", "followLine": true, "series": "Dave vs Nature", "part": 7 },
  { "topic": "A day on Pluto", "theme": "space", "format": "short", "status": "made", "id": "pluto", "followLine": false, "series": "Dave in Space", "part": 5 },
- { "topic": "Building an igloo at the North Pole", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Antarctica" }
+ { "topic": "Building an igloo at the North Pole", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Antarctica" },
+ { "topic": "A day at a Victorian school", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; no jokes about cruelty to real children" },
+ { "topic": "A knight trying to get dressed for battle", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the castle and the gladiator" },
+ { "topic": "Dinner with King Henry VIII", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; no jokes about his wives' deaths" },
+ { "topic": "Chased by an ostrich", "theme": "nature attacks", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the hippo" },
+ { "topic": "A storm on Saturn's rings", "theme": "space", "format": "short", "status": "open", "note": "check demand and sources first; check what the rings are really like; must differ clearly from Titan" }
 ]
