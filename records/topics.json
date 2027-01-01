@@ -38,6 +38,6 @@
  { "topic": "A trip to the dentist in the Middle Ages", "theme": "history", "format": "short", "id": "dentist", "status": "made", "followLine": false, "series": "Dave in History", "part": 5 },
  { "topic": "Camping on the edge of a volcano", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Pompeii; no recent accidents" },
  { "topic": "Swimming with a box jellyfish", "theme": "nature attacks", "format": "short", "status": "open", "note": "no medical advice beyond 'get help'" },
- { "topic": "A day on Pluto", "theme": "space", "format": "short", "status": "open", "note": "must differ clearly from Titan and Neptune" },
+ { "topic": "A day on Pluto", "theme": "space", "format": "short", "status": "made", "id": "pluto", "followLine": false, "series": "Dave in Space", "part": 5 },
  { "topic": "Building an igloo at the North Pole", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Antarctica" }
 ]

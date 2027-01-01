@@ -1,0 +1,36 @@
+{
+ "title": "Pluto Has a Giant Heart. Dave Has Bad News.",
+ "format": "short",
+ "tempo": 1.48,
+ "topic": "delivering a letter to Pluto",
+ "accent": "#FF8FB3",
+ "music": { "seed": 829, "bpm": 110, "root": 45, "mood": "silly" },
+ "screen": ["Dave in a spacesuit helmet and a postman's cap, holding a letter", "an icy brown and white landscape under a black sky", "Pluto with a pale heart shape on it", "the Sun as a tiny bright dot at midday", "Dave floating high after one jump", "a spacecraft leaving Earth", "a crack running through the icy heart", "the label Dave in Space, part 5"],
+ "daveSurvives": false,
+ "loop": {
+  "stakes": "Dave has one urgent letter to deliver, and his suit lasts about ninety seconds",
+  "question": "What is in the letter?",
+  "headFake": "The giant heart makes it look like a love letter, but it says that Pluto is not a planet any more, and the heart cracks",
+  "nextHook": "He finally finds the heart and jumps for joy, and the same jump sends him floating away"
+ },
+ "clock": [
+  { "line": "ask", "on": "ninety", "v": 90, "rate": 1 },
+  { "line": "cold", "on": "minus", "v": 50, "hit": true, "rate": 0.5 },
+  { "line": "jump", "on": "up", "v": 20, "hit": true, "rate": 0.5 },
+  { "line": "crack", "on": "heart", "v": 0, "hit": true, "label": "FROZEN" }
+ ],
+ "lines": [
+  { "id": "hook", "say": "You've just landed on *Pluto*, with a *letter*. And you're *freezing*.", "claims": [] },
+  { "id": "want", "say": "It says *urgent*. So Dave has to deliver it, *fast*.", "claims": [] },
+  { "id": "ask", "say": "We'd guess his suit lasts *ninety* seconds. So what's in the *letter*?", "claims": [], "estimate": true },
+  { "id": "cold", "say": "It's about *minus* two hundred and thirty degrees. His *eyebrows* have frozen.", "claims": ["cold"] },
+  { "id": "noon", "say": "And this is *midday*! The Sun is about *nine hundred* times dimmer here.", "claims": ["noon"] },
+  { "id": "heart", "say": "There's no *letterbox*. But there is a giant *heart*! Part of it is a huge plain of frozen *nitrogen*.", "claims": ["heart", "plain"] },
+  { "id": "love", "say": "So it's a *love* letter! Dave jumps for *joy*.", "claims": [] },
+  { "id": "jump", "say": "And he keeps going *up*. He only weighs about *six* percent of normal here.", "claims": ["gravity"] },
+  { "id": "trip", "say": "A real spacecraft took over *nine* years to reach Pluto. When it took off, Pluto was *still* a planet.", "claims": ["launch", "flyby", "planet"] },
+  { "id": "still", "say": "Hang on. *Still*?", "claims": [], "pause": 0.3 },
+  { "id": "open", "say": "He opens it. *Dear Pluto*. You are *not* a planet any more.", "claims": ["planet"] },
+  { "id": "crack", "say": "*Crack*. Oh, Dave. You've broken its *heart*.", "claims": ["cells"] }
+ ]
+}

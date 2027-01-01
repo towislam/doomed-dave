@@ -1,0 +1,11 @@
+[
+ { "id": "cold", "claim": "Pluto can be as cold as minus 226 to minus 240 degrees Celsius", "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/", "quote": "(-226 to -240 degrees Celsius)" },
+ { "id": "noon", "claim": "At noon on Pluto the Sun is 1/900 as bright as on Earth", "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/", "quote": "at noon, the Sun would be 1/900 the brightness it is here on Earth" },
+ { "id": "heart", "claim": "Pluto has a heart-shaped bright region about 1,590 km across", "url": "https://en.wikipedia.org/wiki/Tombaugh_Regio", "quote": "sometimes nicknamed \"Pluto's heart\" after its shape, is the largest bright surface feature" },
+ { "id": "plain", "claim": "The western half of the heart is a 1,000 km wide plain of nitrogen and other ices", "url": "https://en.wikipedia.org/wiki/Tombaugh_Regio", "quote": "plain of nitrogen and other ices lying within a basin" },
+ { "id": "gravity", "claim": "Gravity on Pluto is about 6 percent of Earth's", "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/", "quote": "Pluto's low gravity (about 6% of Earth's)" },
+ { "id": "launch", "claim": "New Horizons launched on 19 January 2006", "url": "https://science.nasa.gov/mission/new-horizons/", "quote": "19, 2006 / 19:00:00 UT" },
+ { "id": "flyby", "claim": "New Horizons reached Pluto on 14 July 2015, about nine and a half years after launch", "url": "https://science.nasa.gov/mission/new-horizons/", "quote": "flying by the dwarf planet and its moons on July 14, 2015" },
+ { "id": "planet", "claim": "When New Horizons was launched, Pluto was still classified as a planet; it was later reclassified as a dwarf planet", "url": "https://en.wikipedia.org/wiki/New_Horizons", "quote": "When the spacecraft was launched, Pluto was still classified as a planet, later to be reclassified as a dwarf planet" },
+ { "id": "cells", "claim": "The ice plain in the heart really is split into large polygons with troughs between them (background for the joke about the broken heart)", "url": "https://en.wikipedia.org/wiki/Sputnik_Planitia", "quote": "irregular polygons separated by troughs" }
+]
