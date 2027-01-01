@@ -1,0 +1,6 @@
+[
+ { "id": "drift", "claim": "The North Pole is in the middle of the Arctic Ocean, on sea ice that is always moving", "url": "https://en.wikipedia.org/wiki/North_Pole", "quote": "the North Pole is located in the middle of the Arctic Ocean amid waters that are almost permanently covered with constantly shifting sea ice" },
+ { "id": "warm", "claim": "With minus 45 degrees outside, the inside of an igloo may reach between minus 7 and 16 degrees from body heat alone", "url": "https://en.wikipedia.org/wiki/Igloo", "quote": "the temperature may range from -7 to 16 °C (19 to 61 °F) when warmed by body heat alone" },
+ { "id": "smell", "claim": "Polar bears can detect prey up to 32 km away", "url": "https://www.wwf.org.uk/learn/wildlife/polar-bears", "quote": "they can detect their prey up to 32km away" },
+ { "id": "camp", "claim": "The first North Pole ice station, set up in May 1937, had drifted 2,850 km to the eastern coast of Greenland by February 1938", "url": "https://en.wikipedia.org/wiki/North_Pole", "quote": "their station had drifted 2850 km to the eastern coast of Greenland" }
+]

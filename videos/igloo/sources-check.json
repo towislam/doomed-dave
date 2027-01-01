@@ -1,0 +1,10 @@
+{
+ "checked": "2027-01-01",
+ "sources": "228eb8f26fa71078",
+ "results": {
+  "drift": "found",
+  "warm": "found",
+  "smell": "found",
+  "camp": "found"
+ }
+}

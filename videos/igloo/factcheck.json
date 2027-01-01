@@ -1,0 +1,15 @@
+{
+ "script": "27fdfdb3aca01b96",
+ "pass": true,
+ "checked": "2027-01-01",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "igloo: the source gives an inside range of minus 7 to 16 degrees, and the line quotes only the top. 'Can make it sixteen' is allowed by the word 'can', but 'up to sixteen' would be closer to the source.",
+  "float: 'never stops moving' is slightly stronger than the source's 'constantly shifting'. It is normal in speech and does not need a fix.",
+  "camp/end: the 2,850 km drift took nine months and the line says 'more than two thousand kilometres', which is fine. The ending is a complete, self-contained joke.",
+  "Instagram: 'Would you share your igloo for free heating?' is an obvious joke about the bear and is not a safety problem.",
+  "TikTok: 'Twice' matches the two naps in the script.",
+  "Spelling and grammar are correct, with British 'kilometres'."
+ ]
+}

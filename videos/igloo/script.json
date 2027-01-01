@@ -1,0 +1,34 @@
+{
+ "title": "Dave Fell Asleep at the North Pole. Big Mistake.",
+ "format": "short",
+ "tempo": 1.5,
+ "topic": "an igloo drifting away from the North Pole",
+ "accent": "#FFD23F",
+ "music": { "seed": 977, "bpm": 106, "root": 48, "mood": "silly" },
+ "screen": ["Dave in a sleeping bag and bobble hat on the sea ice", "a GPS screen showing he is away from the Pole", "a slice through the ice with deep sea under it", "an igloo with a cosy inside", "a polar bear with a tin of sardines", "a map with a dotted line from the North Pole to Greenland", "the label Dave on Holiday, part 3"],
+ "daveSurvives": true,
+ "loop": {
+  "stakes": "Dave only wants one holiday photo at the North Pole before his fingers freeze, in about three minutes",
+  "question": "The ground is moving: where is Dave going?",
+  "headFake": "The polar bear looks like the end of Dave, but it only wants the sardines and keeps him warm; then he gets his photo, in Greenland",
+  "nextHook": "The igloo is finally warm, and in the same moment a second body moves in"
+ },
+ "clock": [
+  { "line": "ask", "on": "three", "v": 180, "rate": 1 },
+  { "line": "bear", "on": "polar", "v": 15, "hit": true, "rate": 0.6 },
+  { "line": "nap", "on": "warmer", "v": 180, "gain": true, "label": "COSY!", "rate": 1 }
+ ],
+ "lines": [
+  { "id": "hook", "say": "You fell asleep at the *North Pole*. You've woken up *somewhere else*.", "claims": ["drift"] },
+  { "id": "want", "say": "Dave only wants one *photo* at the Pole. So he runs *back*.", "claims": [] },
+  { "id": "again", "say": "He has a tiny *nap*. And it's happened *again*!", "claims": ["drift"] },
+  { "id": "ask", "say": "We'd guess his fingers have *three* minutes. So where is he *going*?", "claims": [], "estimate": true },
+  { "id": "float", "say": "There's no *land* under him. Just sea ice, *floating* on the ocean. And it never stops *moving*.", "claims": ["drift"] },
+  { "id": "igloo", "say": "So he builds an *igloo*. Outside, it can be *minus* forty-five. Inside, body heat alone can make it *sixteen*.", "claims": ["warm"] },
+  { "id": "second", "say": "*Lovely*. Then a second body moves *in*.", "claims": [], "joke": true },
+  { "id": "bear", "say": "It's a *polar* bear. They can smell a meal up to *thirty-two* kilometres away. And Dave packed *sardines*.", "claims": ["smell"] },
+  { "id": "nap", "say": "It eats the *sardines*. It lies *down*. Now it's even *warmer*.", "claims": [], "pause": 0.3 },
+  { "id": "camp", "say": "And the ice keeps going. One real ice camp drifted more than *two thousand* kilometres.", "claims": ["camp"] },
+  { "id": "end", "say": "So at last, Dave takes his *photo*. It's a lovely picture of *Greenland*.", "claims": ["camp"] }
+ ]
+}
