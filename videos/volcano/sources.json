@@ -1,0 +1,9 @@
+[
+ { "id": "hair", "claim": "Pele's hair is golden and looks like human hair, and lies in mats on the ground near Hawaii's volcano summit", "url": "https://www.nps.gov/havo/learn/nature/peles-hair.htm", "quote": "what appear to be golden mats of hair lay gathered on the ground" },
+ { "id": "hot", "claim": "Basalt lava, the runny kind, generally erupts at 1,100 to 1,200 degrees Celsius", "url": "https://en.wikipedia.org/wiki/Lava", "quote": "They generally erupt at temperatures of 1,100 to 1,200 °C" },
+ { "id": "taste", "claim": "The US Geological Survey said marshmallows roasted over a vent are not safe and would taste bad if it gives off a lot of sulphur gas", "url": "https://www.sciencealert.com/erm-no-usgs-tweets-roasting-marshmallows-over-a-volcano-is-not-safe", "quote": "If the vent is emitting a lot of SO2 or H2S, they would taste BAD" },
+ { "id": "heavy", "claim": "Carbon dioxide from volcanoes is about 1.5 times heavier than air and flows downhill", "url": "https://en.wikipedia.org/wiki/Mazuku", "quote": "it tends to flow downhill, hugging the ground like a low fog and gathering in enclosed spaces" },
+ { "id": "low", "claim": "Volcanic carbon dioxide collects in low-lying areas", "url": "https://en.wikipedia.org/wiki/Mazuku", "quote": "accumulating in typically low-lying areas" },
+ { "id": "glass", "claim": "Pele's hair is volcanic glass, formed when lava is stretched into thin strands", "url": "https://en.wikipedia.org/wiki/Pele%27s_hair", "quote": "formed from volcanic glass when lava is stretched into thin strands during cooling" },
+ { "id": "sharp", "claim": "It is very sharp and can enter the skin", "url": "https://en.wikipedia.org/wiki/Pele%27s_hair", "quote": "Pele's hair is very brittle and very sharp, and small broken pieces can enter the skin" }
+]

@@ -1,0 +1,15 @@
+{
+ "script": "e0e7ef445024379d",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Line 'lava': the evidence gives 1,100 to 1,200 degrees Celsius for runny basalt lava, so 'over a thousand degrees' is fair. The line says 'can be', which is correctly hedged.",
+  "Line 'vent': the USGS said marshmallows would taste bad only if the vent gives off a lot of SO2 or H2S. 'Could taste horrible' keeps that condition, so it is fine.",
+  "Line 'gas': the evidence is about carbon dioxide. 'Some volcano gas' is correctly limited.",
+  "YouTube description: 'finds out the itchy way' is a little off. The video shows the threads as sharp glass and Dave needing tweezers, and never shows itching. Consider 'the prickly way' or 'the sharp way'.",
+  "TikTok caption: 'Three hairs his whole life' is not shown in the video, and the script implies Dave's head is bare ('his head is cold'). It is a cartoon joke, but check it against the pictures, or change it to 'No hair his whole life'.",
+  "Instagram caption: 'would you have tried it on?' is fine because the safety note follows straight after. Keep that note in place."
+ ]
+}

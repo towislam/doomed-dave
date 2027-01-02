@@ -36,7 +36,7 @@
  { "topic": "Using a public toilet in ancient Rome", "theme": "history", "format": "short", "id": "romanloo", "status": "made", "followLine": false, "series": "Dave in History", "part": 4 },
  { "topic": "Swallowed by a sperm whale", "theme": "nature attacks", "format": "short", "id": "whale", "status": "made", "followLine": false, "series": "Dave vs Nature", "part": 6 },
  { "topic": "A trip to the dentist in the Middle Ages", "theme": "history", "format": "short", "id": "dentist", "status": "made", "followLine": false, "series": "Dave in History", "part": 5 },
- { "topic": "Camping on the edge of a volcano", "theme": "extreme places", "format": "short", "status": "open", "note": "must differ clearly from Pompeii; no recent accidents" },
+ { "topic": "Camping on the edge of a volcano", "theme": "extreme places", "format": "short", "status": "made", "id": "volcano", "followLine": true, "series": "Dave on Holiday", "part": 4, "note": "must differ clearly from Pompeii; no recent accidents" },
  { "topic": "Swimming with a box jellyfish", "theme": "nature attacks", "format": "short", "status": "made", "id": "jellyfish", "followLine": true, "series": "Dave vs Nature", "part": 7 },
  { "topic": "A day on Pluto", "theme": "space", "format": "short", "status": "made", "id": "pluto", "followLine": false, "series": "Dave in Space", "part": 5 },
  { "topic": "Building an igloo at the North Pole", "theme": "extreme places", "format": "short", "status": "made", "id": "igloo", "followLine": false, "series": "Dave on Holiday", "part": 3 },

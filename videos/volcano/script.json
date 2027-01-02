@@ -1,0 +1,35 @@
+{
+ "title": "Who Left All This Hair on the Volcano?",
+ "format": "short",
+ "tempo": 1.47,
+ "topic": "camping next to hot lava",
+ "accent": "#FFA24A",
+ "music": { "seed": 1049, "bpm": 110, "root": 39, "mood": "sneaky" },
+ "screen": ["Dave with a neckerchief and a tent on the edge of a volcano at night", "a heap of golden hair on the rocks", "a marshmallow on a stick over lava", "a tent in a hollow filling up with gas", "Dave wearing the golden hair like a wig", "thin sharp glass threads under a magnifying glass", "a giant pair of tweezers", "the label Dave on Holiday, part 4"],
+ "daveSurvives": true,
+ "loop": {
+  "stakes": "Dave only wants to toast one marshmallow, and has about ninety seconds",
+  "question": "Whose golden hair is lying on the volcano?",
+  "headFake": "Dave gets away from the gas and the hair makes him warm and handsome, so he seems to have won; but the hair is sharp volcanic glass, and it is on his head",
+  "nextHook": "He climbs out of the gas and is safe, and in the same moment his head gets cold, so he picks up the hair"
+ },
+ "clock": [
+  { "line": "ask", "on": "ninety", "v": 90, "rate": 1 },
+  { "line": "gas", "on": "heavier", "v": 12, "hit": true, "rate": 0.8 },
+  { "line": "safe", "on": "safe", "v": 90, "gain": true, "label": "PHEW!", "rate": 1 },
+  { "line": "glass", "on": "glass", "v": 7, "hit": true, "rate": 0.4 }
+ ],
+ "lines": [
+  { "id": "hook", "say": "You're *camping* on a volcano. And somebody has left their *hair* behind.", "claims": ["hair"] },
+  { "id": "want", "say": "Dave only wants to toast one *marshmallow*.", "claims": [] },
+  { "id": "ask", "say": "We'd guess he has *ninety* seconds. So whose *hair* is that?", "claims": [], "estimate": true },
+  { "id": "lava", "say": "This lava can be over a *thousand* degrees. So the marshmallow's *gone*. And the *stick*.", "claims": ["hot"] },
+  { "id": "vent", "say": "He tries a steamy *gas* vent. Scientists say that could taste *horrible*. And please don't *try* it.", "claims": ["taste"] },
+  { "id": "camp", "say": "So he gives up, and camps in a cosy little *hollow*.", "claims": [] },
+  { "id": "gas", "say": "*Bad* idea. Some volcano gas is *heavier* than air. It collects in low places, like a *bath*.", "claims": ["heavy", "low"] },
+  { "id": "safe", "say": "Dave runs back *up*. He's *safe*! But now his head is *cold*.", "claims": [], "joke": true },
+  { "id": "wig", "say": "So he puts on the *hair*. It's golden. It's shiny. He's never looked *better*.", "claims": ["hair"], "pause": 0.35 },
+  { "id": "glass", "say": "It isn't hair. It's *glass*. Lava, stretched into threads. Thin, and very *sharp*.", "claims": ["glass", "sharp"] },
+  { "id": "follow", "say": "Follow Dave. He needs somebody with *tweezers*.", "claims": [] }
+ ]
+}
