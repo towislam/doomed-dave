@@ -1,0 +1,50 @@
+[
+ {
+  "id": "films",
+  "claim": "In many films people who fall into lava sink",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "Upon falling into a pit of lava, they rapidly sink"
+ },
+ {
+  "id": "float",
+  "claim": "A person would float on lava instead of sinking",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "a person would float on top of it rather than becoming submerged"
+ },
+ {
+  "id": "dense",
+  "claim": "Lava is more than three times denser than water and than us",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "lava is more than three times denser than water; because humans are made mostly of water, it's three times denser than us, too"
+ },
+ {
+  "id": "rock",
+  "claim": "Lava is molten rock",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "molten rock"
+ },
+ {
+  "id": "oven",
+  "claim": "Lava is four times hotter than the broiler (grill) in an oven",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "four times hotter than the broiler in an oven"
+ },
+ {
+  "id": "burn",
+  "claim": "You would quickly burst into flames and die",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "you'll quickly burst into flames and burn to death"
+ },
+ {
+  "id": "thick",
+  "claim": "Lava is at least 100,000 times more viscous (thicker) than water, and for both reasons it is next to impossible to sink into it",
+  "url": "https://www.livescience.com/33622-sink-fall-volcano-lava.html",
+  "quote": "it is going to be next to impossible to sink into that liquid"
+ },
+ {
+  "id": "butter",
+  "claim": "Andesite lava at 1,200 degrees is slightly thicker than smooth peanut butter",
+  "url": "https://en.wikipedia.org/wiki/Lava",
+  "quote": "This is slightly greater than the viscosity of smooth peanut butter"
+ }
+]

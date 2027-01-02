@@ -1,0 +1,105 @@
+{
+ "title": "What If You Fell Into Lava?",
+ "format": "short",
+ "tempo": 1.12,
+ "topic": "falling into a pool of lava",
+ "accent": "#FFD23E",
+ "music": {
+  "seed": 2203,
+  "bpm": 96,
+  "root": 41,
+  "mood": "sneaky"
+ },
+ "screen": [
+  "Dave falling towards a big pool of lava",
+  "Dave landing flat on top of the lava",
+  "Dave lying on the lava like a man on an airbed",
+  "a scale with Dave against a much heavier block of lava",
+  "a slice of toast shaped like Dave"
+ ],
+ "daveSurvives": false,
+ "clear": {
+  "idea": "What happens if you fall into lava: you would not sink, you would float on top, and the heat kills you",
+  "answer": "You would float on top of lava, not sink, but then you would burn"
+ },
+ "clock": [
+  {
+   "line": "guess",
+   "on": "three",
+   "v": 3,
+   "rate": 0.7
+  },
+  {
+   "line": "end",
+   "on": "burn",
+   "v": 0,
+   "hit": true,
+   "label": "TOAST"
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "What happens if you fall into *lava*?",
+   "claims": []
+  },
+  {
+   "id": "think",
+   "say": "In many films, people *sink*. So Dave *jumps* in to find out.",
+   "claims": [
+    "films"
+   ]
+  },
+  {
+   "id": "land",
+   "say": "But he doesn't sink. He *lands* on top!",
+   "claims": [
+    "float"
+   ]
+  },
+  {
+   "id": "why",
+   "say": "Lava is melted *rock*. Some of it is as thick as *peanut butter*.",
+   "claims": [
+    "rock",
+    "butter"
+   ]
+  },
+  {
+   "id": "duck",
+   "say": "And it's much *heavier* than you. So you *float* on top.",
+   "claims": [
+    "float",
+    "dense"
+   ]
+  },
+  {
+   "id": "happy",
+   "say": "Dave is very *happy*. He lies back and *relaxes*.",
+   "claims": []
+  },
+  {
+   "id": "burn",
+   "say": "But lava is also very, very *hot*. Much hotter than an *oven*.",
+   "claims": [
+    "oven"
+   ]
+  },
+  {
+   "id": "guess",
+   "say": "We'd guess he has three *seconds* before he's on *fire*.",
+   "claims": [
+    "burn"
+   ],
+   "estimate": true
+  },
+  {
+   "id": "end",
+   "say": "So if you fall into lava, you'll *float*. And then you'll *burn*.",
+   "claims": [
+    "float",
+    "burn"
+   ]
+  }
+ ]
+}

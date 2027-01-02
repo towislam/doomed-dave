@@ -6,6 +6,7 @@ import { ROOT, SIZE, readJson, loadScript, spoken } from "./timeline.mjs";
 import { listen } from "./listen.mjs";
 export const sha = s => createHash("sha256").update(s).digest("hex").slice(0, 16);
 export const scriptHash = id => { const s = readJson(`videos/${id}/script.json`); return sha(JSON.stringify([s.title, s.lines]) + readFileSync(ROOT + `videos/${id}/sources.json`, "utf8") + readFileSync(ROOT + `videos/${id}/post.json`, "utf8")); };
+export const wordsHash = s => sha(JSON.stringify([s.clear ?? null, s.lines.map(l => l.say)]));
 export const fileHash = f => createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 24);
 const LIMIT = { short: [25, 46], clip: [20, 88], long: [470, 640], cut: [20, 60] };
 const NUM = /\d|\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fourteen|fifteen|eighteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|percent|half|twice|double)\b/i;
@@ -24,6 +25,16 @@ function align(A, B) { // longest matching sequence, returns pairs
 const HANGING = /\b(because|and|but|or|so|if|when|while|until|unless|although|before|after|than|the|a|an|to|of|with|for|from|by|his|her|its|their|your|my)[.!?]+$/i;
 export const ending = say => { const t = spoken(say).trim(), bad = []; if (!/[^.\s][.!?]$/.test(t)) bad.push("the last line is not a finished sentence"); else if (HANGING.test(t)) bad.push("the last sentence stops on a joining word"); return bad; };
 export function endSound(A, B, words, dur) { const bad = [], last = A.at(-1).w; if (!B.slice(-4).some(x => x.w === last || x.w.startsWith(last) || last.startsWith(x.w) && x.w.length > 2)) bad.push(`the last word "${last}" is not heard at the end`); if (dur - words.at(-1).b < .5) bad.push("the video stops too soon after the last word"); return bad; }
+// Clear Shorts (owner, 2 Jan 2027: viewers did not understand the videos). One question, one answer, calm speech, and a stranger who can retell it.
+export const CLEAR = { words: [65, 110], perMinute: 165, clock: 3, easy: 7, confusing: 4, places: 5 };
+export function checkClear(id) {
+  const s = loadScript(id), bad = [], say = s.lines.map(l => spoken(l.say).replace(/\[[^\]]*\]/g, " ")).join(" ").split(/\s+/).filter(Boolean).length; if (s.format !== "short") return bad;
+  if (!s.clear?.idea || !s.clear?.answer) return ["no clear.idea and clear.answer: write the one thing the viewer should understand"];
+  if (say < CLEAR.words[0] || say > CLEAR.words[1]) bad.push(`${say} words: a clear Short has ${CLEAR.words.join(" to ")}`); if ((s.tempo ?? 9) > 1.2) bad.push("the voice is sped up too much (tempo at most 1.2)");
+  if ((s.clock ?? []).length > CLEAR.clock || s.clock?.some(k => k.gain)) bad.push("the clock only counts down, with at most 3 changes");
+  const f = `videos/${id}/stranger.json`; if (!existsSync(ROOT + f)) bad.push("no stranger test"); else { const t = readJson(f); if (t.words !== wordsHash(s)) bad.push("words changed after the stranger test"); else if (t.pass !== true) bad.push("stranger test failed: " + t.problems.join("; ")); }
+  return bad;
+}
 export function checkText(id) {
   const bad = [], s = loadScript(id), src = existsSync(ROOT + `videos/${id}/sources.json`) ? readJson(`videos/${id}/sources.json`) : [], ids = new Set(src.map(x => x.id));
   for (const l of s.lines) { for (const c of l.claims ?? []) if (!ids.has(c)) bad.push(`claim without a source: ${c} (${l.id})`); if (NUM.test(spoken(l.say)) && !l.claims?.length && !l.estimate && !l.joke) bad.push(`number without a source or estimate mark: "${spoken(l.say)}"`); if (BANNED.test(l.say)) bad.push("banned words: " + l.id); if (l.estimate && !/\b(guess|estimate|about|call it|give|maybe|probably|roughly)\b/i.test(l.say)) bad.push(`estimate not said as an estimate: ${l.id}`); }
@@ -31,6 +42,7 @@ export function checkText(id) {
   const fc = `videos/${id}/factcheck.json`; if (!existsSync(ROOT + fc)) bad.push("no separate fact check"); else { const c = readJson(fc); if (c.script !== scriptHash(id)) bad.push("text changed after the fact check"); if (c.pass !== true) bad.push("fact check failed: " + (c.problems ?? []).map(p => p.problem ?? p).join("; ")); }
   if (!/\b(you|your|you're)\b/i.test(s.lines[0].say)) bad.push('first line does not say "you"'); if (toks(s.lines[0].say).length > 22) bad.push("first line is too long");
   bad.push(...ending(s.lines.at(-1).say)); if (s.lines.length < 6) bad.push("script too short"); if (!s.clock?.length) bad.push("no survival clock"); if (!/dave/i.test(s.lines.map(l => l.say).join(" "))) bad.push("Dave is missing");
+  bad.push(...checkClear(id));
   // too close to an earlier video?
   const mine = toks(s.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), g = grams(mine, 4);
   for (const o of readdirSync(ROOT + "videos")) { if (o === id || o === s.from || !existsSync(ROOT + `videos/${o}/script.json`)) continue; const q = loadScript(o); if (q.from === id || (s.from && q.from === s.from && q.title !== s.title)) continue; const k = overlap(g, grams(toks(q.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), 4)); if (k > .12) bad.push(`script too close to "${o}" (${Math.round(k * 100)}%)`); if (overlap(new Set(toks(s.topic)), new Set(toks(q.topic))) > .7) bad.push(`same topic as "${o}"`); if (q.title === s.title) bad.push(`same title as "${o}"`); if (q.accent === s.accent && q.music?.seed === s.music?.seed) bad.push(`same look and music as "${o}"`); }
@@ -60,8 +72,9 @@ export function checkPicture(id, file) {
   const pr = JSON.parse(execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", file])), v = pr.streams.find(x => x.codec_type === "video"), a = pr.streams.find(x => x.codec_type === "audio"), dur = +pr.format.duration; info.seconds = +dur.toFixed(1); info.mb = +(statSync(file).size / 1e6).toFixed(1);
   if (!v || v.width !== W || v.height !== H) bad.push(`wrong size ${v?.width}x${v?.height}`); if (v?.codec_name !== "h264" || v?.pix_fmt !== "yuv420p") bad.push("wrong video type"); if (v?.r_frame_rate !== "30/1") bad.push("wrong frame rate"); if (a?.codec_name !== "aac") bad.push("no usable sound"); if (Math.abs(+v.duration - +a.duration) > .15) bad.push("sound and picture lengths differ");
   if (dur < LIMIT[s.format][0] || dur > LIMIT[s.format][1]) bad.push(`length ${dur.toFixed(1)}s is outside ${LIMIT[s.format].join("-")}s`);
-  const L = tl.shots.map(x => x.b - x.a); info.longestShot = +Math.max(...L).toFixed(1); info.averageShot = +(L.reduce((x, y) => x + y) / L.length).toFixed(1); if (info.longestShot > 5.2) bad.push(`one picture stays ${info.longestShot}s`); if (info.averageShot > 3.2) bad.push(`pictures change too slowly (${info.averageShot}s)`);
-  if (tl.words[0].a > .5) bad.push("voice starts late"); if (new Set(tl.shots.map(x => x.set)).size < 3) bad.push("too few different scenes");
+  const L = tl.shots.map(x => x.b - x.a); info.longestShot = +Math.max(...L).toFixed(1); info.averageShot = +(L.reduce((x, y) => x + y) / L.length).toFixed(1); if (info.longestShot > 5.2) bad.push(`one picture stays ${info.longestShot}s`); if (s.clear) { info.wordsPerMinute = Math.round(tl.words.length / tl.end * 60); if (info.wordsPerMinute > CLEAR.perMinute) bad.push(`Callum talks too fast (${info.wordsPerMinute} words a minute, at most ${CLEAR.perMinute})`); if (new Set(tl.shots.map(x => x.set)).size > CLEAR.places) bad.push("too many different places"); }
+  if (info.averageShot > (s.clear ? 4 : 3.2)) bad.push(`pictures change too slowly (${info.averageShot}s)`);
+  if (tl.words[0].a > .5) bad.push("voice starts late"); if (new Set(tl.shots.map(x => x.set)).size < (s.clear ? 2 : 3)) bad.push("too few different scenes");
   // look at 5 small frames a second: blank, black strips, frozen
   const w = W > H ? 192 : 108, h = Math.round(w * H / W), n = w * h * 3, raw = execFileSync("ffmpeg", ["-v", "error", "-i", file, "-vf", `fps=5,scale=${w}:${h}`, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], { maxBuffer: 1 << 30 }), N = Math.floor(raw.length / n); let still = 0, worst = 0, first = 0;
   for (let f = 0; f < N; f++) { const o = f * n; let sum = 0, sq = 0, diff = 0; for (let i = 0; i < n; i += 3) { const y = raw[o + i] * .3 + raw[o + i + 1] * .59 + raw[o + i + 2] * .11; sum += y; sq += y * y; if (f) diff += Math.abs(raw[o + i + 1] - raw[o - n + i + 1]); } const px = n / 3, sd = Math.sqrt(Math.max(0, sq / px - (sum / px) ** 2)); if (sd < 9) bad.push(`blank picture at ${(f / 5).toFixed(1)}s`);

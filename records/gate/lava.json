@@ -1,0 +1,21 @@
+{
+ "id": "lava",
+ "pass": true,
+ "checked": "2027-01-02T15:43:39.762Z",
+ "problems": [],
+ "info": {
+  "seconds": 36.8,
+  "mb": 9.3,
+  "longestShot": 3.3,
+  "averageShot": 2.2,
+  "wordsPerMinute": 153,
+  "firstSecondMovement": 47,
+  "loudness": -15,
+  "peak": -2.4,
+  "wordsHeard": 1,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.26
+ },
+ "video": "643ea518865ca66f0dcfb289",
+ "text": "955dcc9fd9ea5583"
+}

@@ -1,15 +1,16 @@
 // Makes and checks videos from finished scripts: node src/make.mjs <id> [<id>...] [--budget credits-per-video]
-// Order: open sources -> separate fact check -> voice and pictures -> quality gate. Steps that are still valid are skipped.
+// Order: stranger test (Shorts) -> open sources -> separate fact check -> voice and pictures -> quality gate. Steps that are still valid are skipped.
 import { existsSync, readFileSync } from "node:fs";
 import { read, save, isLive } from "./state.mjs";
 import { alert } from "./alert.mjs";
 import { ROOT, readJson, loadScript, voiceCost } from "./timeline.mjs";
 import { verify } from "./sources.mjs";
-import { factcheck } from "./brain.mjs";
-import { gate, scriptHash, sha } from "./gate.mjs";
+import { factcheck, stranger } from "./brain.mjs";
+import { gate, scriptHash, wordsHash, sha } from "./gate.mjs";
 import { render } from "./render.mjs";
 import { thumbnail } from "./thumbnail.mjs";
 export async function make(id, { budget = 400, log = console.log } = {}) {
+  const s0 = loadScript(id); if (s0.format === "short") { const sf = `videos/${id}/stranger.json`; if (!s0.clear) return { id, pass: false, step: "stranger", problems: ["script.json has no clear.idea and clear.answer"] }; let t = existsSync(ROOT + sf) ? readJson(sf) : null; if (t?.words !== wordsHash(s0)) t = stranger(id); if (!t.pass) { log(`${id}: stranger test FAIL`); for (const p of t.problems) log("  - " + p); return { id, pass: false, step: "stranger", problems: t.problems }; } }
   const src = readJson(`videos/${id}/sources.json`), sc = `videos/${id}/sources-check.json`, fc = `videos/${id}/factcheck.json`, old = existsSync(ROOT + sc) ? readJson(sc) : null;
   if (!old || old.sources !== sha(JSON.stringify(src)) || Object.values(old.results).some(v => v !== "found")) { const bad = Object.entries(await verify(id)).filter(([, v]) => v !== "found"); if (bad.length) { log(`${id}: sources FAIL ${JSON.stringify(bad)}`); return { id, pass: false, step: "sources", problems: bad }; } }
   let f = existsSync(ROOT + fc) ? readJson(fc) : null; if (f?.script !== scriptHash(id)) f = await factcheck(id);

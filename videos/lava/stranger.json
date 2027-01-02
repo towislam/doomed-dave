@@ -1,0 +1,28 @@
+{
+ "words": "15b669efda798b8e",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Dave jumps into lava and floats on top, but then it says he would burn.",
+ "learned": "Lava is heavy, so you float on it, but it is so hot you burn.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Lava is melted rock. Some of it is as thick as peanut butter.",
+   "why": "Peanut butter comparison is odd; 'thick' idea comes suddenly"
+  },
+  {
+   "line": "And it's much heavier than you. So you float on top.",
+   "why": "Heavier means float? Sounds backwards at first"
+  },
+  {
+   "line": "We'd guess he has three seconds before he's on fire.",
+   "why": "'We'd guess' - who is 'we'? Hard word 'guess' idea"
+  }
+ ],
+ "easy": 7,
+ "same": {
+  "same": true,
+  "why": "Float on top, then burn from the heat. The dense-lava reason is correct."
+ }
+}

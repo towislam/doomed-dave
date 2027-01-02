@@ -1,0 +1,14 @@
+{
+ "script": "955dcc9fd9ea5583",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Line 'duck': 'much heavier than you' is loose. The source says lava is about three times denser. Consider 'And it's much denser than you. So you float on top.' or 'Lava is about three times denser than you.' The scale picture with Dave against a block of lava works with either wording.",
+  "Line 'butter': the 'as thick as peanut butter' comparison is supported by both the Live Science page and the Wikipedia page. 'Some of it' is the right level of caution, because lava thickness varies by type.",
+  "Line 'guess': the source only says you would 'quickly' burst into flames. The three-second figure is clearly labelled as a guess ('We'd guess'), so it is acceptable.",
+  "Facebook caption: 'the one pool where you can't drown' is a clear joke and sits fine next to the video's point about floating. The YouTube description carries a sensible safety line about real lava.",
+  "The ending 'you'll float. And then you'll burn.' is a complete sentence and a complete conclusion, so the video does not feel cut off."
+ ]
+}

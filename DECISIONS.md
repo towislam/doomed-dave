@@ -37,6 +37,12 @@
 - Every claim has a saved source; estimates are called estimates.
 - To win subscribers (owner, 26 Dec 2026): about 1 in 3 new videos ends with one funny line to follow Dave, and new Shorts belong to a series such as "Dave in Space". Finished videos stay as they are. Details in `prompts/make-video.md`.
 
+### Clear Shorts (owner, 2 Jan 2027; replaces the Short structure above)
+- The owner reported that viewers did not understand the videos. Measured: the newest Shorts had about 140 words at about 190 words a minute (the first ones about 110 to 125), several side stories, and a clock that went up and down. A stranger test gave them 3 to 6 out of 10.
+- New Shorts: one question everybody would ask, one answer, in order of time, 65 to 110 words, calm voice, whole phrases in the captions, one main place, a clock only when the story gives a time. Details in `prompts/make-video.md`. First one: `videos/lava`.
+- Before a Short is made, a fresh Claude session hears only the words and must retell them correctly. If it cannot, the Short is not made.
+- Not proven yet that this brings more views. Compare the first 10 with the older ones at the same age.
+
 ## 6. Thumbnails, titles and channel art (agreed 25 Dec 2026)
 - Thumbnail: Dave's panicked face on one side, the danger huge on the other, the survival time in large numbers with the red clock ring. Only a time that really appears in the video.
 - Titles: short, about the viewer, with several styles in rotation.

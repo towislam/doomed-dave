@@ -4,6 +4,7 @@ import { clockAt } from "./timeline.mjs";
 const gap = s => s >= 5400 ? Math.round(s / 3600) + " H" : s >= 100 ? Math.round(s / 60) + " MIN" : Math.max(1, Math.round(s)) + " S";
 export function clockLayout(W, H) { return H > W ? { x: W / 2, y: 252, r: 118 } : { x: 178, y: 172, r: 112 }; }
 export function drawClock(c, tl, T, W, H) {
+  if (tl.script.clear && clockAt(tl, T) == null) return; // clear style: no clock until the story gives a time
   const v = clockAt(tl, T), { x, y, r } = clockLayout(W, H), max = Math.max(...tl.clock.map(k => k.v), 1), frac = f => clamp(tl.script.clockScale === "log" ? Math.log(1 + f) / Math.log(1 + max) : f / max);
   const hit = tl.clock.findLast(k => (k.hit || k.gain) && k.t <= T && T - k.t < 1.3), first = tl.clock[0], intro = first ? clamp((T - first.t) / .3) : 0;
   const q = hit ? T - hit.t : 9, shake = hit?.hit && q < .4 ? Math.sin(q * 70) * 14 * (1 - q / .4) : 0, low = v != null && frac(v) < .2 && v > 0, s = (first && T >= first.t ? .7 + .3 * back(intro) : 1) * (low ? 1 + .035 * Math.sin(T * 12) : 1) * (hit?.gain && q < .5 ? 1 + .18 * Math.sin(q * Math.PI * 2) : 1);
@@ -20,16 +21,25 @@ export function drawClock(c, tl, T, W, H) {
     const lab = hit.label ?? "-" + gap(was - hit.v); if (lab) text(c, lab, H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: RED, max: H > W ? 300 : 280 });
   } else if (hit?.gain) text(c, hit.label ?? "+" + gap(hit.v - (clockAt(tl, hit.t - .001) ?? 0)), H > W ? x + 285 : x + 270, y + 20 - q * 40, 62, { fill: "#5BD65B", max: 300 });
 }
-export function captions(tl) { // groups of up to three short words
-  const out = []; let g = null;
-  for (const w of tl.words) { const len = g ? g.words.reduce((n, x) => n + x.w.length + 1, 0) + w.w.length : 0; if (!g || g.line !== w.line || g.words.length >= 3 || len > (tl.wide ? 22 : 15) || /[.!?,:;]["']?$/.test(g.words.at(-1).w)) out.push(g = { line: w.line, a: w.a, words: [] }); g.words.push(w); g.b = w.b; }
+export function captions(tl) { // groups of up to three short words; clear style: a whole phrase of up to six words on two rows
+  const out = [], most = tl.script?.clear ? 6 : 3, room = tl.script?.clear ? 30 : tl.wide ? 22 : 15; let g = null;
+  for (const w of tl.words) { const len = g ? g.words.reduce((n, x) => n + x.w.length + 1, 0) + w.w.length : 0; if (!g || g.line !== w.line || g.words.length >= most || len > room || /[.!?,:;]["']?$/.test(g.words.at(-1).w)) out.push(g = { line: w.line, a: w.a, words: [] }); g.words.push(w); g.b = w.b; }
+  if (most > 3) for (let i = 1; i < out.length; i++) { const p = out[i - 1], x = out[i]; while (p.line === x.line && x.words.length < 2 && p.words.length > 3 && !/[.!?,:;]["']?$/.test(p.words.at(-1).w)) { x.words.unshift(p.words.pop()); x.a = x.words[0].a; p.b = p.words.at(-1).b; } } // never one lonely word
   out.forEach((x, i) => { const n = out[i + 1]; x.end = n && n.a - x.b < .7 ? n.a : x.b + .35; }); return out;
 }
 export function drawCaption(c, caps, T, W, H, accent) {
   const g = caps.find(x => T >= x.a - .02 && T < x.end); if (!g) return;
-  const tall = H > W, y = tall ? 1440 : 1010, words = g.words.map(w => w.w.toUpperCase().replace(/[“”]/g, "").replace(/[.,;:…]+$/, "").replace(/’/g, "'")); let size = tall ? 112 : 84; const gap = size * .26;
+  const tall = H > W; if (g.words.length > 3 || (tall && g.words.reduce((n, w) => n + w.w.length + 1, 0) > 16)) return twoRows(c, g, T, W, tall, accent);
+  const y = tall ? 1440 : 1010, words = g.words.map(w => w.w.toUpperCase().replace(/[“”]/g, "").replace(/[.,;:…]+$/, "").replace(/’/g, "'")); let size = tall ? 112 : 84; const gap = size * .26;
   let w = words.reduce((n, x) => n + measure(c, x, size), 0) + gap * (words.length - 1); const k = Math.min(1, (tall ? 900 : 1300) / w), pop = .82 + .18 * back(clamp((T - g.a + .02) / .13));
   at(c, W / 2, y, k * pop, 0, () => { let x = -w / 2; g.words.forEach((q, i) => { const ww = measure(c, words[i], size), live = T >= q.a - .02; text(c, words[i], x, 0, size, { align: "left", lw: size * .27, fill: q.strong ? accent : live ? WHITE : "#D9D9DE" }); x += ww + gap; }); });
+}
+const clean = w => w.toUpperCase().replace(/[“”]/g, "").replace(/[.,;:…]+$/, "").replace(/’/g, "'");
+function twoRows(c, g, T, W, tall, accent) { // splits where the two rows are most equal
+  const words = g.words.map(w => clean(w.w)), size = tall ? 104 : 78, gap = size * .26, ww = words.map(w => measure(c, w, size)), wide = (a, b = words.length) => ww.slice(a, b).reduce((n, x) => n + x, 0) + gap * (b - a - 1);
+  let cut = 1; for (let i = 1; i < words.length; i++) if (Math.max(wide(0, i), wide(i)) < Math.max(wide(0, cut), wide(cut))) cut = i;
+  const k = Math.min(1, (tall ? 920 : 1300) / Math.max(wide(0, cut), wide(cut, words.length))), pop = .9 + .1 * back(clamp((T - g.a + .02) / .13));
+  at(c, W / 2, tall ? 1400 : 950, k * pop, 0, () => [[0, cut], [cut, words.length]].forEach(([a, b], r) => { let x = -wide(a, b) / 2; for (let i = a; i < b; i++) { text(c, words[i], x, r * size * 1.14, size, { align: "left", lw: size * .27, fill: g.words[i].strong ? accent : T >= g.words[i].a - .02 ? WHITE : "#D9D9DE" }); x += ww[i] + gap; } }));
 }
 export function bubble(c, str, x, y, t, { size = 58, side = 1, fill = WHITE, W = 1080 } = {}) { // x,y = tip of the tail, near Dave's head
   const rows = str.toUpperCase().split("\n"), w = Math.max(...rows.map(r => measure(c, r, size))) + 70, h = rows.length * size * 1.08 + 46, k = back(clamp(t / .18));

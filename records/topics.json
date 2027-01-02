@@ -44,5 +44,14 @@
  { "topic": "A knight trying to get dressed for battle", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the castle and the gladiator" },
  { "topic": "Dinner with King Henry VIII", "theme": "history", "format": "short", "status": "made", "id": "henry", "followLine": false, "series": "Dave in History", "part": 6, "note": "check demand and sources first; no jokes about his wives' deaths" },
  { "topic": "Chased by an ostrich", "theme": "nature attacks", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the hippo" },
- { "topic": "A storm on Saturn's rings", "theme": "space", "format": "short", "status": "open", "note": "check demand and sources first; check what the rings are really like; must differ clearly from Titan" }
+ { "topic": "A storm on Saturn's rings", "theme": "space", "format": "short", "status": "open", "note": "check demand and sources first; check what the rings are really like; must differ clearly from Titan" },
+ { "topic": "Falling into lava", "theme": "extreme places", "format": "short", "status": "made", "id": "lava" },
+ { "topic": "What happens if you never sleep", "theme": "extreme places", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you fall out of a plane without a parachute", "theme": "extreme places", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if a shark swims up to you", "theme": "nature attacks", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you drink sea water", "theme": "extreme places", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you fall through ice on a lake", "theme": "extreme places", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you take off your helmet on the Moon", "theme": "space", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you dig a hole through the Earth", "theme": "space", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" },
+ { "topic": "What happens if you meet a bear", "theme": "nature attacks", "format": "short", "status": "open", "note": "Clear Short: one question, one answer. Check sources and safety; never a how-to" }
 ]

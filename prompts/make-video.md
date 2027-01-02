@@ -13,16 +13,30 @@ Take the next open topic from `records/topics.json`. If `records/lessons.json` n
 Find 6 to 12 facts for a Short, 25 to 35 for a long video. Prefer museums, space agencies, universities, health services, weather services and research papers. Wikipedia is fine for simple facts. `node src/sources.mjs grab <url> <word|word>` shows the exact sentences. Save each one in `sources.json` as id, claim, url, quote. The quote must be word for word. If good sources disagree, leave the fact out.
 
 ## 3. Script (`script.json`)
-Copy the structure of `videos/tornado` (Short) or `videos/caveman` (long).
-- Short: 700 to 850 characters, 30 to 45 seconds. Danger and "you" in the first line. Clock by second 8. Dave's bad plan by second 15. Two or three steps worse, each with a real fact. A surprise at the end. The last sentence must be complete: never stop halfway to loop back to the start.
+Copy the structure of `videos/lava` (Short) or `videos/caveman` (long).
+- Short: follow "Clear Shorts" below, and copy `videos/lava`.
 - Long: 6,500 to 7,300 characters, 8 to 10 minutes. Five or six problems, each costs clock time. The clock can go up. Each part ends on a new problem. A joke every 20 to 30 seconds. End with Dave's time and "Would you beat Dave?"
 - Short sentences, simple words. Callum stays calm. The joke is Dave's bad plan, never a victim.
 - Every fact lists its source id in `claims`. A guess gets `estimate: true` and says "about", "guess" or "probably". A number that is only a joke gets `joke: true`.
 - Dave survives about 1 time in 5.
 - Do not write a guide to anything dangerous.
 
-### Story loop (owner, 29 Dec 2026)
-Every new story runs through these four steps. They sit on top of the rules above (length, clock, facts, complete last sentence).
+### Clear Shorts (owner, 2 Jan 2027: "people aren't understanding anything from the video")
+This overrules every other rule about Shorts below. It is checked by `src/gate.mjs` and by a stranger test in `src/make.mjs`. What went wrong before: 140 words at about 190 words a minute, four or five side stories in one Short, a new place every 2 seconds, a clock that jumped up and down.
+1. **One question, one answer.** The first line asks a question anybody would ask ("What happens if you fall into lava?"). Everything after it helps to answer that question. The last line answers it in plain words. Save both in `script.json` as `"clear": {"idea": "", "answer": ""}`.
+2. **The topic must be known to everybody** before the video starts: lava, sharks, the Moon, falling, cold, hunger. Not a strange object that first needs explaining.
+3. **In order of time.** What happens first, next, and last. Each line follows from the one before ("so", "but", "because"). No side facts, even good ones: keep them for another video.
+4. **At most 3 facts and at most 2 numbers.** Compare with something from a kitchen or a street ("as thick as peanut butter"), not with units.
+5. **One joke line is enough**, and it must come from what is happening. No wordplay that needs thinking, no hidden mystery, no fake ending, no second wish for Dave (no bacon, no sandwich).
+6. **65 to 110 words, `tempo` at most 1.2** (1.12 is good), under 165 words a minute. Never speed Callum up to fit more in: cut words. Short everyday words a ten-year-old knows; no idioms.
+7. **Pictures show exactly what is being said**, so it can be followed without sound. Dave is big. Stay in one place; one extra plain background for a comparison is fine. At most 5 places, a picture may stay 2 to 4 seconds. If he floats, he is clearly on top.
+8. **The clock** appears only when the story gives a time, and only counts down. At most 3 changes.
+9. Run `node src/brain.mjs stranger <id>` on the words **before** drawing anything or buying voice. Fix the lines it finds confusing and run it again. Never change the test to get through.
+- Leave out the series label in the picture and `series`/`part` for these Shorts: a part number makes new viewers think they missed something. A follow line is allowed about 1 in 3 times, if it is clear.
+- The title is the question itself, in the words people would type.
+
+### Story loop for long videos only (owner, 29 Dec 2026; no longer for Shorts since 2 Jan 2027)
+Every new long story runs through these four steps. They sit on top of the rules above (length, clock, facts, complete last sentence).
 1. **Stakes:** by second 8 we know what Dave wants or could lose, and how little time he has. Make it small, personal and funny ("Dave only came for lunch"), not only "or he dies". Different every video.
 2. **Big question:** one clear question the viewer waits for, set up by about second 12 and never answered before the end. "Does he survive?" alone is not enough. Better: "Why did he bring a banana?"
 3. **Head fake:** let the viewer expect one ending, then give the opposite. It must follow from something already shown, and stay true to the sources.
@@ -50,14 +64,14 @@ Every new story runs through these four steps. They sit on top of the rules abov
 - Leave it out when real people died in the story (Titanic, Black Death, Pompeii) and give it to the next video instead. If Dave survives, do not say he dies "again" in this one.
 - With a follow line, the YouTube description of a Short may also say "Subscribe", once and in a funny way.
 
-### Series (owner, 26 Dec 2026)
+### Series (owner, 26 Dec 2026; only for the Shorts made before 2 Jan 2027)
 - Every new Short belongs to a series, by theme: space = "Dave in Space", history = "Dave in History", extreme places = "Dave on Holiday", nature attacks = "Dave vs Nature". A new theme gets a new name in the same style. For a story with real victims use the name only if it does not sound like a joke about them; if it does, leave the series out.
 - Parts count from 1, new videos only: the videos made before this rule are not renumbered. Save `"series": "Dave in Space", "part": 1` in `records/topics.json`; the next part is the highest saved one plus 1.
 - Show the series name and part as a small label in the first 2 seconds, clear of the clock, captions and Dave's face. Put it once in each app's text too, for example "Dave in Space, part 2". The title stays a strong hook without the part number.
 - Every part must make sense alone. Never end on a cliffhanger and never promise a certain next topic.
 
 ## 4. Pictures (`shots.mjs`)
-A new picture every 2 to 3 seconds. Its own places, danger, colours, music and jokes: draw new things, do not only change a colour. Look at them yourself: `node src/render.mjs <id> --budget 400 --sheet` writes `tmp/sheet-<id>.png`. Check that nothing covers the clock, the captions or Dave's face. A long video also needs `thumb.mjs` and a vertical clip (`format: "clip"`, `from: "<long id>"`, see `videos/caveman-clip`). Lines copied from the long video cost no new voice credits when `voice` is `"long"`.
+A new picture every 2 to 3 seconds in long videos, 2 to 4 in Shorts. Its own places, danger, colours, music and jokes: draw new things, do not only change a colour. Look at them yourself: `node src/render.mjs <id> --budget 400 --sheet` writes `tmp/sheet-<id>.png`. Check that nothing covers the clock, the captions or Dave's face. A long video also needs `thumb.mjs` and a vertical clip (`format: "clip"`, `from: "<long id>"`, see `videos/caveman-clip`). Lines copied from the long video cost no new voice credits when `voice` is `"long"`.
 
 A long video: try 3 clearly different ideas for `thumb.mjs`, look at all three small, keep the best. At most four words, which add to the title instead of repeating it.
 
@@ -74,6 +88,6 @@ After a long video and its clip are ready, make 5 cuts: `"format": "cut"`, `"fro
 - Own title and texts for all four apps. YouTube and Facebook may use `{full video}`; Instagram and TikTok say that the full story is on YouTube.
 
 ## 6. Make and check
-`node src/make.mjs <id> --budget <credits>` opens the sources, asks a separate Claude session for a fact check, makes the video and runs the quality gate. A pass puts the video in the queue. If it fails, fix the real problem and run it again. After 3 failed versions it is skipped by itself: take another topic. Never weaken a check to get a video through.
+`node src/make.mjs <id> --budget <credits>` runs the stranger test for Shorts, opens the sources, asks a separate Claude session for a fact check, makes the video and runs the quality gate. A pass puts the video in the queue. If it fails, fix the real problem and run it again. After 3 failed versions it is skipped by itself: take another topic. Never weaken a check to get a video through.
 
 Render one video at a time. Mark the topic as made, with its `followLine`, `series` and `part`, run `node src/check-staged.mjs`, commit the text files and push. Never publish anything yourself: only `src/publish.mjs` does that.
