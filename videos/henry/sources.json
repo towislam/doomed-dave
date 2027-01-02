@@ -1,0 +1,56 @@
+[
+ {
+  "id": "swan",
+  "claim": "Cooks served swans and peacocks cooked and put back in their own feathers",
+  "url": "https://en.wikipedia.org/wiki/Entremet",
+  "quote": "peacocks or swans that were skinned, cooked, and redressed in their original plumage"
+ },
+ {
+  "id": "rich",
+  "claim": "Rich people in Tudor times ate swan",
+  "url": "https://en.wikipedia.org/wiki/Tudor_food_and_drink",
+  "quote": "the rich people also ate more costly varieties of meat, such as swan"
+ },
+ {
+  "id": "pig",
+  "claim": "A cockentrice is the front of a pig sewn onto the back of a capon, which is a chicken",
+  "url": "https://en.wikipedia.org/wiki/Cockentrice",
+  "quote": "a suckling pig's upper body sewn onto the bottom half of a capon"
+ },
+ {
+  "id": "fork",
+  "claim": "Tudor guests brought their own knife and spoon, and forks were seen as a fancy foreign notion",
+  "url": "https://tudortimes.co.uk/daily-life/tudor-dining/manners-maketh-the-man",
+  "quote": "Everyone brought his own knife and spoon to the meal - forks being considered a fancy, foreign notion"
+ },
+ {
+  "id": "bread",
+  "claim": "Trenchers, used as plates, were originally rounds of usually stale bread",
+  "url": "https://en.wikipedia.org/wiki/Trencher_(tableware)",
+  "quote": "originally a flat round of (usually stale) bread used as a plate"
+ },
+ {
+  "id": "eaten",
+  "claim": "The bread plate could be eaten at the end of the meal",
+  "url": "https://en.wikipedia.org/wiki/Trencher_(tableware)",
+  "quote": "At the end of the meal, the trencher could be eaten with sauce"
+ },
+ {
+  "id": "feathers",
+  "claim": "Tudor cooks put a roasted peacock's feathers back on",
+  "url": "https://www.englandcast.com/2025/07/tudorbanquets/",
+  "quote": "After roasting, the cook painstakingly reconstructed the peacock, reattaching feathers"
+ },
+ {
+  "id": "pigtudor",
+  "claim": "Feast tables in Henry VIII's time often had this dish of a pig sewn to a capon",
+  "url": "https://www.chowhound.com/1998580/henry-viii-medieval-dish-turducken",
+  "quote": "By the time Henry VIII ascended the throne in the early 16th century, feast tables would often include this striking dish of a pig sewn to a capon"
+ },
+ {
+  "id": "pigfront",
+  "claim": "The front of the pig is sewn to the back of the capon",
+  "url": "https://www.chowhound.com/1998580/henry-viii-medieval-dish-turducken",
+  "quote": "the front of the pig to the back of the capon"
+ }
+]

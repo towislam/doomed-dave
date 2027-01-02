@@ -42,7 +42,7 @@
  { "topic": "Building an igloo at the North Pole", "theme": "extreme places", "format": "short", "status": "made", "id": "igloo", "followLine": false, "series": "Dave on Holiday", "part": 3 },
  { "topic": "A day at a Victorian school", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; no jokes about cruelty to real children" },
  { "topic": "A knight trying to get dressed for battle", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the castle and the gladiator" },
- { "topic": "Dinner with King Henry VIII", "theme": "history", "format": "short", "status": "open", "note": "check demand and sources first; no jokes about his wives' deaths" },
+ { "topic": "Dinner with King Henry VIII", "theme": "history", "format": "short", "status": "made", "id": "henry", "followLine": false, "series": "Dave in History", "part": 6, "note": "check demand and sources first; no jokes about his wives' deaths" },
  { "topic": "Chased by an ostrich", "theme": "nature attacks", "format": "short", "status": "open", "note": "check demand and sources first; must differ clearly from the hippo" },
  { "topic": "A storm on Saturn's rings", "theme": "space", "format": "short", "status": "open", "note": "check demand and sources first; check what the rings are really like; must differ clearly from Titan" }
 ]
