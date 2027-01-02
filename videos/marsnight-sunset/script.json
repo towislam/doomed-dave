@@ -1,0 +1,96 @@
+{
+ "title": "Why the Sunset on Mars Is the Wrong Colour",
+ "format": "cut",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.18,
+ "topic": "a blue sunset and freezing nights",
+ "accent": "#8FB8FF",
+ "music": {
+  "seed": 465,
+  "bpm": 102,
+  "root": 46,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "a blue sunset on Mars",
+  "Dave standing on his head",
+  "a base with its door open"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 28800
+  },
+  {
+   "line": "a8",
+   "on": "open",
+   "v": 21600,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You've got one night on *Mars*. So why is the sunset the wrong *colour*?",
+   "claims": [
+    "blue1"
+   ]
+  },
+  {
+   "id": "a1",
+   "say": "First, Dave goes outside to watch the *sunset*. And it's *blue*.",
+   "claims": [
+    "blue1"
+   ]
+  },
+  {
+   "id": "a2",
+   "say": "That's *real*. The dust in the air here is just the right size to let *blue* light through a bit better. So on the red planet, the sunset is the *wrong* colour.",
+   "claims": [
+    "blue1",
+    "blue2"
+   ]
+  },
+  {
+   "id": "a3",
+   "say": "Gary thinks it's *beautiful*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "a4",
+   "say": "Then it gets *cold*. A summer's day near the equator can reach *twenty* degrees. But at night, it can drop to about minus *seventy-three*.",
+   "claims": [
+    "temp"
+   ]
+  },
+  {
+   "id": "a5",
+   "say": "Even at noon, it's *strange*. NASA says it would feel like spring at your *feet*, and winter at your *head*.",
+   "claims": [
+    "feet"
+   ]
+  },
+  {
+   "id": "a6",
+   "say": "So Dave stands on his *head*. Now his feet are *furious*.",
+   "claims": []
+  },
+  {
+   "id": "a7",
+   "say": "He runs back inside, and gets under every *blanket*. Lovely. But there's a terrible *draught*.",
+   "claims": []
+  },
+  {
+   "id": "a8",
+   "say": "Dave left the *door* open.",
+   "claims": [],
+   "pause": 0.4
+  }
+ ]
+}

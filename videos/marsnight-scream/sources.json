@@ -1,0 +1,26 @@
+[
+ {
+  "id": "quiet",
+  "claim": "It was so quiet that scientists thought the microphone was broken",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "we thought the microphone was broken, it was so quiet"
+ },
+ {
+  "id": "eight",
+  "claim": "Sound drops off after about 65 m on Earth but 8 m on Mars",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "sound might drop off after about 213 feet (65 meters); on Mars, it falters at just 26 feet (8 meters)"
+ },
+ {
+  "id": "high",
+  "claim": "High-pitched sounds hardly carry on Mars",
+  "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+  "quote": "higher-pitched tones carry hardly at all"
+ },
+ {
+  "id": "delay",
+  "claim": "A message takes 4 to 24 minutes one way",
+  "url": "https://www.nasa.gov/centers-and-facilities/goddard/space-communications-7-things-you-need-to-know/",
+  "quote": "will have four to 24 minutes of latency"
+ }
+]

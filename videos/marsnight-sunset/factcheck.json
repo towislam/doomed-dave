@@ -1,0 +1,13 @@
+{
+ "script": "b7bd78f2e357a7fc",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "a5: NASA's 'spring at your feet, winter at your head' is specifically about standing on the equator at noon. The line only says 'even at noon', but a4 has just mentioned the equator, so it is acceptable. Adding 'on the equator' would be safer.",
+  "a4: The temperatures are given as 'twenty degrees' and 'minus seventy-three' without naming the unit. Celsius is the normal reading in British English and matches the evidence, so this is fine.",
+  "a1/a2: NASA says Martian sunsets are 'typically' blue, and one example was more muted. 'It's blue' is fine for a cartoon, but 'it's blue, as it usually is on Mars' would be slightly more precise.",
+  "The ending, 'Dave left the door open.', is a complete sentence and a punchline, and the story feels finished. The TikTok caption ('Did you spot his mistake?') matches that ending."
+ ]
+}

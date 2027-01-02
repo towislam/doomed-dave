@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blue1",
+  "claim": "Martian sunsets are blue",
+  "url": "https://science.nasa.gov/solar-system/what-does-a-sunrise-sunset-look-like-on-mars/",
+  "quote": "Martian sunsets typically stand out for their distinctive blue color"
+ },
+ {
+  "id": "blue2",
+  "claim": "Fine dust is the right size to let blue light through slightly better",
+  "url": "https://science.nasa.gov/solar-system/what-does-a-sunrise-sunset-look-like-on-mars/",
+  "quote": "the very fine dust is the right size so that blue light penetrates the atmosphere slightly more efficiently"
+ },
+ {
+  "id": "temp",
+  "claim": "Up to 20 °C on a summer day near the equator, about -73 °C at night",
+  "url": "https://www.space.com/16907-what-is-the-temperature-of-mars.html",
+  "quote": "at night the temperature can plummet to about minus 100 degrees F (minus 73 degrees C)"
+ },
+ {
+  "id": "feet",
+  "claim": "At noon on the equator: spring at your feet, winter at your head",
+  "url": "https://science.nasa.gov/mars/facts/",
+  "quote": "it would feel like spring at your feet"
+ }
+]

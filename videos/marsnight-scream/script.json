@@ -1,0 +1,95 @@
+{
+ "title": "How Far Can You Scream on Mars?",
+ "format": "cut",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.18,
+ "topic": "how sound travels in thin air",
+ "accent": "#FFC93C",
+ "music": {
+  "seed": 461,
+  "bpm": 112,
+  "root": 41,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "Dave screaming in a space helmet",
+  "two bars comparing how far sound goes on Earth and Mars",
+  "a letter flying from Mars to Earth"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 22200
+  },
+  {
+   "line": "c9",
+   "on": "this",
+   "v": 18600,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You could scream on *Mars*. But how far would it *go*?",
+   "claims": [
+    "eight"
+   ]
+  },
+  {
+   "id": "c2",
+   "say": "Dave looks out. There's *nobody* there. So he opens his mouth, and he *screams*.",
+   "claims": []
+  },
+  {
+   "id": "c3",
+   "say": "That won't *help*. Mars is so quiet that scientists once thought their microphone was *broken*.",
+   "claims": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "c4",
+   "say": "On Earth, a sound might fade after sixty-five *metres*. Here, it fades after about *eight*. And high notes hardly travel at *all*.",
+   "claims": [
+    "eight",
+    "high"
+   ]
+  },
+  {
+   "id": "c5",
+   "say": "Dave has a *very* high scream.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "c6",
+   "say": "So he runs to the *radio*. He calls Earth, and he says one word. *Help*!",
+   "claims": []
+  },
+  {
+   "id": "c7",
+   "say": "But Earth is a long way *off*. A message takes between four and twenty-four *minutes* to get there. And then the answer has to come all the way *back*.",
+   "claims": [
+    "delay"
+   ]
+  },
+  {
+   "id": "c8",
+   "say": "So Dave waits. And *waits*. Forty minutes later, Earth finally *answers*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "c9",
+   "say": "It says: who is *this*?",
+   "claims": [],
+   "pause": 0.45
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "script": "dbe5527ced15bd7c",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "c3, c4 and c7 match the JPL and NASA pages: the microphone quote, 65 m on Earth versus 8 m on Mars, high notes hardly carrying, and a four to 24 minute delay.",
+  "c8: forty minutes is a joke, and it is plausible anyway. A round trip is between about 8 and 48 minutes, so forty fits inside that range.",
+  "The ending \"It says: who is this?\" is a complete sentence and a punchline that finishes the story (scream, radio, wait, reply). It does not depend on the video looping.",
+  "The delay in c7 is one way. The line \"the answer has to come all the way back\" covers the return trip, so it is fine.",
+  "The NASA source gives the delay for the Perseverance rover specifically. The video says it for Mars in general, which is acceptable as a normal simplification.",
+  "The Perseverance rover is named only in the tags and the Instagram hashtags, not in the video. This is harmless.",
+  "Make sure the {full video} placeholders in the YouTube and Facebook posts are replaced with real links before publishing."
+ ]
+}
