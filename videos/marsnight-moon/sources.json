@@ -1,0 +1,26 @@
+[
+ {
+  "id": "grav",
+  "claim": "Mars gravity is about 38% of Earth's",
+  "url": "https://en.wikipedia.org/wiki/Mars",
+  "quote": "about 38% of Earth's surface gravity"
+ },
+ {
+  "id": "west",
+  "claim": "Phobos rises in the west and crosses the sky in about four hours",
+  "url": "https://www.space.com/20346-phobos-moon.html",
+  "quote": "Crossing the sky in about four hours, the moon appears to rise in the west and set in the east"
+ },
+ {
+  "id": "twice",
+  "claim": "It does so about twice each Martian day",
+  "url": "https://en.wikipedia.org/wiki/Phobos_(moon)",
+  "quote": "approximately twice each Martian day"
+ },
+ {
+  "id": "spud",
+  "claim": "NASA describes Phobos as potato-shaped",
+  "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-captures-video-of-solar-eclipse-on-mars/",
+  "quote": "Mars' potato-shaped moon"
+ }
+]

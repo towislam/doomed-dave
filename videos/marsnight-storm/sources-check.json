@@ -1,0 +1,11 @@
+{
+ "checked": "2027-01-02",
+ "sources": "8ba9f26d887e5bd7",
+ "results": {
+  "wind": "found",
+  "dense": "found",
+  "static": "found",
+  "oppy1": "found",
+  "oppy2": "found"
+ }
+}

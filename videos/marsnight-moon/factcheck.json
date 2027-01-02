@@ -1,0 +1,15 @@
+{
+ "script": "ea7b26f4b82316bc",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "Hook says \"You're stuck on Mars\" but f1 switches to \"he\" (Dave). It is a small shift in point of view; consider \"Dave is stuck on Mars, in the dark. And nobody is coming to get him.\"",
+  "f5 \"twice a day\" matches the source only if read as a Martian day (about 24h 37min), where Wikipedia says \"approximately twice each Martian day\". This is fine in speech, but \"about twice a day\" is the loosest wording the evidence allows. Space.com's \"three times a day\" describes orbits per Earth day, not sightings from the ground, so it does not conflict.",
+  "\"Four hours\" matches the evidence (Wikipedia gives 4 h 15 min or less). Dave's two hours of waving fits inside one crossing, so the title is accurate.",
+  "The potato claim is supported: NASA/JPL calls Phobos \"Mars' potato-shaped moon\".",
+  "The ending is a complete sentence and resolves the story, because the light is revealed to be a moon. It does not rely on the video looping.",
+  "Instagram and TikTok captions do not overpromise. The YouTube description's \"comes from the wrong side of the sky\" is supported by the west-rising claim."
+ ]
+}

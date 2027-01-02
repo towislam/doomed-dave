@@ -1,0 +1,105 @@
+{
+ "title": "Could You Grow a Potato on Mars?",
+ "format": "cut",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.18,
+ "topic": "farming in toxic dirt",
+ "accent": "#B8E05A",
+ "music": {
+  "seed": 463,
+  "bpm": 110,
+  "root": 43,
+  "mood": "silly"
+ },
+ "autoCut": 3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "a potato with a face, called Gary",
+  "a warning sign for toxic dirt",
+  "a rock with a face"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 18000
+  },
+  {
+   "line": "d8",
+   "on": "hour",
+   "v": 14400,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Could you grow a *potato* on Mars? The dirt has a nasty *surprise*.",
+   "claims": [
+    "perc"
+   ]
+  },
+  {
+   "id": "h5",
+   "say": "And this is *Dave*. He was allowed to bring one personal *item*. He brought a *potato*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "h6",
+   "say": "Its name is *Gary*.",
+   "claims": [],
+   "pause": 0.35
+  },
+  {
+   "id": "d1",
+   "say": "Now Dave is *hungry*. He looks at Gary. Gary looks at *him*.",
+   "claims": []
+  },
+  {
+   "id": "d2",
+   "say": "No. *Never*. But what if Gary had *children*?",
+   "claims": []
+  },
+  {
+   "id": "d3",
+   "say": "So Dave goes out to plant a potato on *Mars*. It's only *dirt*. What could go *wrong*?",
+   "claims": []
+  },
+  {
+   "id": "d4",
+   "say": "The dirt is *toxic*. It has salts in it called *perchlorates*, and there's enough of them to be bad for *people*.",
+   "claims": [
+    "perc"
+   ]
+  },
+  {
+   "id": "d5",
+   "say": "Gary has been in the ground for nine *seconds*. Dave digs him up, and says *sorry*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "d6",
+   "say": "So what about *water*? Mars has *loads* of it. The trouble is, most of it is *ice*.",
+   "claims": [
+    "ice"
+   ]
+  },
+  {
+   "id": "d8",
+   "say": "So Dave digs for ice, *too*. He digs for a whole *hour*. And he finds a *rock*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "d9",
+   "say": "He calls it Gary *Two*. Gary is not *happy*.",
+   "claims": [],
+   "pause": 0.35,
+   "joke": true
+  }
+ ]
+}

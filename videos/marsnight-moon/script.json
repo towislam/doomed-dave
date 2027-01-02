@@ -1,0 +1,83 @@
+{
+ "title": "Dave Waved at This for Two Hours",
+ "format": "cut",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.15,
+ "topic": "a strange light crossing the sky",
+ "accent": "#FFF08A",
+ "music": {
+  "seed": 464,
+  "bpm": 104,
+  "root": 45,
+  "mood": "sneaky"
+ },
+ "autoCut": 3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "Dave jumping very high on Mars",
+  "a potato-shaped moon crossing the sky",
+  "a potato with a face"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 10800
+  },
+  {
+   "line": "f4",
+   "on": "hours",
+   "v": 3600,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You're stuck on *Mars*, in the dark. And nobody is coming to *get* you.",
+   "claims": []
+  },
+  {
+   "id": "f1",
+   "say": "But then he *sees* it. A light! Coming up over the hills, and moving *fast*. It's the *rescue* ship!",
+   "claims": []
+  },
+  {
+   "id": "f2",
+   "say": "Dave waves. He *jumps*. And gravity here is only about thirty-eight percent of *ours*, so he jumps really, really *well*.",
+   "claims": [
+    "grav"
+   ]
+  },
+  {
+   "id": "f3",
+   "say": "A bit *too* well.",
+   "claims": [],
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "say": "He waves for two *hours*. The ship just floats past, and doesn't even *slow down*. How *rude*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "f5",
+   "say": "It isn't a ship. It's a *moon*. It's called *Phobos*. It comes up in the *west*, crosses the sky in about four hours, and shows up about *twice* a day.",
+   "claims": [
+    "west",
+    "twice"
+   ]
+  },
+  {
+   "id": "f6",
+   "say": "And NASA calls it *potato*-shaped.",
+   "claims": [
+    "spud"
+   ],
+   "pause": 0.35
+  }
+ ]
+}

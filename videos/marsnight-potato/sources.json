@@ -1,0 +1,14 @@
+[
+ {
+  "id": "perc",
+  "claim": "Martian soil has perchlorates at a level toxic to humans",
+  "url": "https://en.wikipedia.org/wiki/Martian_soil",
+  "quote": "a level considered toxic to humans"
+ },
+ {
+  "id": "ice",
+  "claim": "There is a lot of ice on and under the surface, and hardly any liquid water",
+  "url": "https://en.wikipedia.org/wiki/Water_on_Mars",
+  "quote": "large quantities of ice are present on and under the surface"
+ }
+]

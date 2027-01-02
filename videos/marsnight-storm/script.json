@@ -1,0 +1,94 @@
+{
+ "title": "A Storm on Mars Hit Dave. Sort Of.",
+ "format": "cut",
+ "from": "marsnight",
+ "voice": "long",
+ "tempo": 1.2,
+ "topic": "a giant dust storm and its weak wind",
+ "accent": "#FF8457",
+ "music": {
+  "seed": 462,
+  "bpm": 122,
+  "root": 40,
+  "mood": "silly"
+ },
+ "autoCut": 3,
+ "clockWord": "AIR",
+ "screen": [
+  "a clock that shows how much air is left",
+  "Dave tied to a rocket in a dust storm",
+  "a wet tissue hitting Dave",
+  "a sad rover covered in dust"
+ ],
+ "daveSurvives": true,
+ "clock": [
+  {
+   "line": "hook",
+   "v": 14400
+  },
+  {
+   "line": "s5",
+   "on": "wins",
+   "v": 10800,
+   "hit": true
+  }
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The sky on *Mars* just went dark. And it's coming for *you*.",
+   "claims": [],
+   "joke": true
+  },
+  {
+   "id": "s1",
+   "say": "It's a *dust storm*. In films, this is the part where everything gets *smashed* to pieces.",
+   "claims": []
+  },
+  {
+   "id": "s2",
+   "say": "So Dave ties himself to the *rocket*. He says goodbye to Gary. He shuts his *eyes*.",
+   "claims": []
+  },
+  {
+   "id": "s3",
+   "say": "And it hits him, like a wet *tissue*.",
+   "claims": [],
+   "pause": 0.45
+  },
+  {
+   "id": "s4",
+   "say": "The strongest storms here reach about sixty *miles* an hour. But the air is only about one *percent* as thick as ours. So there's hardly any *push*.",
+   "claims": [
+    "wind",
+    "dense"
+   ]
+  },
+  {
+   "id": "s5",
+   "say": "Dave fights it *bravely*. Then he fights the *knot*. The knot *wins*.",
+   "claims": []
+  },
+  {
+   "id": "s6",
+   "say": "The real trouble is the *dust*. It's a little bit *electric*, so it sticks to everything, like the foam peanuts in a *parcel*.",
+   "claims": [
+    "static"
+   ]
+  },
+  {
+   "id": "s7",
+   "say": "In 2018, a giant dust storm silenced a rover called *Opportunity*. It was built to last about ninety *days*. It lasted more than *fourteen* years.",
+   "claims": [
+    "oppy1",
+    "oppy2"
+   ]
+  },
+  {
+   "id": "s8",
+   "say": "Dave was built to stay *indoors*.",
+   "claims": [],
+   "pause": 0.35
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "wind",
+  "claim": "The strongest Martian storms reach about 60 miles per hour",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "top out at about 60 miles per hour"
+ },
+ {
+  "id": "dense",
+  "claim": "Mars air is about 1 percent as dense as ours",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "about 1 percent as dense as Earth's atmosphere"
+ },
+ {
+  "id": "static",
+  "claim": "The dust is slightly electrostatic and sticks like packing peanuts",
+  "url": "https://www.nasa.gov/missions/webb/the-fact-and-fiction-of-martian-dust-storms/",
+  "quote": "slightly electrostatic, so they stick to the surfaces they contact like Styrofoam packing peanuts"
+ },
+ {
+  "id": "oppy1",
+  "claim": "The 2018 dust storm ended contact with the rover Opportunity",
+  "url": "https://en.wikipedia.org/wiki/Opportunity_(rover)",
+  "quote": "Due to the planetary 2018 dust storm on Mars, Opportunity ceased communications on June 10"
+ },
+ {
+  "id": "oppy2",
+  "claim": "Opportunity was planned for 90 sols and worked for over 14 years",
+  "url": "https://en.wikipedia.org/wiki/Opportunity_(rover)",
+  "quote": "Opportunity was operational on Mars for 5111 sols (14 years, 138 days on Earth)"
+ }
+]

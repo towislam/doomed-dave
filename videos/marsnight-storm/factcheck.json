@@ -1,0 +1,14 @@
+{
+ "script": "1455f03e535e9745",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "s4: The wind speed (about 60 mph) and the air being about 1 percent as dense as Earth's both match the NASA page. 'Hardly any push' is a fair plain-speech summary of the page's point that wind speed is misleading on Mars.",
+  "s7: 'About ninety days' is fair for the 90-sol plan (slightly under 92.5 Earth days). 'More than fourteen years' matches 14 years 138 days. 'Silenced' matches the source ('ceased communications'). The source says the cause of the failure to reboot is unknown, and the line does not claim otherwise.",
+  "Instagram caption: 'He said goodbye to his potato' is not clear from the video, which only says 'Gary' and shows no potato on screen. If Gary is known to be Dave's potato from the series, this is fine. If not, 'He said goodbye to Gary for this.' is safer and matches the script.",
+  "Facebook caption: 'one very good knot' is a joke, and it fits the video because the knot wins.",
+  "The YouTube and Facebook descriptions contain the {full video} placeholder. Check that it is replaced with a real link before posting."
+ ]
+}

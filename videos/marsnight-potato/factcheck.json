@@ -1,0 +1,15 @@
+{
+ "script": "b3309ae167873321",
+ "pass": true,
+ "checked": "2027-01-02",
+ "by": "separate Claude session (Sonnet)",
+ "problems": [],
+ "notes": [
+  "The toxic-dirt line matches the evidence: perchlorates at about 0.5%, a level considered toxic to humans. The 'loads of water, mostly ice' line also matches the Water on Mars page.",
+  "The video says the dirt is bad for people, but the evidence also says perchlorates are toxic to plants. That is the more direct answer to 'could you grow a potato?', so one short line such as 'It's bad for plants too' would make the ending land better. This is optional.",
+  "The video never says 'no' outright. The toxic dirt, the ice-only water and the rock joke imply it, and the last line is a complete sentence and a finished gag, so I did not fail it.",
+  "The line ids skip d7. This looks harmless, but check that no line was dropped by mistake.",
+  "The YouTube and Facebook posts contain the {full video} placeholder. Make sure it is filled in before publishing, and that the YouTube description does not link to the same video.",
+  "'The worst vegetable patch in the solar system' (Facebook) is an obvious joke and is fine."
+ ]
+}
