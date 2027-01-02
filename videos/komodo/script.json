@@ -1,8 +1,8 @@
 {
- "title": "Can You Hide From a Komodo Dragon in a Tree?",
+ "title": "Can a Komodo Dragon Climb a Tree?",
  "format": "short",
- "tempo": 1.12,
- "topic": "hiding from a Komodo dragon in a tree",
+ "tempo": 1.07,
+ "topic": "a Komodo dragon climbing a tree",
  "accent": "#C6FF4A",
  "music": {
   "seed": 467,
@@ -12,14 +12,14 @@
  },
  "screen": [],
  "clear": {
-  "idea": "whether a tree is a safe place to hide from a Komodo dragon",
-  "answer": "Not really: big dragons can't climb well, but baby dragons live in trees"
+  "idea": "whether a Komodo dragon can climb a tree",
+  "answer": "Big ones can't climb well, but baby ones can and live in trees"
  },
  "clock": [],
  "lines": [
   {
    "id": "hook",
-   "say": "Can you hide from a *Komodo* dragon in a *tree*?",
+   "say": "Can a *Komodo* dragon climb a *tree*? You'd better *hope* not.",
    "claims": []
   },
   {
@@ -45,7 +45,7 @@
   },
   {
    "id": "safe",
-   "say": "Dave is *safe*. He has a little *rest*.",
+   "say": "Dave has a little *rest* up there.",
    "claims": []
   },
   {
@@ -62,7 +62,7 @@
   },
   {
    "id": "end",
-   "say": "So you can hide from the *big* ones in a tree. But not from their *babies*.",
+   "say": "So a *big* Komodo dragon can't climb well. But its *babies* can.",
    "claims": [
     "heavy",
     "young"

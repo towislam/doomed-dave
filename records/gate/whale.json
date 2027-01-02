@@ -1,20 +1,21 @@
 {
  "id": "whale",
  "pass": true,
- "checked": "2026-12-31T03:17:48.339Z",
+ "checked": "2027-01-02T16:39:41.166Z",
  "problems": [],
  "info": {
-  "seconds": 44.2,
-  "mb": 13.6,
-  "longestShot": 3.4,
-  "averageShot": 1.8,
-  "firstSecondMovement": 51.7,
-  "loudness": -14.7,
-  "peak": -2.2,
-  "wordsHeard": 0.952,
-  "captionOffset": 0.08,
-  "captionOffset95": 0.2
+  "seconds": 38.3,
+  "mb": 10,
+  "longestShot": 3.7,
+  "averageShot": 2.4,
+  "wordsPerMinute": 152,
+  "firstSecondMovement": 31.7,
+  "loudness": -14.2,
+  "peak": -1.9,
+  "wordsHeard": 0.969,
+  "captionOffset": 0.14,
+  "captionOffset95": 0.29
  },
- "video": "cf41834750e564e010e34f81",
- "text": "df3635e5e70cf5a8"
+ "video": "9db6625f9f347ee1283613d0",
+ "text": "c7fe65a3947e30c0"
 }

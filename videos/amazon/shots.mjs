@@ -1,8 +1,9 @@
+import { WEAR } from "../../src/props.mjs";
+import { dave } from "../../src/dave.mjs";
 import { INK, WHITE, RED, YELLOW, TAU, rect, line, oval, shape, curve, poly, box, at, text, hash, clamp, ease, back } from "../../src/art.mjs";
 import { sky, ground, glow, flash, rays, bubbles, bits, sign } from "../../src/scenes.mjs";
 export const ambience = { jungle: "night", river: "swamp", bark: "night", under: "deep", canopy: "night", chart: "none", heat: "none" };
 const S = (t, f = 1, p = 0) => Math.sin(t * TAU * f + p), LEAF = "#2F9E63", DEEP = "#1B5A5C";
-const label = (c, e) => { if (e.T > 2) return; at(c, e.cx, 1590, 1, 0, () => { box(c, -330, -46, 660, 74, 37, "#C43D55", 10); text(c, "DAVE ON HOLIDAY, PART 2", 0, 8, 44, { lw: 0 }); }); };
 const leaf = (c, x, y, s, r, col = LEAF) => at(c, x, y, s, r, () => { shape(c, "M0 0C-90 -60 -110 -230 0 -340C110 -230 90 -60 0 0Z", col, 16); line(c, [[0, -10], [0, -300]], 9); for (const q of [-90, -160, -230]) for (const f of [-1, 1]) line(c, [[0, q], [f * 46, q - 36]], 7); });
 const fern = (c, x, y, s, t, col) => { for (let i = -2; i < 3; i++) leaf(c, x, y, s, i * .52 + S(t, .4, x + i) * .04, col); };
 const trunks = (c, col, seed = 1, n = 5, w = 90) => { for (let i = 0; i < n; i++) { const x = i * 1180 / n + hash(i + seed) * 90 - 20, k = w * (.7 + hash(i * 3 + seed) * .6); shape(c, `M${x - k * .5} -200C${x - k * .3} 500 ${x - k * .6} 900 ${x - k * 1.1} 1330H${x + k * 1.1}C${x + k * .6} 900 ${x + k * .4} 500 ${x + k * .5} -200Z`, col, 0); } };
@@ -34,39 +35,34 @@ export const sets = {
 };
 const bank = (c, e) => ground(c, e, "#3FA56A", { y: 1225, amp: 12, seed: 4 });
 const T1 = { item: "torch", s: 1 };
+// --- clear Short: one picture for each sentence
+const TIGHTP = { hl: [-260, -40], hr: [260, -40], fl: [-110, 0], fr: [110, 0], rot: 0, bob: 0, tilt: 0, dy: 0, el: 1, er: -1, kl: 1, kr: -1 };
+const SHOCKF = { brow: [-60, -30], eye: 1.3, pup: .35, look: [0, 0], mouth: "teeth" }, KIND = { brow: [-14, 6], eye: 1, pup: 1, look: [.9, .2], mouth: "smile" };
+const bolts = (c, e, x, y, n = 8, L = 330) => { for (let i = 0; i < n; i++) zig(c, e, x, y, i / n * TAU + .3, L + 70 * S(e.T, 3, i)); };
+const buzz = (c, e, x, y, s, f = SHOCKF) => { const on = Math.floor(e.T * 9) % 2; dave(c, { x: x + (on ? 9 : -9), y, s, t: e.T, wear: ["swim"], pose: TIGHTP, face: f, tint: on ? "#FFF59A" : WHITE }); };
+WEAR.swim = { body: (c, t, { hipY }) => shape(c, `M-76 ${hipY - 70}H76L116 ${hipY + 90}L30 ${hipY + 96}L0 ${hipY + 30}L-30 ${hipY + 96}L-116 ${hipY + 90}Z`, "#FF7A3D", 26) };
+const plug = (c, x, y, s) => at(c, x, y, s, 0, () => { box(c, -170, -170, 340, 340, 40, WHITE, 26); box(c, -24, -110, 48, 90, 8, INK, 0); for (const q of [-1, 1]) box(c, q * 78 - 30, 26, 60, 42, 8, INK, 0); });
+const phone = (c, x, y, s, t) => at(c, x, y, s, S(t, .6) * .05, () => { box(c, -170, -310, 340, 620, 50, INK, 24); box(c, -140, -270, 280, 540, 26, "#BFF3C8", 0); box(c, -84, -130, 168, 270, 24, WHITE, 20); box(c, -34, -166, 68, 40, 8, WHITE, 16); box(c, -62, -106, 124, 224, 10, "#3FC46B", 0); text(c, "100%", 0, 232, 84, { fill: WHITE }); });
 export const shots = {
-  hook: [
-    { set: "jungle", cam: { z: [1.18, 1.02] }, sfx: ["boom"], over: label, dave: { y: 40, s: .54, pose: "up", face: "happy", wear: "nightcap" } },
-    { set: "jungle", on: "you're", cam: { z: [1.02, 1.1] }, sfx: ["pop", { n: "pop", at: .2 }, { n: "pop", at: .4 }], over: label, dave: { y: 40, s: .5, pose: "hug", face: "worry", wear: "nightcap" }, front: (c, e) => { [[170, 700, 24], [900, 800, 28], [250, 980, 22], [860, 1080, 20], [330, 520, 18], [720, 480, 18]].forEach(([x, y, r], i) => { if (e.t > i * .14) eyes(c, x, y, r, i % 2 ? YELLOW : "#8CFF7A", e.T, i); }); } },
-    { set: "jungle", on: "and", cam: { z: [1.05, 1.18], shake: 5 }, sfx: ["squelch", { n: "yelp", on: "moved" }], dave: { x: -200, y: 40, s: .54, pose: "flail", face: "panic", wear: "nightcap" }, front: (c, e) => { const k = S(e.T, 9) * 14; fern(c, 850 + k, 1330, 1.15, e.T * 5, "#58C07E"); eyes(c, 850 + k, 1130, 28, YELLOW); } }],
-  clock: [
-    { set: "canopy", cam: { z: [1, 1.06] }, sfx: ["tick", { n: "tick", at: .4 }, { n: "ding", on: "twelve" }], front: (c, e) => { text(c, "12 HOURS", 540, 960, 150, { max: 760 }); text(c, "OF DARK", 540, 1090, 120, { max: 600 }); } },
-    { set: "jungle", on: "we'd", cam: { z: [1.03, 1.14] }, sfx: ["thud", { n: "yelp", on: "six" }], dave: { y: 330, s: .84, pose: "cheeks", face: "shock", wear: "nightcap" } }],
-  plan: [
-    { set: "jungle", cam: { z: [1.12, 1.02] }, sfx: "aha", dave: { x: -60, y: 40, s: .58, pose: "offer", face: "smug", wear: "nightcap", say: "bedtime!" }, front: (c, e) => sign(c, 860, 1330, "DO NOT\nDISTURB", { s: .9, size: 58, post: 190 }) },
-    { set: "river", on: "he'll", cam: { z: [1.02, 1.1] }, sfx: ["whoosh", { n: "ding", on: "lights" }], back: (c, e) => { [[640, 1030, 20], [860, 1090, 24], [980, 1010, 16], [500, 1110, 18]].forEach(([x, y, r], i) => eyes(c, x, y, r, RED, e.T, i + 3)); bank(c, e); }, dave: { x: -270, y: 60, s: .54, pose: "point", face: "happy", wear: "nightcap", say: "pretty!" } }],
-  eyes: [
-    { set: "river", cam: { z: [1.05, 1.25], y: 260, shake: 4 }, sfx: ["splash", { n: "growl", on: "eyes" }], front: (c, e) => { caimanface(c, 540, 1100 - back(clamp(e.t / .4)) * 80, 1.35, e.T); c.globalAlpha = .9; rect(c, -300, 1130, 1700, 260, "#27508C"); c.globalAlpha = 1; line(c, [[-300, 1130], [1400, 1130]], 13, "#6FA3DA"); bank(c, e); } },
-    { set: "river", on: "in", cam: { z: [1.02, 1.1] }, sfx: ["whoosh", { n: "ding", on: "red" }], back: (c, e) => { glow(c, 420, 860, 300, "#FFC24A", .4); bank(c, e); }, dave: { x: -290, y: 60, s: .54, pose: { hl: [-150, 190], hr: [250, -30], fl: [-75, 0], fr: [75, 0], rot: 0, bob: 0, tilt: .05, dy: 0, el: 1, er: -1, kl: 1, kr: -1 }, face: "shock", wear: "nightcap", hold: { ...T1, s: .8 } }, front: (c, e) => { caimanface(c, 800, 1030, .84, e.T); } }],
-  ant: [
-    { set: "bark", cam: { z: [1.03, 1.12] }, sfx: ["thud", { n: "whimper", at: .4 }], dave: { x: -110, y: 60, s: .56, pose: { hl: [220, -80], hr: [240, 60], fl: [-60, 0], fr: [60, 0], rot: .04, bob: 0, tilt: .08, dy: 0, el: 1, er: -1, kl: 1, kr: -1 }, face: "pain", wear: "nightcap" } },
-    { set: "bark", on: "it", cam: { z: [1.05, 1.2], y: 420 }, sfx: ["pop", { n: "growl", on: "ant", v: .6 }], front: (c, e) => ant(c, 560, 860, 1.15, e.T, { r: -.5 + S(e.T, .5) * .06 }) },
-    { set: "chart", on: "the", cam: { z: [1, 1.06], shake: 4 }, sfx: ["zap", { n: "scream", at: .2 }, { n: "ding", on: "twentyfour" }], dave: { x: -230, y: 40, s: .52, pose: "flail", face: "scream", wear: "nightcap", tint: "#FFB3A8" }, front: (c, e) => { text(c, "24 H", 770, 860, 210, { fill: YELLOW, max: 460 }); ant(c, 770, 1080, .55, e.T); } }],
-  bat: [
-    { set: "jungle", cam: { z: [1.02, 1.1] }, sfx: ["whoosh", { n: "yelp", on: "bat" }], dave: { x: -270, y: 50, s: .52, pose: "stand", face: "shock", wear: "nightcap" }, front: (c, e) => bat(c, 800, 420 + back(clamp(e.t / .5)) * 420, .74, e.T) },
-    { set: "jungle", on: "heat", cam: { z: [1.05, 1.25], y: 480 }, sfx: ["pop", { n: "ding", on: "nose" }], front: (c, e) => { bat(c, 540, 960, 1.6, e.T * .5, { nose: 1 }); for (let i = 0; i < 3; i++) { const u = (e.T * 1.2 + i / 3) % 1; c.globalAlpha = 1 - u; oval(c, 540, 850, 60 + u * 170, 50 + u * 150, null, 14, "#FF6A5C"); } c.globalAlpha = 1; } },
-    { set: "heat", on: "help", cam: { z: [1.02, 1.12] }, sfx: ["up", { n: "gulp", on: "blood" }], dave: { y: 40, s: .6, pose: "hug", face: "worry", tint: "#FF9A3D" }, back: (c, e) => { glow(c, 540, 690, 300, "#FF5A3D", .5); }, front: (c, e) => { at(c, 540, 985, 1 + .14 * Math.max(0, S(e.T, 1.6)), 0, () => shape(c, "M0 62C-90 -4 -70 -66 -32 -60C-12 -58 0 -40 0 -28C0 -40 12 -58 32 -60C70 -66 90 -4 0 62Z", "#E0263C", 15)); for (const q of [-1, 1]) line(c, [[540 + q * 250, 560], [540 + q * 250, 490], [540 + q * 180, 490]], 14, "#8CFF7A"); for (const q of [-1, 1]) line(c, [[540 + q * 250, 860], [540 + q * 250, 930], [540 + q * 180, 930]], 14, "#8CFF7A"); } }],
-  eel: [
-    { set: "river", cam: { z: [1.02, 1.1] }, sfx: ["slide", { n: "splash", on: "water" }], dave: e => ({ x: -260 + e.t * 260, y: -330 + e.t * e.t * 130, s: .46, pose: "dive", face: "scream", wear: "nightcap" }), front: (c, e) => { bank(c, e); } },
-    { set: "under", on: "with", cam: { z: [1.02, 1.12] }, sfx: ["bubbles", { n: "whimper", on: "eel" }], dave: { x: -180, y: 10, s: .54, pose: "swim", face: "puff", wear: "nightcap" }, front: (c, e) => eel(c, 850 - ease(e.t / 1.2) * 60, 1100, .8, e.T, { flip: 1 }) },
-    { set: "under", on: "that's", cam: { z: [1.05, 1.14], shake: 16 }, sfx: ["zap", { n: "zap", at: .35 }, { n: "scream", at: .1 }, { n: "zap", at: .8 }], dave: e => ({ y: 40, s: .52, pose: "flail", face: "scream", tint: Math.floor(e.T * 12) % 2 ? "#FFF15A" : WHITE }), front: (c, e) => { for (let i = 0; i < 7; i++) zig(c, e, 540 + Math.cos(i * .9) * 190, 860 + Math.sin(i * .9) * 200, i * .9, 260); text(c, "860 VOLTS", 540, 1250, 150, { fill: "#FFF15A", max: 860 }); flash(c, e, 0, .2); } }],
-  roar: [
-    { set: "jungle", cam: { z: [1.02, 1.14], shake: 18 }, sfx: ["roar", { n: "roar", at: .7 }], dave: { y: 50, s: .54, pose: "cheeks", face: "panic", wear: "nightcap" }, front: (c, e) => { bits(c, e, { n: 26, col: "#6BD06B", vy: 700, vx: 200, r: 20 }); } },
-    { set: "chart", on: "it", cam: { z: [1, 1.05], shake: 5 }, sfx: ["boom", { n: "ding", on: "five" }], front: (c, e) => { rings(c, e, 540, 850); for (let i = 0; i < 7; i++) { const a = i * TAU / 7 + .3; fern(c, 540 + Math.cos(a) * 390, 900 + Math.sin(a) * 330, .3, e.T, LEAF); } text(c, "ALMOST 5 KM", 540, 890, 130, { fill: YELLOW, max: 760 }); } }],
-  monkey: [
-    { set: "canopy", cam: { z: [1.02, 1.12], shake: 9 }, sfx: ["roar"], front: (c, e) => { howler(c, 540, 1130, 1.12, e.T, { roar: 1 }); } },
-    { set: "canopy", on: "it's", nth: 2, cam: { z: [1.1, 1.18] }, sfx: ["pop", { n: "chomp", on: "leaf" }], front: (c, e) => { howler(c, 540, 1130, 1.12, e.T, { chew: 1 }); } }],
+  hook: [{ set: "under", cam: { z: [1.02, 1.14], fade: .8 }, sfx: ["zap", { n: "hm", at: .6 }], front: (c, e) => { eel(c, 600, 1090, .98, e.T, { flip: true }); for (let i = 0; i < 3; i++) if ((Math.floor(e.T * 5) + i) % 3 === 0) zig(c, e, 420 + i * 200, 1020, -1.6 + i * .2, 200); dave(c, { x: 300, y: 900, s: .44, t: e.T, wear: ["swim"], pose: "swim", face: { brow: [-30, 0], eye: 1.1, pup: .8, look: [.3, .9], mouth: "o" } }); } }],
+  swim: [
+    { set: "under", cam: { z: [1.02, 1.07] }, sfx: ["splash", { n: "bubbles", at: .4 }], front: (c, e) => dave(c, { x: 480 + e.t * 50, y: 1210, s: .54, t: e.T, wear: ["swim"], pose: "swim", face: "happy" }) },
+    { set: "under", on: "he", cam: { z: [1.02, 1.08] }, sfx: ["pop", { n: "ding", on: "fish" }], front: (c, e) => { eel(c, 760 - e.t * 30, 1130, .8, e.T, { flip: true }); dave(c, { x: 220, y: 1180, s: .46, t: e.T, wear: ["swim"], pose: "swim", face: KIND }); } }],
+  zap: [
+    { set: "under", cam: { z: [1.06, 1.14] }, sfx: ["boing"], front: (c, e) => { eel(c, 800, 1060, .8, e.T, { flip: true }); dave(c, { x: 190, y: 1260, s: .52, t: e.T, wear: ["swim"], pose: { ...TIGHTP, hl: [-150, 190], hr: [300 + e.t * 40, 20] }, face: KIND }); } },
+    { set: "chart", on: "zap", cam: { z: [1.05, 1.16], shake: 14 }, sfx: ["zap", { n: "scream", at: .1, v: .7 }], front: (c, e) => { bolts(c, e, 540, 960, 10, 430); buzz(c, e, 540, 1290, .62); text(c, "ZAP!", 540, 560, 230, { fill: YELLOW }); flash(c, e, 0, .2, "#FFFFFF"); } }],
+  make: [
+    { set: "under", cam: { z: [1.02, 1.08] }, sfx: ["hm", { n: "zap", on: "electricity", v: .5 }], front: (c, e) => { eel(c, 540, 950, 1.1, e.T, {}); if (e.t > 1) for (let i = 0; i < 5; i++) zig(c, e, 200 + i * 170, 880, -1.57 + (i - 2) * .15, 190); } },
+    { set: "under", on: "it", cam: { z: [1.02, 1.07] }, sfx: ["zap", { n: "chomp", on: "food" }], front: (c, e) => { eel(c, 400 + e.t * 40, 950, .9, e.T, {}); const w = e.word("food") ?? 1.5, z = e.t > .4; if (e.t < w + .1) at(c, 900, 930, 1, z ? Math.PI : 0, () => { shape(c, "M-90 0C-50 -70 50 -70 90 0L140 -46V46L90 0C50 70 -50 70 -90 0Z", "#FF9F45", 18); oval(c, -44, -12, 16, 16, WHITE, 9); }); if (z && e.t < w) zig(c, e, 770, 940, 0, 130); } }],
+  volts: [{ set: "chart", cam: { z: [1, 1.07] }, sfx: ["pop", { n: "up", at: .4 }, { n: "zap", at: 1, v: .5 }], front: (c, e) => { const k = ease((e.t - .3) / .9); for (const [x, h, col] of [[290, 130, "#DCE6EE"], [780, 130 + 500 * k, YELLOW]]) box(c, x - 120, 1290 - h, 240, h, 20, col, 24); plug(c, 290, 1000, .62); at(c, 780, 1130 - 500 * k, .42, 0, () => eel(c, 0, 0, 1, e.T, {})); text(c, "WALL", 290, 850, 120, {}); text(c, "EEL", 780, 1040 - 500 * k + 20, 120, { fill: YELLOW }); } }],
+  stiff: [
+    { set: "under", cam: { z: [1.04, 1.1], shake: 6 }, sfx: ["zap", { n: "crack", on: "tight" }], front: (c, e) => { bolts(c, e, 540, 900, 6, 330); buzz(c, e, 540, 1280, .6); } },
+    { set: "under", on: "so", cam: { z: [1.1, 1.22], y: 120 }, sfx: ["hm", { n: "whimper", on: "move" }], front: (c, e) => dave(c, { x: 540, y: 1290, s: .6, t: 0, wear: ["swim"], rot: S(e.T, .4) * .05, pose: TIGHTP, face: { ...SHOCKF, pup: .6, look: [S(e.T, .7), 0] } }) }],
+  lamp: [{ set: "chart", cam: { z: [1.02, 1.1] }, sfx: ["pop", { n: "tada", on: "fully" }], front: (c, e) => phone(c, 540, 930, 1.1 * back(clamp(e.t / .3)), e.T) }],
+  sink: [
+    { set: "under", cam: { z: [1.02, 1.08] }, sfx: ["bubbles", { n: "gulp", on: "swim" }], front: (c, e) => dave(c, { x: 540, y: 1030 + e.t * 100, s: .5, t: 0, wear: ["swim"], rot: .2 + e.t * .12, pose: TIGHTP, face: { ...SHOCKF, pup: .6, look: [0, -.9], mouth: "puff" } }) },
+    { set: "chart", on: "that's", cam: { z: [1.02, 1.1], shake: 3 }, sfx: ["alarm"], front: (c, e) => at(c, 540, 900, 1.1 + S(e.T, 1.5) * .03, 0, () => { poly(c, [[0, -330], [370, 300], [-370, 300]], YELLOW, 44); text(c, "!", 0, 230, 420, { lw: 0, fill: INK }); }) }],
   end: [
-    { set: "jungle", cam: { z: [1.02, 1.08] }, sfx: ["thud", { n: "yelp", on: "laugh", v: .7 }], back: (c, e) => snakelog(c, 520, 1240, .95, e.T), dave: { x: -60, y: 100, s: .56, pose: "sit", face: { brow: [-26, -10], eye: 1, pup: 1, look: [0, 0], mouth: "grin", shut: 1 }, wear: "nightcap", say: "ha ha!" } },
-    { set: "jungle", on: "it's", cam: { z: [1.05, 1.16], shake: 4 }, sfx: [{ n: "growl", v: .5 }, { n: "yelp", at: 1.35, v: .7 }], back: (c, e) => snakelog(c, 500, 1240, .95, e.T, { up: back(clamp(e.t / .5)) }), dave: { x: -120, y: 100, s: .56, pose: "sit", face: "shock", wear: "nightcap" }, front: (c, e) => { const k = ease((e.t - .9) / .4); if (k > 0) for (const y of [930, 1010, 1090]) { line(c, [[420 - 110, y], [420 - 110 + 230 * k, y - 20]], 92); line(c, [[420 - 110, y], [420 - 110 + 230 * k, y - 20]], 58, "#7E8B3E"); } } }],
+    { set: "under", cam: { z: [1.02, 1.08], shake: 4 }, sfx: ["hm", { n: "zap", on: "shock" }], front: (c, e) => { const w = e.word("shock") ?? 2.2; eel(c, 800, 1060, .8, e.T, { flip: true }); if (e.t < w - .1) dave(c, { x: 200, y: 1260, s: .52, t: e.T, wear: ["swim"], pose: { ...TIGHTP, hl: [-150, 190], hr: [320, 20] }, face: KIND }); else { bolts(c, e, 230, 940, 7, 260); buzz(c, e, 230, 1260, .52); } } },
+    { set: "under", on: "and", cam: { z: [1.05, 1.15] }, sfx: ["bubbles", { n: "fail", on: "move" }], front: (c, e) => { at(c, 540, 1270, 1, S(e.T, .3) * .08, () => { dave(c, { x: 0, y: 0, s: .58, t: 0, wear: ["swim"], pose: TIGHTP, face: { ...SHOCKF, pup: .6, mouth: "flat" } }); }); } }],
 };

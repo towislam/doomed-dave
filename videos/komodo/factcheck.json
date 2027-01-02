@@ -1,24 +1,14 @@
 {
- "script": "9295b076c4875b42",
- "pass": false,
+ "script": "cd6c4b608cbe5cf4",
+ "pass": true,
  "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
- "problems": [
-  {
-   "line": "end",
-   "problem": "The closing line tells viewers as a fact that you can hide from a grown Komodo dragon in a tree. The evidence only says that as the dragon matures its size makes climbing 'impractical'. That is weaker than 'safe'. The same source says it can stand on its hind legs and use its tail as a support to reach prey that is out of reach. A viewer could copy this as survival advice and climb a tree near a real dragon. The line also implies that baby dragons are a threat to a person, which no evidence supports. Babies eat insects and small prey, and the evidence says they live in trees to avoid the adults.",
-   "fix": "Grown dragons are too heavy to climb well. Babies are not. Follow Dave. He dies again tomorrow."
-  },
-  {
-   "line": "safe",
-   "problem": "'Dave is safe' presents the tree as real protection from an adult dragon. The evidence does not support that, because it says climbing is impractical for adults, not impossible, and it describes them reaching up on their hind legs. It is a set-up for the joke, but with the ending as it stands the video never corrects it.",
-   "fix": "Dave is out of reach, for now. He has a little rest."
-  }
- ],
+ "problems": [],
  "notes": [
-  "'As fast as a bike' for 20 km/h (about 12 mph) is a normal speech comparison and is fine.",
-  "'Too big to climb well' matches 'its great size makes climbing impractical'.",
-  "The social posts are fine. The YouTube title matches what the video shows.",
-  "Once the end line is fixed, check that the video itself does not show the dragon failing to reach Dave in a way that suggests a tree is a guaranteed refuge."
+  "Line 'run': 'as fast as a bike' is a loose comparison for the sourced 'up to 20 km/h'. Bikes vary, but 20 km/h is a normal cycling speed, so this is fair. 'As fast as a bike' would be stricter-proof if it said 'as fast as someone on a bike'.",
+  "Line 'tree': 'too big to climb well' matches the source ('its great size makes climbing impractical' for adults). 'The dragon stays on the ground' is cartoon story, not a claim about the real world.",
+  "Line 'baby': 'baby dragons are small' is general knowledge, and the source backs the tree-dwelling. 'Young' is closer to the source than 'baby', but 'baby' is normal in speech.",
+  "The ending 'But its babies can.' is a complete sentence and it resolves the question in the title, so the video does not feel cut off.",
+  "Posts match what the video shows. The Instagram line 'Run or climb: what would you do?' is a light engagement question in a cartoon setting, not dangerous advice."
  ]
 }

@@ -1,20 +1,21 @@
 {
  "id": "neptune",
  "pass": true,
- "checked": "2026-12-31T03:18:13.519Z",
+ "checked": "2027-01-02T16:45:28.637Z",
  "problems": [],
  "info": {
-  "seconds": 43.5,
-  "mb": 14.2,
-  "longestShot": 2.6,
-  "averageShot": 1.6,
-  "firstSecondMovement": 69.6,
-  "loudness": -14.9,
-  "peak": -2.2,
-  "wordsHeard": 0.964,
-  "captionOffset": 0.09,
-  "captionOffset95": 0.22
+  "seconds": 38.9,
+  "mb": 11.9,
+  "longestShot": 3.8,
+  "averageShot": 2.2,
+  "wordsPerMinute": 143,
+  "firstSecondMovement": 30,
+  "loudness": -14.1,
+  "peak": -2,
+  "wordsHeard": 0.978,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.29
  },
- "video": "48d4c948786ee1331cf48b77",
- "text": "cdd0c375ce08dd26"
+ "video": "c0e3c0c13c3067ee44c14620",
+ "text": "f7beed6e91aac6ac"
 }

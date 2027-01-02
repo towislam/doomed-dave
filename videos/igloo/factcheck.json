@@ -1,12 +1,15 @@
 {
- "script": "9812bc1427c847dc",
+ "script": "e03266d22f734a2f",
  "pass": true,
  "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The script is supported by the evidence. Snow's trapped air pockets make it an insulator, and with about -45 °C outside, an igloo warmed by body heat alone can reach -7 to 16 °C inside. The line 'still chilly, but much warmer than outside' matches that range.",
-  "The YouTube description says 'why is it warm inside an igloo?', which is a little stronger than the video's 'still chilly, but much warmer'. Consider 'why is it so much warmer inside an igloo?'. The TikTok caption 'keeps you warm' has the same small issue. Neither is misleading enough to fail.",
-  "The coat comparison and Dave's stuck face are general-knowledge analogy and cartoon joke. The ending is a complete sentence, and the video answers its opening question."
+  "All the real-world claims match the evidence. The -45 outside, the air pockets acting as insulation, the inside being warmed by body heat alone, and 'much warmer than outside' (about -7 to 16 °C inside) are all in the source.",
+  "'It's still chilly' is a good, honest wording, because the source range starts below freezing.",
+  "The line 'It keeps your own heat in' is correctly stated as the mechanism, and the ending is a complete sentence with a finished story.",
+  "The stuck-face gag is an obvious cartoon joke. Snow walls do not freeze to skin the way frozen metal can, so it is unlikely to encourage copying.",
+  "The titles and captions match what the video shows. The 'no heating bill' and 'The heating is Dave' lines are clear jokes.",
+  "The only source is Wikipedia. It is adequate for these simple claims, but a second source such as a museum or science page would be stronger if available."
  ]
 }

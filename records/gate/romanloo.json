@@ -1,20 +1,21 @@
 {
  "id": "romanloo",
  "pass": true,
- "checked": "2026-12-31T03:17:29.866Z",
+ "checked": "2027-01-02T16:39:55.145Z",
  "problems": [],
  "info": {
-  "seconds": 43.1,
-  "mb": 14.2,
-  "longestShot": 2.5,
-  "averageShot": 1.7,
-  "firstSecondMovement": 81,
-  "loudness": -14.2,
-  "peak": -2.1,
-  "wordsHeard": 0.986,
-  "captionOffset": 0.08,
-  "captionOffset95": 0.2
+  "seconds": 37.1,
+  "mb": 11.1,
+  "longestShot": 3.7,
+  "averageShot": 2.3,
+  "wordsPerMinute": 159,
+  "firstSecondMovement": 53.7,
+  "loudness": -14.1,
+  "peak": -2.3,
+  "wordsHeard": 0.969,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.27
  },
- "video": "0fdafa04f037d2a2679d9072",
- "text": "b498bc17592b7526"
+ "video": "f999178b18062442e42b18c3",
+ "text": "21616cfdaaccd49d"
 }

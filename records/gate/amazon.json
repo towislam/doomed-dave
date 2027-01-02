@@ -1,20 +1,21 @@
 {
  "id": "amazon",
  "pass": true,
- "checked": "2026-12-28T03:18:09.753Z",
+ "checked": "2027-01-02T16:43:24.226Z",
  "problems": [],
  "info": {
-  "seconds": 44.6,
-  "mb": 16,
-  "longestShot": 3.3,
-  "averageShot": 1.9,
-  "firstSecondMovement": 57.3,
-  "loudness": -14.1,
-  "peak": -2.3,
-  "wordsHeard": 0.938,
-  "captionOffset": 0.1,
-  "captionOffset95": 0.31
+  "seconds": 35.1,
+  "mb": 8.5,
+  "longestShot": 3.6,
+  "averageShot": 2.3,
+  "wordsPerMinute": 162,
+  "firstSecondMovement": 46.7,
+  "loudness": -14.6,
+  "peak": -2.1,
+  "wordsHeard": 1,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.24
  },
- "video": "db6657ab6f7546ab7a9d8518",
- "text": "8f4c78403de85934"
+ "video": "3075c0e45b3313163944e782",
+ "text": "de33a780afba253c"
 }

@@ -1,34 +1,28 @@
 {
- "words": "d7144ab7046022d2",
- "pass": false,
+ "words": "8ecddd20b1c8952f",
+ "pass": true,
  "checked": "2027-01-02",
- "problems": [
-  "a new viewer got something else from it: \"A stick man builds a snow house to stay warm, and the video explains that snow keeps your body heat in.\" / \"Snow houses keep your own body heat inside, so they are warmer than outside.\" (Viewer missed the key reason: snow is full of air (insulation); only said it keeps body heat in.)"
- ],
- "about": "A stick man builds a snow house to stay warm, and the video explains that snow keeps your body heat in.",
- "learned": "Snow houses keep your own body heat inside, so they are warmer than outside.",
+ "problems": [],
+ "about": "A stick man builds a snow house to stay warm, and it works because the snow keeps his own body heat in.",
+ "learned": "An igloo keeps you warm by holding in your own body heat, not by making heat.",
  "topics": 1,
  "confusing": [
   {
-   "line": "Snow is full of tiny holes, with air inside. That stops the heat from getting out.",
-   "why": "Bit hard to picture, and 'heat getting out' comes before I know the heat source"
+   "line": "Snow is full of tiny holes, with air inside. That keeps a lot of the heat in.",
+   "why": "Why would holes help? Hard to picture"
   },
   {
    "line": "It works like a thick winter coat.",
-   "why": "Comparison comes fast, I must connect it to the snow holes myself"
+   "why": "Coat comparison comes fast, no time to link it"
   },
   {
    "line": "Dave is so happy that he hugs the wall. Now his face is stuck.",
-   "why": "Sudden joke, not clear why his face is stuck (wet skin freezing?) and it is not explained"
-  },
-  {
-   "line": "So the snow doesn't warm you. It keeps your own heat in.",
-   "why": "'Doesn't warm you' seems to contradict the title and 'much warmer'; I must think to reconcile"
+   "why": "Sudden joke, unclear why face is stuck"
   }
  ],
  "easy": 7,
  "same": {
-  "same": false,
-  "why": "Viewer missed the key reason: snow is full of air (insulation); only said it keeps body heat in."
+  "same": true,
+  "why": "Both say snow traps the person's own body heat rather than creating heat."
  }
 }

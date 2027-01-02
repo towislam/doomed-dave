@@ -1,20 +1,21 @@
 {
  "id": "pluto",
  "pass": true,
- "checked": "2027-01-01T03:21:07.914Z",
+ "checked": "2027-01-02T16:43:37.955Z",
  "problems": [],
  "info": {
-  "seconds": 44.2,
-  "mb": 11.2,
-  "longestShot": 2.7,
-  "averageShot": 1.8,
-  "firstSecondMovement": 75.6,
-  "loudness": -14.8,
-  "peak": -2.1,
-  "wordsHeard": 0.957,
-  "captionOffset": 0.09,
-  "captionOffset95": 0.22
+  "seconds": 39.4,
+  "mb": 9.1,
+  "longestShot": 4.3,
+  "averageShot": 2.5,
+  "wordsPerMinute": 161,
+  "firstSecondMovement": 17.7,
+  "loudness": -14.6,
+  "peak": -2,
+  "wordsHeard": 0.962,
+  "captionOffset": 0.12,
+  "captionOffset95": 0.25
  },
- "video": "0158317da15a241bbbe8e02f",
- "text": "65d99d8a756d8516"
+ "video": "80058e93638c22a4b4fe6685",
+ "text": "6d56bc4fc94abb64"
 }

@@ -39,7 +39,7 @@
 
 ### Clear Shorts (owner, 2 Jan 2027; replaces the Short structure above)
 - The owner reported that viewers did not understand the videos. Measured: the newest Shorts had about 140 words at about 190 words a minute (the first ones about 110 to 125), several side stories, and a clock that went up and down. A stranger test gave them 3 to 6 out of 10.
-- New Shorts: one question everybody would ask, one answer, in order of time, 65 to 110 words, calm voice, whole phrases in the captions, one main place, a clock only when the story gives a time. Details in `prompts/make-video.md`. First one: `videos/lava`.
+- New Shorts: one question everybody would ask, one answer, in order of time, 65 to 110 words, calm voice, whole phrases in the captions, one main place, a clock only when the story gives a time. The gate therefore accepts a clear Short without a clock since 2 Jan 2027; every other video still needs one. On 2 Jan 2027 the owner said: change all 11 waiting Shorts, post only the new style. Details in `prompts/make-video.md`. First one: `videos/lava`.
 - Before a Short is made, a fresh Claude session hears only the words and must retell them correctly. If it cannot, the Short is not made.
 - Not proven yet that this brings more views. Compare the first 10 with the older ones at the same age.
 
@@ -109,3 +109,4 @@ All times are UK time (Europe/London, so they follow the clock changes).
 - Instagram, TikTok, Facebook: a short, funny caption that starts with a hook, one question for comments, 3-5 hashtags that really fit the video.
 - No misleading hashtags, no begging for likes, no repeated hashtag block on every post.
 - The quality gate checks spelling, length limits, and facts.
+- Only `tests/publishing.mjs` and `tests/results.mjs` are automatic tests. The other files in `tests/` are one-time set-up helpers: `youtube.mjs` opens a sign-in page and `telegram.mjs` sends the owner a message. Never run the whole folder.

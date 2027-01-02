@@ -1,20 +1,21 @@
 {
  "id": "hippo",
  "pass": true,
- "checked": "2026-12-29T03:16:19.283Z",
+ "checked": "2027-01-02T16:42:32.699Z",
  "problems": [],
  "info": {
-  "seconds": 45,
-  "mb": 11.7,
-  "longestShot": 2.8,
-  "averageShot": 1.7,
-  "firstSecondMovement": 65.1,
-  "loudness": -14.1,
-  "peak": -1.9,
-  "wordsHeard": 0.978,
-  "captionOffset": 0.1,
-  "captionOffset95": 0.24
+  "seconds": 33.7,
+  "mb": 7.8,
+  "longestShot": 3.7,
+  "averageShot": 2.1,
+  "wordsPerMinute": 157,
+  "firstSecondMovement": 74.6,
+  "loudness": -13.8,
+  "peak": -2.3,
+  "wordsHeard": 0.977,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.27
  },
- "video": "e1e845d7860b9dd0192b736e",
- "text": "18b811bc26de5503"
+ "video": "c69dd6515a625c73cd9aa0d5",
+ "text": "8ee9b637e7a5b837"
 }

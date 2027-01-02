@@ -1,20 +1,21 @@
 {
  "id": "komodo",
  "pass": true,
- "checked": "2026-12-30T03:28:15.907Z",
+ "checked": "2027-01-02T16:43:56.724Z",
  "problems": [],
  "info": {
-  "seconds": 44.9,
-  "mb": 12.4,
-  "longestShot": 3.3,
-  "averageShot": 1.6,
-  "firstSecondMovement": 50.9,
-  "loudness": -14.2,
-  "peak": -2.1,
-  "wordsHeard": 0.986,
-  "captionOffset": 0.08,
-  "captionOffset95": 0.21
+  "seconds": 36.1,
+  "mb": 9.3,
+  "longestShot": 3.7,
+  "averageShot": 2.3,
+  "wordsPerMinute": 160,
+  "firstSecondMovement": 42.7,
+  "loudness": -14.9,
+  "peak": -2.4,
+  "wordsHeard": 0.99,
+  "captionOffset": 0.11,
+  "captionOffset95": 0.26
  },
- "video": "b068376ac30b0a57412bf5a0",
- "text": "e6f329f7b9b2c919"
+ "video": "eda3254c238fe540cbda23d9",
+ "text": "cd6c4b608cbe5cf4"
 }

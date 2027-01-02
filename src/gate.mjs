@@ -41,7 +41,7 @@ export function checkText(id) {
   const f = `videos/${id}/sources-check.json`; if (!existsSync(ROOT + f)) bad.push("sources were never opened and checked"); else { const c = readJson(f); if (c.sources !== sha(JSON.stringify(src))) bad.push("sources changed after they were checked"); for (const [k, v] of Object.entries(c.results)) if (v !== "found") bad.push(`source ${k}: ${v}`); }
   const fc = `videos/${id}/factcheck.json`; if (!existsSync(ROOT + fc)) bad.push("no separate fact check"); else { const c = readJson(fc); if (c.script !== scriptHash(id)) bad.push("text changed after the fact check"); if (c.pass !== true) bad.push("fact check failed: " + (c.problems ?? []).map(p => p.problem ?? p).join("; ")); }
   if (!/\b(you|your|you're)\b/i.test(s.lines[0].say)) bad.push('first line does not say "you"'); if (toks(s.lines[0].say).length > 22) bad.push("first line is too long");
-  bad.push(...ending(s.lines.at(-1).say)); if (s.lines.length < 6) bad.push("script too short"); if (!s.clock?.length) bad.push("no survival clock"); if (!/dave/i.test(s.lines.map(l => l.say).join(" "))) bad.push("Dave is missing");
+  bad.push(...ending(s.lines.at(-1).say)); if (s.lines.length < 6) bad.push("script too short"); if (!s.clock?.length && !s.clear) bad.push("no survival clock"); /* clear Shorts show it only when the story gives a time, see DECISIONS.md */ if (!/dave/i.test(s.lines.map(l => l.say).join(" "))) bad.push("Dave is missing");
   bad.push(...checkClear(id));
   // too close to an earlier video?
   const mine = toks(s.lines.map(l => spoken(l.say)).join(" ").replace(/dave has a plan/gi, "")), g = grams(mine, 4);

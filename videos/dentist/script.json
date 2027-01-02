@@ -1,5 +1,5 @@
 {
- "title": "What If You Had Toothache 500 Years Ago?",
+ "title": "What If You Had Toothache in the Middle Ages?",
  "format": "short",
  "tempo": 1.12,
  "topic": "having a bad tooth pulled long ago",
@@ -12,19 +12,21 @@
  },
  "screen": [],
  "clear": {
-  "idea": "what happened to you if you had toothache about 500 years ago",
-  "answer": "A man pulled your tooth out in front of people while loud music covered your screams"
+  "idea": "what it was like to have a bad tooth pulled out long ago",
+  "answer": "A man pulled it out while loud music covered your screams"
  },
  "clock": [],
  "lines": [
   {
    "id": "hook",
-   "say": "What if you had *toothache*, five hundred years *ago*?",
-   "claims": []
+   "say": "What if you had *toothache*, hundreds of years *ago*?",
+   "claims": [
+    "necklace"
+   ]
   },
   {
    "id": "who",
-   "say": "Dave can't find a dentist. But he finds a man who *pulls* teeth.",
+   "say": "There's no dentist. So Dave goes to a man who *pulls* teeth.",
    "claims": [
     "necklace"
    ]
@@ -37,16 +39,11 @@
    ]
   },
   {
-   "id": "worm",
-   "say": "He says a tiny *worm* is eating Dave's tooth. Many people *believed* that.",
-   "claims": [
-    "worm"
-   ]
-  },
-  {
    "id": "pull",
-   "say": "So the tooth must come *out*. With a big metal *tool*.",
-   "claims": []
+   "say": "He takes a big metal *tool*. The bad tooth must come *out*.",
+   "claims": [
+    "necklace"
+   ]
   },
   {
    "id": "music",

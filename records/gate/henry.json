@@ -1,20 +1,21 @@
 {
  "id": "henry",
  "pass": true,
- "checked": "2027-01-02T03:17:29.292Z",
+ "checked": "2027-01-02T16:42:59.588Z",
  "problems": [],
  "info": {
-  "seconds": 43.9,
-  "mb": 12.2,
-  "longestShot": 2.9,
-  "averageShot": 1.9,
-  "firstSecondMovement": 47.3,
-  "loudness": -14.4,
-  "peak": -2.3,
-  "wordsHeard": 0.974,
-  "captionOffset": 0.08,
-  "captionOffset95": 0.18
+  "seconds": 35.8,
+  "mb": 7.4,
+  "longestShot": 3.2,
+  "averageShot": 2.2,
+  "wordsPerMinute": 159,
+  "firstSecondMovement": 33.9,
+  "loudness": -14.2,
+  "peak": -2.1,
+  "wordsHeard": 1,
+  "captionOffset": 0.1,
+  "captionOffset95": 0.26
  },
- "video": "5e34b8207950476cf8e2a0ba",
- "text": "1f2d73e5ce5e4a87"
+ "video": "2ffa4817381281cf95903e89",
+ "text": "9f3daa13eb12c8c4"
 }

@@ -1,34 +1,28 @@
 {
- "words": "f808b9255ffb9aee",
- "pass": false,
+ "words": "f92ee05e113ef4f0",
+ "pass": true,
  "checked": "2027-01-02",
- "problems": [
-  "a new viewer got something else from it: \"A cartoon man with a toothache goes to a man who pulls teeth long ago, and it hurts but the loud music hides his scream.\" / \"Long ago, a tooth puller used loud music so nobody could hear people scream.\" (Missed that it's about toothache 500 years ago; the viewer got the music-covers-screams detail but framed it as a tooth puller's trick, not what happened to you with toothache)"
- ],
- "about": "A cartoon man with a toothache goes to a man who pulls teeth long ago, and it hurts but the loud music hides his scream.",
- "learned": "Long ago, a tooth puller used loud music so nobody could hear people scream.",
+ "problems": [],
+ "about": "Dave has a toothache in the old days and a man pulls his tooth while a loud band covers his screaming.",
+ "learned": "In the old days, a band played loud music so nobody could hear people scream while their tooth was pulled.",
  "topics": 1,
  "confusing": [
-  {
-   "line": "He says a tiny worm is eating Dave's tooth. Many people believed that.",
-   "why": "Worm in a tooth is odd, and 'many people believed' needs thinking"
-  },
-  {
-   "line": "So the tooth must come out. With a big metal tool.",
-   "why": "'Tool' is vague, I have to guess what it is"
-  },
   {
    "line": "Then a band starts to play. Very loud.",
    "why": "Band appears from nowhere, no reason given yet"
   },
   {
-   "line": "Now it's on the necklace.",
-   "why": "Have to remember the necklace from earlier"
+   "line": "The man wears a necklace. It's made of other people's teeth.",
+   "why": "Unclear why this matters until the end"
+  },
+  {
+   "line": "So that's what you got for toothache. A man with a big tool, and very loud music.",
+   "why": "Vague 'that's what you got', feels like a flat ending"
   }
  ],
  "easy": 8,
  "same": {
-  "same": false,
-  "why": "Missed that it's about toothache 500 years ago; the viewer got the music-covers-screams detail but framed it as a tooth puller's trick, not what happened to you with toothache"
+  "same": true,
+  "why": "Tooth pulled while loud music covered screams"
  }
 }

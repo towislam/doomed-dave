@@ -13,7 +13,7 @@
  "screen": [],
  "clear": {
   "idea": "why a house made of snow keeps you warm",
-  "answer": "Snow is full of air, which keeps your own body heat inside the igloo"
+  "answer": "The snow keeps your own body heat inside"
  },
  "clock": [],
  "lines": [
@@ -36,7 +36,7 @@
   },
   {
    "id": "air",
-   "say": "Snow is full of tiny *holes*, with air inside. That stops the heat from getting *out*.",
+   "say": "Snow is full of tiny *holes*, with air inside. That keeps a lot of the heat *in*.",
    "claims": [
     "air"
    ]

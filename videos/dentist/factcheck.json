@@ -1,15 +1,16 @@
 {
- "script": "84251dbe552e94f4",
+ "script": "07bebaa5594e723d",
  "pass": true,
  "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The necklace line is supported by the humanprogress.org quote: a necklace of extracted human teeth was standard regalia for itinerant tooth-drawers in the medieval period.",
-  "The worm line says 'Many people believed that', which matches the source's 'a common belief' about tooth worms in the Middle Ages.",
-  "The loud band is supported by 'the blare of horn and beating of drum will drown out their cries'. Calling it 'a band' is a fair cartoon simplification.",
-  "'Five hundred years ago' is roughly the 1520s, at the very end of the medieval period. The sources describe the medieval period and 17th-century Scotland, so the timing is loose but acceptable. You could say 'hundreds of years ago' if you want to be safer.",
-  "The Facebook hashtag #toothfairy has nothing to do with the video. It is harmless, but a more relevant tag would be better.",
-  "The last line, 'So that's what you got for toothache', is a complete sentence and the story has a clear ending. It does not depend on the video looping."
+  "The necklace of pulled teeth is supported by the humanprogress.org source, which says it was standard regalia for travelling tooth-drawers by the medieval period.",
+  "The line about music covering Dave's scream is supported by \"the blare of horn and beating of drum will drown out their cries\". The source says horn and drum, and the video says \"band\", which is close enough. Two details come from beyond the Middle Ages: the quote is from a general description of tooth-drawers' stage shows, and the Scottish example is from the 17th century. The source still calls this \"the dentist's office of the Middle Ages\", so it is fine.",
+  "\"There's no dentist\" is a slight simplification, since barber-surgeons existed, but it is reasonable for a cartoon. \"A man who pulls teeth\" matches the evidence.",
+  "The final line ends on a fragment: \"A man with a big tool, and very loud music.\" It works as spoken style, and the story is complete, so this is not a failure. A cleaner option would be: \"So that's what you got for toothache: a man with a big tool, and very loud music.\" or \"So for toothache, you got a man with a big tool, and very loud music.\"",
+  "The Facebook hashtag #toothfairy has nothing to do with the video. Consider swapping it for #toothache or #dentalhistory.",
+  "The \"worm\" evidence is not used by any line, so it is harmless.",
+  "No survival time is given, nothing is gory, and there is no copyable danger or medical advice. The spelling is British and correct."
  ]
 }
