@@ -1,36 +1,77 @@
 {
- "title": "Never Take a Candle Into a Roman Toilet",
+ "title": "How Did Romans Wipe Their Bottoms?",
  "format": "short",
- "tempo": 1.42,
- "topic": "using a public toilet in ancient Rome",
+ "tempo": 1.12,
+ "topic": "wiping in a public toilet in ancient Rome",
  "accent": "#FFD84D",
- "music": { "seed": 577, "bpm": 112, "root": 44, "mood": "silly" },
- "screen": ["a row of Romans sitting on a long stone bench with holes", "a painting of the goddess Fortuna on the wall", "a rat and a snake looking out of a toilet hole", "flames shooting out of a toilet under Dave", "Dave with a sponge on a stick", "the label Dave in History, part 4"],
- "daveSurvives": true,
- "loop": {
-  "stakes": "Dave really has to go, and he can hold it for about twenty seconds",
-  "question": "Why is the goddess of luck painted on a toilet wall?",
-  "headFake": "The wet sponge puts out the fire and Dave thanks the goddess for his luck, but it is the sponge everybody wiped with",
-  "nextHook": "The candle shows him the rats, and in the same moment it finds the gas"
+ "music": {
+  "seed": 577,
+  "bpm": 100,
+  "root": 44,
+  "mood": "silly"
  },
- "clock": [
-  { "line": "hold", "on": "twenty", "v": 20, "rate": 1 },
-  { "line": "rats", "on": "rats", "v": 10, "hit": true, "rate": 0.6 },
-  { "line": "gas", "on": "flames", "v": 3, "hit": true, "rate": 0.25 },
-  { "line": "save", "on": "saved", "v": 20, "gain": true, "label": "SAVED!", "rate": 0 }
- ],
+ "screen": [],
+ "clear": {
+  "idea": "how people in ancient Rome wiped after the toilet",
+  "answer": "Romans wiped with a sponge on a stick, and everybody shared the same one"
+ },
+ "clock": [],
  "lines": [
-  { "id": "hook", "say": "Don't sit *down*! Something's *moving* under your Roman toilet.", "claims": [] },
-  { "id": "go", "say": "But Dave really, *really* has to go.", "claims": [] },
-  { "id": "hold", "say": "We'd guess he can hold it for *twenty* seconds. So why is the goddess of *luck* painted on the wall?", "claims": ["luck"], "estimate": true },
-  { "id": "seats", "say": "There's no *privacy*. One of these had seats for *twenty*. Dave says hello to *everybody*.", "claims": ["seats", "close"] },
-  { "id": "rats", "say": "Then something says hello to *Dave*. *Rats* and *snakes* could come up from the sewer.", "claims": ["rats"] },
-  { "id": "candle", "say": "It's too *dark* to see them. So he gets a *candle*.", "claims": ["dark"] },
-  { "id": "gas", "say": "*Terrible* idea. The waste gives off *gas*. Some toilets are said to have shot out *flames*.", "claims": ["flames"], "pause": 0.3 },
-  { "id": "why", "say": "*That's* why you'd want some luck.", "claims": ["guard"] },
-  { "id": "fire", "say": "Now Dave's *bottom* is on fire. He needs something *wet*!", "claims": [] },
-  { "id": "save", "say": "He *grabs* it. He *sits* on it. He's *saved*! Thank you, goddess of luck.", "claims": [], "pause": 0.4 },
-  { "id": "sponge", "say": "Except, that's the *sponge*. The Romans had no toilet *paper*.", "claims": ["sponge"] },
-  { "id": "end", "say": "They had *that*. And they probably *shared* it.", "claims": ["shared"], "estimate": true }
+  {
+   "id": "hook",
+   "say": "You're in ancient *Rome*, in a public *toilet*. How do you *wipe*?",
+   "claims": []
+  },
+  {
+   "id": "paper",
+   "say": "Dave looks for toilet *paper*. There isn't *any*.",
+   "claims": [
+    "shared"
+   ]
+  },
+  {
+   "id": "sit",
+   "say": "He sits down anyway. Right *next* to other people. Very *close*.",
+   "claims": [
+    "close"
+   ]
+  },
+  {
+   "id": "sponge",
+   "say": "Then he finds a *sponge* on a stick. The Romans *wiped* with it.",
+   "claims": [
+    "sponge"
+   ]
+  },
+  {
+   "id": "soft",
+   "say": "Dave tries it. It's *soft*. He likes it!",
+   "claims": []
+  },
+  {
+   "id": "hand",
+   "say": "Then the man next to him holds out his *hand*. He wants the *sponge*.",
+   "claims": []
+  },
+  {
+   "id": "share",
+   "say": "Because you have to *share* it. With *everybody* here.",
+   "claims": [
+    "shared"
+   ]
+  },
+  {
+   "id": "face",
+   "say": "Dave wishes he didn't *know* that.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "So in a Roman public *toilet*, you wiped with a *sponge* on a stick. A *shared* one.",
+   "claims": [
+    "sponge",
+    "shared"
+   ]
+  }
  ]
 }

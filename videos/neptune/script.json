@@ -1,36 +1,81 @@
 {
- "title": "Your Birthday Cake vs the Winds of Neptune",
+ "title": "What If You Landed on Neptune?",
  "format": "short",
- "tempo": 1.4,
- "topic": "a birthday party on the planet Neptune",
+ "tempo": 1.12,
+ "topic": "trying to stand on Neptune",
  "accent": "#FFE45C",
- "music": { "seed": 661, "bpm": 122, "root": 46, "mood": "silly" },
- "screen": ["a birthday cake flying through blue clouds", "Dave in a spacesuit helmet and a party hat", "diamonds falling like rain", "Dave frozen in a block of ice", "the cake flying round the whole planet", "the label Dave in Space, part 4"],
- "daveSurvives": false,
- "loop": {
-  "stakes": "It's Dave's birthday, he hasn't made his wish, and his suit may last about ten minutes",
-  "question": "Will he ever catch his own birthday cake?",
-  "headFake": "He touches the icing and freezes, so the cake seems gone for good, but the wind brings it right round the planet and into his face",
-  "nextHook": "The wind that keeps the cake away also carries Dave, and in the same moment he sinks towards the diamonds"
+ "music": {
+  "seed": 661,
+  "bpm": 100,
+  "root": 46,
+  "mood": "silly"
  },
- "clockScale": "log",
- "clock": [
-  { "line": "clock", "on": "ten", "v": 600, "rate": 1 },
-  { "line": "cold", "on": "minus", "v": 120, "hit": true, "rate": 1 },
-  { "line": "touch", "on": "freezes", "v": 0, "hit": true, "label": "FROZEN" }
- ],
+ "screen": [],
+ "clear": {
+  "idea": "what happens if you try to land on Neptune",
+  "answer": "You cannot stand on Neptune: there is no ground, you freeze and the wind blows you away"
+ },
+ "clock": [],
  "lines": [
-  { "id": "hook", "say": "It's your *birthday* on *Neptune*. And your cake just blew *away*.", "claims": [] },
-  { "id": "want", "say": "But Dave hasn't made his *wish* yet. So he *jumps* after it.", "claims": [] },
-  { "id": "clock", "say": "We'd guess his suit lasts *ten* minutes. Can he catch a *cake* in the fastest winds of any *planet*?", "claims": ["wind"], "estimate": true },
-  { "id": "speed", "say": "They can blow at about *two thousand* kilometres an hour. That's faster than *sound*.", "claims": ["wind", "sonic"] },
-  { "id": "same", "say": "But the wind's got *Dave* too. So the cake stays just out of *reach*.", "claims": [] },
-  { "id": "cold", "say": "It's about *minus* two hundred degrees. Now he's wishing for *socks*.", "claims": ["cold"] },
-  { "id": "gems", "say": "Far below, it may be raining *diamonds*. Dave doesn't *care*. He wants *cake*.", "claims": ["gems"] },
-  { "id": "touch", "say": "He *stretches*. He touches the *icing*. And he *freezes*.", "claims": [], "pause": 0.4 },
-  { "id": "gone", "say": "Off goes the cake, right round the *planet*.", "claims": [] },
-  { "id": "return", "say": "At that speed, it's back in about *three* days.", "claims": ["wind", "size"], "estimate": true },
-  { "id": "splat", "say": "*Happy* birthday, Dave.", "claims": [] },
-  { "id": "follow", "say": "Follow Dave. His next birthday here is in a hundred and sixty-five *years*.", "claims": ["year"] }
+  {
+   "id": "hook",
+   "say": "What happens if you land on *Neptune*?",
+   "claims": []
+  },
+  {
+   "id": "ground",
+   "say": "Dave puts out his feet. But there's no *ground*! Neptune is mostly gas and *liquid*.",
+   "claims": [
+    "solid"
+   ]
+  },
+  {
+   "id": "fall",
+   "say": "So he falls into the *clouds*. And he keeps *falling*.",
+   "claims": [
+    "solid"
+   ]
+  },
+  {
+   "id": "cold",
+   "say": "It's also very *cold*. About *minus* two hundred degrees.",
+   "claims": [
+    "cold"
+   ]
+  },
+  {
+   "id": "ice",
+   "say": "Now Dave is an ice *cube*.",
+   "claims": []
+  },
+  {
+   "id": "wind",
+   "say": "Then the *wind* comes. It's the fastest wind of any *planet*.",
+   "claims": [
+    "wind"
+   ]
+  },
+  {
+   "id": "plane",
+   "say": "It blows about *twice* as fast as a passenger *plane*.",
+   "claims": [
+    "wind",
+    "plane"
+   ]
+  },
+  {
+   "id": "wave",
+   "say": "Dave flies past. He tries to *wave*. He can't. He's *frozen*.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "So you can't *stand* on Neptune. You'd fall, you'd *freeze*, and you'd blow *away*.",
+   "claims": [
+    "solid",
+    "cold",
+    "wind"
+   ]
+  }
  ]
 }

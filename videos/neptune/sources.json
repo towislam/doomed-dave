@@ -1,8 +1,26 @@
 [
- { "id": "wind", "claim": "Neptune has the strongest sustained winds of any planet in the Solar System, up to about 2,100 km/h", "url": "https://en.wikipedia.org/wiki/Neptune", "quote": "the strongest sustained winds of any planet in the Solar System, as high as 2,100 km/h" },
- { "id": "sonic", "claim": "Neptune's winds are supersonic", "url": "https://science.nasa.gov/neptune/neptune-facts/", "quote": "Dark, cold, and whipped by supersonic winds" },
- { "id": "cold", "claim": "Where the pressure is the same as on Earth, it is about minus 201 degrees Celsius", "url": "https://en.wikipedia.org/wiki/Neptune", "quote": "the temperature is 72.00 K (-201.15 °C)" },
- { "id": "gems", "claim": "Deep inside, methane may turn into diamond crystals that rain down", "url": "https://en.wikipedia.org/wiki/Neptune", "quote": "the conditions may be such that methane decomposes into diamond crystals that rain downwards like hailstones" },
- { "id": "size", "claim": "Neptune's equatorial radius is 24,764 km, so once round is about 155,600 km: about 74 to 78 hours at 2,000 to 2,100 km/h, a little over three days", "url": "https://en.wikipedia.org/wiki/Neptune", "quote": "equatorial radius of 24,764 km" },
- { "id": "year", "claim": "A year on Neptune is about 165 Earth years", "url": "https://science.nasa.gov/neptune/neptune-facts/", "quote": "in about 165 Earth years" }
+ {
+  "id": "wind",
+  "claim": "Neptune has the strongest sustained winds of any planet in the Solar System, up to about 2,100 km/h",
+  "url": "https://en.wikipedia.org/wiki/Neptune",
+  "quote": "the strongest sustained winds of any planet in the Solar System, as high as 2,100 km/h"
+ },
+ {
+  "id": "cold",
+  "claim": "Where the pressure is the same as on Earth, it is about minus 201 degrees Celsius",
+  "url": "https://en.wikipedia.org/wiki/Neptune",
+  "quote": "the temperature is 72.00 K (-201.15 °C)"
+ },
+ {
+  "id": "solid",
+  "claim": "Neptune is mostly gases and liquids and has no well-defined solid surface",
+  "url": "https://en.wikipedia.org/wiki/Neptune",
+  "quote": "Being composed primarily of gases and liquids, it has no well-defined solid surface"
+ },
+ {
+  "id": "plane",
+  "claim": "A passenger plane cruises at about 900 km/h, so 2,100 km/h is over twice as fast",
+  "url": "https://en.wikipedia.org/wiki/Boeing_747",
+  "quote": "900 km/h) cruise speed"
+ }
 ]

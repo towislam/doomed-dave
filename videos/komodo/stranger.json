@@ -1,0 +1,28 @@
+{
+ "words": "650a212bff213702",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "A stick man climbs a tree to hide from a big lizard, but a baby lizard is already in the tree with him.",
+ "learned": "Baby Komodo dragons can climb trees, so a tree won't save you from them.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Dave runs. But for a short time, the dragon is as fast as a bike.",
+   "why": "the 'But' is odd after running, and the bike comparison is unclear"
+  },
+  {
+   "line": "It's too big to climb well.",
+   "why": "'It' could mean the tree or the dragon, I have to think"
+  },
+  {
+   "line": "And one is sitting right next to him.",
+   "why": "'one' means a baby dragon, but I only work it out after a moment"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer got that a tree isn't safe because baby Komodos climb; the big-lizard detail is consistent."
+ }
+}

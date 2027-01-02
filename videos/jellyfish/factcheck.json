@@ -1,15 +1,13 @@
 {
- "script": "64d0f6edd9a26d21",
+ "script": "9f4048f1d5aa58a9",
  "pass": true,
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "All the real-world claims are supported by the evidence. These are the 24 eyes, the near-transparent body, tentacles up to 3 m, most jellyfish drifting, swimming at about 4 knots (7.4 km/h, so 'about seven' is fair), pantyhose protecting against stings, green and leatherback turtles eating them, and plastic bags looking like jellyfish to turtles.",
-  "The tentacle length, transparency and turtle evidence is about the Australian box jellyfish (Chironex fleckeri), while the script says 'a box jellyfish'. This is acceptable for a short video.",
-  "The 'forty seconds' is clearly marked as a guess ('We'd guess').",
-  "'He's safe!' is marked as a joke and the turtle and shower-cap gag follows straight after. The posts all add a clear warning to stay out when signs are up and to call for help, so this is fine. The video itself never says tights alone are not enough, so keep the post warnings as they are.",
-  "The ending joke about the shower cap looking like a plastic bag is only implied, but it lands clearly and is followed by an allowed follow-line. The story is complete.",
-  "The title and captions match what the video shows."
+  "Line 'arms': the needles inject venom, not poison. 'Poison' is common in speech and not wrong enough to fail, but 'venom' is more exact: 'They shoot venom into your skin.'",
+  "Line 'why': 'only shoot when they feel skin' suggests touch triggers them, but the source says touch does not trigger them. Chemicals on skin do. Suggested wording: 'The needles only fire when they sense skin. And tights aren't skin!'",
+  "Line 'this': the source says stings from some species are 'often fatal'. 'Can kill you with one sting' is fair, but do not strengthen it further.",
+  "The last line says tights 'can help', which matches the source and avoids promising full protection. The posts add a warning to follow beach signs, which is good. The video itself has no safety line, so adding a short one would make it safer, but it is not required."
  ]
 }

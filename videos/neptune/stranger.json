@@ -1,0 +1,32 @@
+{
+ "words": "8e502dc5d0dfc881",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Dave, a stick man, lands on Neptune and falls, freezes, and gets blown away, so you can't stand on it.",
+ "learned": "You can't stand on Neptune because it has no ground, it's freezing, and the wind is very fast.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Neptune is mostly gas and liquid.",
+   "why": "hard words, no picture of what that means"
+  },
+  {
+   "line": "About minus two hundred degrees.",
+   "why": "no unit, minus two hundred of what"
+  },
+  {
+   "line": "Now Dave is an ice cube.",
+   "why": "jumps from cold to ice cube with no link"
+  },
+  {
+   "line": "It blows about twice as fast as a passenger plane.",
+   "why": "unclear if that is a real number, hard to picture"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer got all three: no ground, freezing, fast wind, so can't stand on it"
+ }
+}

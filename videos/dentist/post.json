@@ -1,6 +1,44 @@
 {
- "youtube": { "title": "Your Medieval Dentist Wears a Necklace of Teeth", "description": "What did a medieval dentist do about toothache? First the smoke, then the worms, then the brass band. Dave just wanted his pie.\n\nDave in History, part 5.", "hashtags": ["#Shorts", "#middleages", "#history"], "tags": ["medieval dentist", "middle ages", "tooth worm", "medieval medicine", "history of dentistry", "history facts", "cartoon"] },
- "instagram": { "caption": "If your medieval dentist brings a drummer, leave.\n\nDave in History, part 5. Would you have believed the worms?", "hashtags": ["#medieval", "#middleages", "#dentist", "#stickman"] },
- "tiktok": { "caption": "Five stars for the music, one star for everything else. Dave in History, part 5. What would you do for a slice of pie?", "hashtags": ["#medievaltiktok", "#dentist", "#toothache", "#animation"] },
- "facebook": { "caption": "Be kind to your dentist this week. In the Middle Ages, yours might have worn a necklace of teeth.\n\nWho do you know that needs to see this before their next check-up? This is Dave in History, part 5.", "hashtags": ["#medievalhistory", "#dentisthumour", "#funnyhistory"] }
+ "youtube": {
+  "title": "What If You Had Toothache 500 Years Ago?",
+  "description": "No dentist, no quiet waiting room. Dave has a bad tooth, and the man who can help is wearing a very worrying necklace.",
+  "hashtags": [
+   "#Shorts",
+   "#dentist",
+   "#historyfacts"
+  ],
+  "tags": [
+   "history of dentistry",
+   "medieval dentist",
+   "toothache",
+   "history facts",
+   "what if"
+  ]
+ },
+ "instagram": {
+  "caption": "Say thank you to your dentist today.\n\nWould you go to this man, or keep the toothache?",
+  "hashtags": [
+   "#dentist",
+   "#historyfacts",
+   "#middleages",
+   "#toothache"
+  ]
+ },
+ "tiktok": {
+  "caption": "Toothache, hundreds of years ago. Could you have done this with a band playing?",
+  "hashtags": [
+   "#dentist",
+   "#historytok",
+   "#medieval",
+   "#toothache"
+  ]
+ },
+ "facebook": {
+  "caption": "That necklace should have been a clue, Dave.\n\nWho do you know that hates going to the dentist?",
+  "hashtags": [
+   "#dentistlife",
+   "#medievalhistory",
+   "#toothfairy"
+  ]
+ }
 }

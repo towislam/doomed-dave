@@ -1,6 +1,44 @@
 {
- "youtube": { "title": "Pluto Has a Giant Heart. Dave Has Bad News.", "description": "Why is Pluto not a planet any more? Dave is only the postman. He should have checked the letter first.\n\nDave in Space, part 5.", "hashtags": ["#Shorts", "#pluto", "#space"], "tags": ["pluto", "why is pluto not a planet", "dwarf planet", "pluto heart", "new horizons", "space facts", "cartoon"] },
- "instagram": { "caption": "Some news should really come with a hug.\n\nDave in Space, part 5. Is Pluto still a planet to you?", "hashtags": ["#pluto", "#dwarfplanet", "#spacefacts", "#stickman"] },
- "tiktok": { "caption": "The postman always freezes once. Dave in Space, part 5. Team planet or team dwarf planet?", "hashtags": ["#pluto", "#spacetok", "#planets", "#animation"] },
- "facebook": { "caption": "Dave flew all that way to deliver one envelope, and now nobody is smiling.\n\nDid you learn about nine planets at school, or eight? This is Dave in Space, part 5.", "hashtags": ["#pluto", "#solarsystem", "#schooldays"] }
+ "youtube": {
+  "title": "Why Isn't Pluto a Planet Any More?",
+  "description": "Pluto used to be a planet. What changed? Dave explains it in under a minute, and then gets a bit too close.",
+  "hashtags": [
+   "#Shorts",
+   "#pluto",
+   "#spacefacts"
+  ],
+  "tags": [
+   "pluto",
+   "why is pluto not a planet",
+   "dwarf planet",
+   "space facts",
+   "solar system"
+  ]
+ },
+ "instagram": {
+  "caption": "It's round. It goes around the Sun. So what did Pluto do wrong?\n\nShould it be a planet again?",
+  "hashtags": [
+   "#pluto",
+   "#spacefacts",
+   "#astronomy",
+   "#solarsystem"
+  ]
+ },
+ "tiktok": {
+  "caption": "Were you taught that Pluto is a planet? Here's why that changed.",
+  "hashtags": [
+   "#pluto",
+   "#space",
+   "#spacetok",
+   "#didyouknow"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave gave Pluto a hug. It was a mistake, but a kind one.\n\nHow many planets did you learn about at school?",
+  "hashtags": [
+   "#pluto",
+   "#schooldays",
+   "#spacelovers"
+  ]
+ }
 }

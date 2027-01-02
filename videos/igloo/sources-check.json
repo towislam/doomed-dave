@@ -1,10 +1,8 @@
 {
- "checked": "2027-01-01",
- "sources": "228eb8f26fa71078",
+ "checked": "2027-01-02",
+ "sources": "0b37add6ad4ce708",
  "results": {
-  "drift": "found",
   "warm": "found",
-  "smell": "found",
-  "camp": "found"
+  "air": "found"
  }
 }

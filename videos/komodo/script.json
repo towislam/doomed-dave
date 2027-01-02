@@ -1,150 +1,72 @@
 {
- "title": "A Real Dragon Just Licked Your Neck",
+ "title": "Can You Hide From a Komodo Dragon in a Tree?",
  "format": "short",
- "tempo": 1.38,
- "topic": "meeting a Komodo dragon",
+ "tempo": 1.12,
+ "topic": "hiding from a Komodo dragon in a tree",
  "accent": "#C6FF4A",
  "music": {
   "seed": 467,
-  "bpm": 116,
+  "bpm": 100,
   "root": 40,
   "mood": "sneaky"
  },
- "screen": [
-  "a very big lizard with a long yellow forked tongue",
-  "Dave with a beach bucket",
-  "Dave in a tree with three small lizards",
-  "a big lizard digging a hole with a spade",
-  "the label Dave vs Nature, part 5"
- ],
- "daveSurvives": false,
- "loop": {
-  "stakes": "Dave only wants his beach spade back, and he has about thirty seconds",
-  "question": "What does a dragon want with a spade?",
-  "headFake": "The dragon ignores Dave and plays sweetly with the spade, but the hole it digs is exactly Dave's size",
-  "nextHook": "The tree is safe from the big dragon, but it is already full of little ones"
+ "screen": [],
+ "clear": {
+  "idea": "whether a tree is a safe place to hide from a Komodo dragon",
+  "answer": "Not really: big dragons can't climb well, but baby dragons live in trees"
  },
- "clockScale": "log",
- "clock": [
-  {
-   "line": "why",
-   "on": "thirty",
-   "v": 30,
-   "rate": 1
-  },
-  {
-   "line": "spray",
-   "on": "pudding",
-   "v": 9,
-   "hit": true,
-   "rate": 0.4
-  },
-  {
-   "line": "safe",
-   "on": "genius",
-   "v": 300,
-   "gain": true,
-   "label": "SAFE!",
-   "rate": 1
-  },
-  {
-   "line": "snap",
-   "on": "snaps",
-   "v": 4,
-   "hit": true,
-   "rate": 0.3
-  },
-  {
-   "line": "play",
-   "on": "playing",
-   "v": 600,
-   "gain": true,
-   "label": "PHEW!",
-   "rate": 1
-  },
-  {
-   "line": "end",
-   "on": "exactly",
-   "v": 0,
-   "hit": true,
-   "label": "UH-OH"
-  }
- ],
+ "clock": [],
  "lines": [
   {
    "id": "hook",
-   "say": "Something just licked your *neck*. It's a *dragon*.",
+   "say": "Can you hide from a *Komodo* dragon in a *tree*?",
    "claims": []
   },
   {
-   "id": "want",
-   "say": "And it's standing on Dave's *spade*.",
-   "claims": []
-  },
-  {
-   "id": "why",
-   "say": "We'd guess he has *thirty* seconds to get it back. But what does a dragon want with a *spade*?",
-   "claims": [],
-   "estimate": true
-  },
-  {
-   "id": "sniff",
-   "say": "That lick was a *sniff*. It smells with its *tongue*. In a good wind, it might smell dead meat *four* kilometres away.",
+   "id": "big",
+   "say": "It's the biggest *lizard* in the world. And it's looking at *Dave*.",
    "claims": [
-    "tongue",
-    "far"
-   ]
-  },
-  {
-   "id": "spray",
-   "say": "So Dave sprays on some *perfume*. Now he smells like *pudding*.",
-   "claims": []
-  },
-  {
-   "id": "eat",
-   "say": "A big one can eat up to *eighty* percent of its own weight in one *meal*.",
-   "claims": [
-    "eat"
+    "biggest"
    ]
   },
   {
    "id": "run",
-   "say": "It can sprint at *twenty* kilometres an hour. So Dave climbs a *tree*.",
+   "say": "Dave *runs*. But for a short time, the dragon is as fast as a *bike*.",
    "claims": [
     "speed"
    ]
   },
   {
-   "id": "safe",
-   "say": "*Genius*! The big ones are too *heavy* to climb well.",
+   "id": "tree",
+   "say": "So he climbs a *tree*. And the dragon stays on the *ground*. It's too *big* to climb well.",
    "claims": [
     "heavy"
    ]
   },
   {
-   "id": "babies",
-   "say": "But the little ones *live* up there. To hide from the *big* ones.",
+   "id": "safe",
+   "say": "Dave is *safe*. He has a little *rest*.",
+   "claims": []
+  },
+  {
+   "id": "baby",
+   "say": "But *baby* dragons are small. They *can* climb. They even *live* in trees.",
    "claims": [
     "young"
    ]
   },
   {
-   "id": "snap",
-   "say": "And then, the branch *snaps*.",
-   "claims": [],
-   "pause": 0.35
-  },
-  {
-   "id": "play",
-   "say": "But the dragon is *playing* with the spade! Real ones have been *seen* doing that.",
-   "claims": [
-    "play"
-   ]
+   "id": "hello",
+   "say": "And one is sitting right *next* to him.",
+   "claims": []
   },
   {
    "id": "end",
-   "say": "How *sweet*. It's digging a *hole*. It's exactly *Dave-sized*.",
-   "claims": []
+   "say": "So you can hide from the *big* ones in a tree. But not from their *babies*.",
+   "claims": [
+    "heavy",
+    "young"
+   ]
   }
  ]
 }

@@ -1,15 +1,12 @@
 {
- "script": "27fdfdb3aca01b96",
+ "script": "9812bc1427c847dc",
  "pass": true,
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "igloo: the source gives an inside range of minus 7 to 16 degrees, and the line quotes only the top. 'Can make it sixteen' is allowed by the word 'can', but 'up to sixteen' would be closer to the source.",
-  "float: 'never stops moving' is slightly stronger than the source's 'constantly shifting'. It is normal in speech and does not need a fix.",
-  "camp/end: the 2,850 km drift took nine months and the line says 'more than two thousand kilometres', which is fine. The ending is a complete, self-contained joke.",
-  "Instagram: 'Would you share your igloo for free heating?' is an obvious joke about the bear and is not a safety problem.",
-  "TikTok: 'Twice' matches the two naps in the script.",
-  "Spelling and grammar are correct, with British 'kilometres'."
+  "The script is supported by the evidence. Snow's trapped air pockets make it an insulator, and with about -45 °C outside, an igloo warmed by body heat alone can reach -7 to 16 °C inside. The line 'still chilly, but much warmer than outside' matches that range.",
+  "The YouTube description says 'why is it warm inside an igloo?', which is a little stronger than the video's 'still chilly, but much warmer'. Consider 'why is it so much warmer inside an igloo?'. The TikTok caption 'keeps you warm' has the same small issue. Neither is misleading enough to fail.",
+  "The coat comparison and Dave's stuck face are general-knowledge analogy and cartoon joke. The ending is a complete sentence, and the video answers its opening question."
  ]
 }

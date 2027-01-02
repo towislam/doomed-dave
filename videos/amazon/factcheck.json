@@ -1,14 +1,14 @@
 {
- "script": "8f4c78403de85934",
+ "script": "de33a780afba253c",
  "pass": true,
- "checked": "2026-12-28",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "eyes: the source says \"reddish\" eyeshine, and the line says \"shine red\". This is fine in speech, but \"shine red\" could become \"shine reddish\" if you want to match the source exactly.",
-  "ant: the line says \"the pain can last up to twenty-four hours\" without saying it is the sting. The evidence supports it, but \"The sting can hurt for up to twenty-four hours\" would be clearer.",
-  "roar: the source says a howler's call can be heard from about 4.8 km \"under certain conditions\". \"Can carry almost five kilometres\" is a fair rounding.",
-  "YouTube description: \"gives the jungle two stars\" is a review joke the video does not show. It is clearly a joke and not misleading, so it is allowed.",
-  "end: the anaconda reveal is a complete punchline, and \"Dave on Holiday, part 2\" is only a series label, so the ending is acceptable."
+  "The volts line (\"much stronger than the plug in your wall\") is supported by the 860 volt figure, which is higher than UK (230 V) or US (120 V) mains. It says \"can be\", which matches the \"up to\" in the evidence.",
+  "The \"can't move\" and drowning lines match the evidence on involuntary muscle contraction and the risk of drowning. \"For a moment\" is a safe, mild wording.",
+  "The TikTok caption asks \"How strong is an electric eel, really?\", but the video gives no number, only \"much stronger than the plug in your wall\". This is a small stretch and not misleading. You could use \"Dave found out the hard way.\" if you want it tighter.",
+  "The phone joke (\"his phone is fully charged\") is an obvious cartoon gag. The joke flag is false, but it does not state a real-world claim, so it is fine.",
+  "The ending is a complete sentence and answers the opening question, so the video does not feel cut off. Dave's own fate is left open, but the closing line works as a summary."
  ]
 }

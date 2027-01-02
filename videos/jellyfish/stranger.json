@@ -1,0 +1,28 @@
+{
+ "words": "49e5909fab0f46f8",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "A cartoon man wears his grandma's tights on the beach and a deadly jellyfish can't sting him, so tights can protect you.",
+ "learned": "Tights can protect you from jellyfish stings because the needles only shoot when they touch skin.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Their long arms are covered in tiny needles. They shoot poison into your skin.",
+   "why": "'arms' and 'needles' sound odd for a jellyfish, a bit fast"
+  },
+  {
+   "line": "Now everybody wants tights.",
+   "why": "sudden jump, no reason shown for the change"
+  },
+  {
+   "line": "The jellyfish doesn't know you're there.",
+   "why": "a bit vague, does it mean it can't sense you?"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Tights protect because stingers don't reach skin; same core point"
+ }
+}

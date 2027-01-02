@@ -1,15 +1,10 @@
 {
- "checked": "2026-12-29",
- "sources": "db29a8d030f728dd",
+ "checked": "2027-01-02",
+ "sources": "6335b061acd5b48c",
  "results": {
   "yawn": "found",
   "warn": "found",
-  "gape": "found",
   "teeth": "found",
-  "fast": "found",
-  "swim": "found",
-  "bottom": "found",
-  "way": "found",
-  "dung": "found"
+  "fast": "found"
  }
 }

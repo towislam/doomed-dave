@@ -1,15 +1,13 @@
 {
- "script": "65d99d8a756d8516",
+ "script": "6d56bc4fc94abb64",
  "pass": true,
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "cold: NASA says Pluto \"can be as cold as\" -226 to -240 °C. \"About minus 230\" sits inside that range and is fine. The line gives no unit, and Celsius is meant. Saying \"minus 230 Celsius\" would be slightly safer.",
-  "hook/want: the hook says \"you\" and the next line switches to \"Dave\". This is style only and does not affect the facts.",
-  "YouTube description and tags: \"Why is Pluto not a planet any more?\" is asked, but the video only states that it is not a planet and gives no reason (the IAU reclassification). It is not misleading, but a viewer might expect an answer. An option would be \"Pluto is not a planet any more. Dave delivers the news.\"",
-  "trip: \"over nine years\" is correct (19 January 2006 to 14 July 2015, about nine and a half years).",
-  "heart/plain: the source says the plain is nitrogen \"and other ices\". \"Part of it is a huge plain of frozen nitrogen\" is a fair simplification.",
-  "The ending is a complete sentence and a finished joke, and the story is complete (the letter is delivered and the heart cracks)."
+  "The lines on the Sun, roundness, the 'cleared the neighbourhood' rule, the dwarf planet label and the cold are all backed by the IAU and NASA pages. The Kuiper belt page supports 'lots of other ice rocks'.",
+  "'Shares its path' is a child-friendly simplification of 'has not cleared its neighbourhood'. It is fine here, and the evidence supports it.",
+  "The Instagram question 'Should it be a planet again?' is an engagement prompt, not a claim. The video does not argue for it, but that does not make it misleading.",
+  "The video ends on a recap line after the Dave gag. It is a complete sentence and the explanation is complete, so it does not read as cut off."
  ]
 }

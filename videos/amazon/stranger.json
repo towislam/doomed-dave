@@ -1,0 +1,28 @@
+{
+ "words": "1eccda310ca473aa",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Dave touches an electric eel and gets a shock that stops him moving, which is the real danger in water.",
+ "learned": "An electric eel's shock can freeze your muscles so you can't swim.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "But his phone is fully charged.",
+   "why": "Random joke, unrelated to the eel or the shock"
+  },
+  {
+   "line": "It can be much stronger than the plug in your wall.",
+   "why": "Unclear what 'plug in your wall' means as a comparison; a little hard to picture"
+  },
+  {
+   "line": "It makes your muscles go tight. So for a moment, Dave can't move.",
+   "why": "Unclear how the electricity causes this, but the result is understandable"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer got shock freezes muscles; matches meaning"
+ }
+}

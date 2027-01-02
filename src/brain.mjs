@@ -6,7 +6,11 @@ import { page, has, norm } from "./sources.mjs";
 import { scriptHash, wordsHash, youtubeText, CLEAR } from "./gate.mjs";
 export function ask(prompt, { model = "sonnet", tools = "", timeout = 600000 } = {}) {
   const r = spawnSync("claude", ["-p", "--model", model, "--output-format", "json", "--tools", tools, "--strict-mcp-config", "--no-session-persistence"], { input: prompt, cwd: ROOT + "tmp", timeout, maxBuffer: 1 << 26 }); let o; try { o = JSON.parse(r.stdout.toString()); } catch { throw new Error("Claude gave no answer: " + (r.stderr.toString() || r.error?.code || "").slice(0, 200)); }
-  if (o.is_error) throw new Error("Claude: " + String(o.result).slice(0, 200)); const m = /\{[\s\S]*\}/.exec(o.result); if (!m) throw new Error("Claude did not return JSON"); return JSON.parse(m[0]);
+  if (o.is_error) throw new Error("Claude: " + String(o.result).slice(0, 200)); return lastJson(String(o.result));
+}
+export function lastJson(t) { // Claude sometimes corrects itself and answers twice: the last complete answer counts
+  let found; for (let i = t.indexOf("{"); i >= 0; i = t.indexOf("{", i + 1)) { let d = 0, q = false; for (let j = i; j < t.length; j++) { const c = t[j]; if (q) { if (c === "\\") j++; else if (c === '"') q = false; continue; } if (c === '"') q = true; else if (c === "{") d++; else if (c === "}" && !--d) { try { found = JSON.parse(t.slice(i, j + 1)); i = j; } catch {} break; } } }
+  if (!found) throw new Error("Claude did not return JSON"); return found;
 }
 // The fact checker never sees why the script was written that way. It only gets the script, the sources and what the pages really say.
 export async function factcheck(id) {

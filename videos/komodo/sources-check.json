@@ -1,13 +1,10 @@
 {
- "checked": "2026-12-30",
- "sources": "7eaa23efa5f5bce5",
+ "checked": "2027-01-02",
+ "sources": "d53950d090a681e4",
  "results": {
-  "tongue": "found",
-  "far": "found",
-  "eat": "found",
   "speed": "found",
   "heavy": "found",
   "young": "found",
-  "play": "found"
+  "biggest": "found"
  }
 }

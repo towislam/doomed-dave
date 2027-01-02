@@ -1,8 +1,8 @@
 {
- "title": "Those Red Lights in the Amazon Are Eyes",
+ "title": "What If You Touched an Electric Eel?",
  "format": "short",
- "tempo": 1.28,
- "topic": "a night alone in the Amazon",
+ "tempo": 1.12,
+ "topic": "touching an electric eel",
  "accent": "#FF6A5C",
  "music": {
   "seed": 247,
@@ -10,117 +10,68 @@
   "root": 42,
   "mood": "sneaky"
  },
- "clockScale": "log",
- "screen": [
-  "dark jungle at night with pairs of red eyes on a river",
-  "a black caiman",
-  "a bullet ant",
-  "a vampire bat",
-  "an electric eel",
-  "a howler monkey eating a leaf",
-  "Dave sitting on an anaconda",
-  "the label Dave on Holiday, part 2"
- ],
- "daveSurvives": false,
- "clock": [
-  {
-   "line": "clock",
-   "on": "six",
-   "v": 21600,
-   "rate": 0
-  },
-  {
-   "line": "eyes",
-   "on": "eyes",
-   "v": 7200,
-   "hit": true,
-   "rate": 0
-  },
-  {
-   "line": "ant",
-   "on": "ant",
-   "v": 1800,
-   "hit": true,
-   "rate": 1
-  },
-  {
-   "line": "eel",
-   "on": "eel",
-   "v": 120,
-   "hit": true,
-   "rate": 1
-  },
-  {
-   "line": "end",
-   "on": "it's",
-   "v": 0,
-   "hit": true,
-   "label": "SQUEEZE"
-  }
- ],
+ "screen": [],
+ "clear": {
+  "idea": "what happens if you touch an electric eel",
+  "answer": "You get a very strong electric shock and your muscles go tight so you cannot move"
+ },
+ "clock": [],
  "lines": [
   {
    "id": "hook",
-   "say": "It's *night* in the Amazon. You're *alone*. And something just *moved*.",
+   "say": "What happens if you touch an *electric* eel?",
    "claims": []
   },
   {
-   "id": "clock",
-   "say": "Sunrise is about *twelve* hours away. We'd guess you'll last *six*.",
-   "claims": [],
-   "estimate": true
-  },
-  {
-   "id": "plan",
-   "say": "Dave has a *plan*. He'll sleep by the *river*, near the pretty red *lights*.",
+   "id": "swim",
+   "say": "Dave is swimming in a *river*. He sees a long, friendly *fish*.",
    "claims": []
   },
   {
-   "id": "eyes",
-   "say": "Those are *eyes*. In torchlight, a black *caiman's* eyes shine *red*.",
+   "id": "zap",
+   "say": "So he *touches* it. *Zap*!",
+   "claims": []
+  },
+  {
+   "id": "make",
+   "say": "This fish makes its own *electricity*. It uses it to *catch* food.",
    "claims": [
-    "eyes"
+    "hunt"
    ]
   },
   {
-   "id": "ant",
-   "say": "He hugs a tree. It has a *bullet ant*. The pain can last up to *twenty-four* hours.",
-   "claims": [
-    "ant"
-   ]
-  },
-  {
-   "id": "bat",
-   "say": "Then a *vampire bat* drops in. Heat sensors in its *nose* help it find *blood* vessels.",
-   "claims": [
-    "bat"
-   ]
-  },
-  {
-   "id": "eel",
-   "say": "So he hides in the *water*. With an electric *eel*. That's up to *eight hundred and sixty* volts.",
+   "id": "volts",
+   "say": "It can be *much* stronger than the plug in your *wall*.",
    "claims": [
     "eel"
    ]
   },
   {
-   "id": "roar",
-   "say": "Then, a terrible *roar*. It can carry almost *five* kilometres.",
+   "id": "stiff",
+   "say": "It makes your *muscles* go tight. So for a moment, Dave can't *move*.",
    "claims": [
-    "roar"
+    "stiff"
    ]
   },
   {
-   "id": "monkey",
-   "say": "It's a *howler monkey*. It's eating a *leaf*.",
+   "id": "lamp",
+   "say": "But his *phone* is fully charged.",
+   "claims": []
+  },
+  {
+   "id": "sink",
+   "say": "And if you can't move, you can't *swim*. That's the real *danger*.",
    "claims": [
-    "leaf"
+    "drown"
    ]
   },
   {
    "id": "end",
-   "say": "Dave sits down on a log to *laugh*. It's an *anaconda*.",
-   "claims": []
+   "say": "So if you touch an electric eel, you get a big *shock*, and you can't *move*.",
+   "claims": [
+    "eel",
+    "stiff"
+   ]
   }
  ]
 }

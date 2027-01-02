@@ -1,0 +1,28 @@
+{
+ "words": "d70b998da078a598",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "What happens if a sperm whale swallows you: it squashes you, turns you to soup, and you come out as poo.",
+ "learned": "A sperm whale is the only whale that could swallow a person, and you would end up as whale poo.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Only a sperm whale could. It can swallow a giant squid.",
+   "why": "Squid jump feels random; 'Only' after 'Most whales can't' takes a moment"
+  },
+  {
+   "line": "A whale can't chew its food. So this stomach squashes it instead.",
+   "why": "'first stomach' was never explained; I did not know whales have several stomachs"
+  },
+  {
+   "line": "The soup goes through a very long tube. And out of the other end.",
+   "why": "'Tube' is vague; I had to guess it means the gut"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Core point matches: sperm whale swallows you, squashes and digests you, exits as poo"
+ }
+}

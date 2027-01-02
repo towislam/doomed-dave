@@ -1,0 +1,34 @@
+{
+ "words": "d7144ab7046022d2",
+ "pass": false,
+ "checked": "2027-01-02",
+ "problems": [
+  "a new viewer got something else from it: \"A stick man builds a snow house to stay warm, and the video explains that snow keeps your body heat in.\" / \"Snow houses keep your own body heat inside, so they are warmer than outside.\" (Viewer missed the key reason: snow is full of air (insulation); only said it keeps body heat in.)"
+ ],
+ "about": "A stick man builds a snow house to stay warm, and the video explains that snow keeps your body heat in.",
+ "learned": "Snow houses keep your own body heat inside, so they are warmer than outside.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Snow is full of tiny holes, with air inside. That stops the heat from getting out.",
+   "why": "Bit hard to picture, and 'heat getting out' comes before I know the heat source"
+  },
+  {
+   "line": "It works like a thick winter coat.",
+   "why": "Comparison comes fast, I must connect it to the snow holes myself"
+  },
+  {
+   "line": "Dave is so happy that he hugs the wall. Now his face is stuck.",
+   "why": "Sudden joke, not clear why his face is stuck (wet skin freezing?) and it is not explained"
+  },
+  {
+   "line": "So the snow doesn't warm you. It keeps your own heat in.",
+   "why": "'Doesn't warm you' seems to contradict the title and 'much warmer'; I must think to reconcile"
+  }
+ ],
+ "easy": 7,
+ "same": {
+  "same": false,
+  "why": "Viewer missed the key reason: snow is full of air (insulation); only said it keeps body heat in."
+ }
+}

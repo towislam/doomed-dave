@@ -1,6 +1,44 @@
 {
- "youtube": { "title": "Dave Fell Asleep at the North Pole. Big Mistake.", "description": "Is there land at the North Pole? No, and that is how Dave ended up with the wrong holiday photo.\n\nDave on Holiday, part 3.", "hashtags": ["#Shorts", "#northpole", "#arctic"], "tags": ["north pole", "sea ice", "igloo", "polar bear", "arctic ocean", "geography facts", "cartoon"] },
- "instagram": { "caption": "Worst check-out time of any hotel on Earth.\n\nDave on Holiday, part 3. Would you share your igloo for free heating?", "hashtags": ["#northpole", "#igloo", "#arctic", "#stickman"] },
- "tiktok": { "caption": "He blinked and missed it. Twice. Dave on Holiday, part 3. Where would you want to wake up?", "hashtags": ["#northpole", "#polarbear", "#traveltok", "#animation"] },
- "facebook": { "caption": "The room was free, the heating was furry, and the view changed every morning.\n\nWhat is the furthest you have ever ended up from your plan? This is Dave on Holiday, part 3.", "hashtags": ["#arctic", "#holidayfail", "#geographyfacts"] }
+ "youtube": {
+  "title": "How Can a Snow House Keep You Warm?",
+  "description": "Snow is freezing cold, so why is it warm inside an igloo? Dave builds one and finds out where the heat really comes from.",
+  "hashtags": [
+   "#Shorts",
+   "#igloo",
+   "#winterfacts"
+  ],
+  "tags": [
+   "igloo",
+   "why is an igloo warm",
+   "snow house",
+   "science facts",
+   "how igloos work"
+  ]
+ },
+ "instagram": {
+  "caption": "The walls are snow. The heating is Dave.\n\nWould you sleep in one?",
+  "hashtags": [
+   "#igloo",
+   "#winterfacts",
+   "#sciencefacts",
+   "#snow"
+  ]
+ },
+ "tiktok": {
+  "caption": "A house made of snow that keeps you warm. Did you know how it works?",
+  "hashtags": [
+   "#igloo",
+   "#sciencetok",
+   "#winter",
+   "#howitworks"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave's new house has no heating bill.\n\nCould you spend one night inside an igloo?",
+  "hashtags": [
+   "#igloo",
+   "#winterlife",
+   "#scienceforkids"
+  ]
+ }
 }

@@ -1,36 +1,79 @@
 {
- "title": "Your Dinner With Henry VIII Is Staring at You",
+ "title": "Could You Really Eat Your Plate?",
  "format": "short",
- "tempo": 1.45,
- "topic": "a royal feast with a Tudor king",
+ "tempo": 1.12,
+ "topic": "eating a plate made of bread",
  "accent": "#FF8FD0",
- "music": { "seed": 1021, "bpm": 114, "root": 41, "mood": "silly" },
- "screen": ["King Henry VIII as a big cartoon king at a long table", "a roast swan with its feathers on and a crown", "a dish that is half pig and half chicken", "Dave holding a fork while courtiers stare", "Dave biting a round bread plate", "a wobbly pudding", "the label Dave in History, part 6"],
- "daveSurvives": true,
- "loop": {
-  "stakes": "Dave only came for the pudding, and the King gets grumpy in about sixty seconds",
-  "question": "Why is everybody staring at Dave's fork?",
-  "headFake": "The silent King looks furious about the fork, but he loves it and keeps it, with Dave's dinner; so Dave eats his plate, which is bread, and the King wants that too",
-  "nextHook": "Dave finally finds a dish that does not stare, stabs it with the fork, and the whole room goes silent"
+ "music": {
+  "seed": 1021,
+  "bpm": 100,
+  "root": 41,
+  "mood": "silly"
  },
- "clock": [
-  { "line": "ask", "on": "sixty", "v": 60, "rate": 1 },
-  { "line": "stab", "on": "end", "v": 9, "hit": true, "rate": 0.5 },
-  { "line": "loves", "on": "loves", "v": 60, "gain": true, "label": "PHEW!", "rate": 1 },
-  { "line": "end", "on": "too", "v": 5, "hit": true, "rate": 0.3 }
- ],
+ "screen": [],
+ "clear": {
+  "idea": "why people long ago could eat their plates",
+  "answer": "Their plates were thick slices of old bread"
+ },
+ "clock": [],
  "lines": [
-  { "id": "hook", "say": "You're having dinner with *Henry* the Eighth. And your dinner is *staring* at you.", "claims": ["swan"] },
-  { "id": "want", "say": "Dave only came for the *pudding*.", "claims": [] },
-  { "id": "ask", "say": "We'd guess he has *sixty* seconds before the King gets *grumpy*. And why is everybody looking at his *fork*?", "claims": [], "estimate": true },
-  { "id": "swan", "say": "Don't worry, the *swan* is cooked. At fancy feasts, they sometimes put the *feathers* back on.", "claims": ["swan", "rich", "feathers"] },
-  { "id": "pig", "say": "So Dave tries the next dish. It's the front of a *pig*, sewn onto the back of a *chicken*.", "claims": ["pig", "pigtudor", "pigfront"] },
-  { "id": "stab", "say": "Fine. He picks up his *fork*. And the whole room goes *silent*.", "claims": [], "pause": 0.35 },
-  { "id": "fork", "say": "People here bring their own *knife* and spoon. A fork is a strange *foreign* idea.", "claims": ["fork"] },
-  { "id": "king", "say": "The King stands *up*. He takes the fork. He looks at *Dave*.", "claims": [], "pause": 0.35 },
-  { "id": "loves", "say": "He *loves* it! So he keeps the fork. And he keeps Dave's *dinner*.", "claims": [], "joke": true },
-  { "id": "plate", "say": "Now Dave has nothing left. So he eats his *plate*.", "claims": [], "pause": 0.3 },
-  { "id": "bread", "say": "And that's *allowed*. Some plates were just thick slices of old *bread*.", "claims": ["bread", "eaten"] },
-  { "id": "end", "say": "The King would like that, *too*.", "claims": [] }
+  {
+   "id": "hook",
+   "say": "Would you eat your *plate*? Hundreds of years ago, you *could*.",
+   "claims": [
+    "eaten"
+   ]
+  },
+  {
+   "id": "king",
+   "say": "Dave is at a big *feast*. He's hungry. He wants a *plate*.",
+   "claims": []
+  },
+  {
+   "id": "bread",
+   "say": "They give him a slice of old, hard *bread*. That *is* the plate!",
+   "claims": [
+    "bread"
+   ]
+  },
+  {
+   "id": "meat",
+   "say": "They put his meat on *top*. With lots of *sauce*.",
+   "claims": [
+    "eaten"
+   ]
+  },
+  {
+   "id": "soft",
+   "say": "The bread soaks up all the *sauce*.",
+   "claims": [
+    "soaked"
+   ]
+  },
+  {
+   "id": "eat",
+   "say": "Dave eats the *meat*. And then he eats the *plate*!",
+   "claims": [
+    "eaten"
+   ]
+  },
+  {
+   "id": "wash",
+   "say": "Nobody has to *wash* it.",
+   "claims": []
+  },
+  {
+   "id": "home",
+   "say": "At home, Dave bites his *own* plate. But that one isn't *bread*. *Ouch*.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "So long ago, you could eat your *plate*, if it was made of *bread*.",
+   "claims": [
+    "bread",
+    "eaten"
+   ]
+  }
  ]
 }

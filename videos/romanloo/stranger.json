@@ -1,0 +1,28 @@
+{
+ "words": "391fb2def9c971f8",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Dave goes to a Roman public toilet and finds out people wiped with a shared sponge on a stick.",
+ "learned": "Romans wiped with a shared sponge on a stick.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Right next to other people. Very close.",
+   "why": "unclear why this matters until later"
+  },
+  {
+   "line": "Then the man next to him holds out his hand. He wants the sponge.",
+   "why": "sudden, not clear the sponge was already used by others"
+  },
+  {
+   "line": "Dave wishes he didn't know that.",
+   "why": "'that' is vague, has to link back to sharing"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Sponge on a stick, shared by all"
+ }
+}

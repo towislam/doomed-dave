@@ -1,15 +1,13 @@
 {
- "script": "b498bc17592b7526",
+ "script": "21616cfdaaccd49d",
  "pass": true,
- "checked": "2026-12-31",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "Every real-world claim matches its source: Fortuna on the walls, seating for twenty at Ostia, no privacy, rats and snakes from the sewer, dark rooms, flames from the seat openings (hedged with 'said to'), the sponge on a stick, and the sponge being communal ('probably' fits).",
-  "The twenty-second hold time is clearly marked as a guess with 'We'd guess'.",
-  "The sources say gas could ignite. They don't say a candle did it. The candle causing the flames is cartoon logic, and 'Terrible idea' presents it as a warning, so it is fine. The title is also backed by the video, which shows the candle.",
-  "YouTube description: 'Dave only needed two quiet minutes' is not in the video, which says twenty seconds. It is a harmless joke, but 'Dave only needed a quiet minute' or 'Dave only wanted some peace' would match the video better.",
-  "Facebook: 'nineteen neighbours' assumes the 20-seat toilet was full. That is fine as a joke, and the video shows a full row.",
-  "The last two lines read slightly oddly: 'They had that' refers back to the sponge. It is a complete punchline and a complete story, so it is allowed. 'They had this instead.' might be clearer."
+  "Every real-world claim (no toilet paper, sitting within inches of others, sponge on a stick, shared sponge) is backed by the Smithsonian and Brandeis pages.",
+  "The shared-sponge line is a little stronger than the evidence, which calls the sponge 'communal' and mentions disputes over it. It is still fair. 'Everybody here' is a normal spoken simplification.",
+  "Some historians debate how the tersorium was used, so 'you wiped with a sponge on a stick' is best kept as a general statement, as it is now.",
+  "The ending is a complete sentence and the story is finished. The post texts match what the video shows."
  ]
 }

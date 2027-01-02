@@ -1,15 +1,15 @@
 {
- "script": "df3635e5e70cf5a8",
+ "script": "c7fe65a3947e30c0",
  "pass": true,
- "checked": "2026-12-31",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "Line 'lump': 'smelly' is the only part the quoted source text does not show. The evidence claim says fresh ambergris smells of faeces, but the page excerpt only says it is passed like faecal matter. It is a mild cartoon joke, so it is not a fail. If you want to be strict, add a source that says fresh ambergris smells bad.",
-  "Line 'works': 'burps' softens the source's 'vomited'. This is fine as a joke, and the previous line says 'throws those up'.",
-  "Line 'end': 'four hundred metres' comes from 'typical dives are around 400 metres'. Saying 'around four hundred metres' would match the source more closely, but it is a story detail about Dave, so it is acceptable.",
-  "Line 'back': 'could be about a hundred and fifty metres' is properly hedged. The source gives about 152 m for a 17 m whale.",
-  "The ending is a punchline that finishes the story: Dave escapes, finds the ambergris and ends up deep under the sea. It is a complete sentence and does not need the video to loop.",
-  "The posts do not promise anything the video does not show. The front and back exits, the beak, the long tunnel and the valuable lump are all on screen."
+  "\"Only a sperm whale could\" is supported by the source, which says sperm whales are the only species with throats large enough to \"technically\" swallow a human. The video is a what-if, so it doesn't need to stress that this almost never happens (the source calls it \"a billion to one thing\"). An optional touch would be \"Only a sperm whale could, just about.\"",
+  "The whale's \"first stomach\" and \"next stomach\" are really chambers of one multi-chambered stomach. Calling them stomachs is a fair simplification for a cartoon.",
+  "\"Soup\" and \"flat\" are cartoon exaggeration around what the sources do support: the first chamber crushes food, the second chamber digests it, and the intestine is very long.",
+  "The ending \"it squashes you. And then you become whale poo\" applies the anatomy to a human. That follows logically from the sources and is clearly a hypothetical, so it is acceptable.",
+  "The story is complete, from the question through the stomachs to the ending, and the last line is a full sentence.",
+  "The app texts are consistent with the video. Facebook's \"most whales couldn't swallow you\" is supported, and the TikTok and Instagram teasers promise nothing the video doesn't show."
  ]
 }

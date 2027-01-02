@@ -1,6 +1,44 @@
 {
- "youtube": { "title": "Two Ways Out of a Whale. Pick One.", "description": "What happens if a whale swallows you? Dave finds a squid beak, a very long tunnel and a surprisingly valuable souvenir.\n\nDave vs Nature, part 6.", "hashtags": ["#Shorts", "#whale", "#ocean"], "tags": ["swallowed by a whale", "can a whale swallow a human", "sperm whale", "ambergris", "giant squid", "ocean facts", "cartoon"] },
- "instagram": { "caption": "Zero stars. Dark, damp and the exit is badly signposted.\n\nDave vs Nature, part 6. Front or back: which way would you go?", "hashtags": ["#spermwhale", "#oceanlife", "#animalfacts", "#stickman"] },
- "tiktok": { "caption": "The squid had a better day than Dave. Dave vs Nature, part 6. Would you keep the lump?", "hashtags": ["#whale", "#deepsea", "#didyouknow", "#animation"] },
- "facebook": { "caption": "Dave has finally found something worth a fortune. Sadly, he's a long way from a bank.\n\nWould you have picked the front door? This is Dave vs Nature, part 6.", "hashtags": ["#whales", "#seacreatures", "#wildlifefacts"] }
+ "youtube": {
+  "title": "What If a Whale Swallowed You?",
+  "description": "What happens if a whale swallows you? Most whales can't even try. Dave finds the one that can, and takes the whole trip.",
+  "hashtags": [
+   "#Shorts",
+   "#whale",
+   "#whatif"
+  ],
+  "tags": [
+   "swallowed by a whale",
+   "sperm whale",
+   "whale stomach",
+   "what if",
+   "animal facts"
+  ]
+ },
+ "instagram": {
+  "caption": "One way in. One way out.\n\nWould you rather meet a shark or this whale?",
+  "hashtags": [
+   "#whale",
+   "#whatif",
+   "#oceanfacts",
+   "#cartoonreel"
+  ]
+ },
+ "tiktok": {
+  "caption": "Dave went in as a person. Guess what he came out as?",
+  "hashtags": [
+   "#whale",
+   "#whatif",
+   "#learnontiktok",
+   "#stickman"
+  ]
+ },
+ "facebook": {
+  "caption": "Dave has been through a lot today. Mostly whale.\n\nDid you know that most whales couldn't swallow you?",
+  "hashtags": [
+   "#whales",
+   "#sealife",
+   "#funnyanimation"
+  ]
+ }
 }

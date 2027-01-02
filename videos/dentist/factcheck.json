@@ -1,14 +1,15 @@
 {
- "script": "97ba8b9dd1099d9b",
+ "script": "84251dbe552e94f4",
  "pass": true,
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The line 'out come the pliers' has no source in the evidence. The evidence only supports the horn and drum drowning out cries. Medieval tooth-drawers did use pincers or forceps, so this is a minor point. 'Pliers' could be changed to 'pincers', or the line could simply say 'out comes the tooth-puller's tool'.",
-  "Gerard's Herbal says 'some crafty companions' used lute strings. The script presents this as what happens to Dave, which is fine for the story. Do not let any post suggest that every tooth-drawer did this.",
-  "The 'Crunch' joke at the end relies on gritty bread wearing teeth down. The video never says this, so it works only as a loose gag. It is harmless, and the last line is a complete sentence.",
-  "The YouTube description says 'brass band', but the video shows a horn and a drum. This is a small joke and not misleading.",
-  "The script says henbane is poisonous and does not encourage anyone to copy the smoke treatment. The tooth pulling is not gory."
+  "The necklace line is supported by the humanprogress.org quote: a necklace of extracted human teeth was standard regalia for itinerant tooth-drawers in the medieval period.",
+  "The worm line says 'Many people believed that', which matches the source's 'a common belief' about tooth worms in the Middle Ages.",
+  "The loud band is supported by 'the blare of horn and beating of drum will drown out their cries'. Calling it 'a band' is a fair cartoon simplification.",
+  "'Five hundred years ago' is roughly the 1520s, at the very end of the medieval period. The sources describe the medieval period and 17th-century Scotland, so the timing is loose but acceptable. You could say 'hundreds of years ago' if you want to be safer.",
+  "The Facebook hashtag #toothfairy has nothing to do with the video. It is harmless, but a more relevant tag would be better.",
+  "The last line, 'So that's what you got for toothache', is a complete sentence and the story has a clear ending. It does not depend on the video looping."
  ]
 }

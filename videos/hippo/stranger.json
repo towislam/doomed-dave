@@ -1,0 +1,28 @@
+{
+ "words": "76d8b204a05b956b",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "A man gives a yawning hippo a pillow, but the yawn was a warning, and the hippo chases and flattens him.",
+ "learned": "When a hippo yawns it is not sleepy, it is telling you to go away.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "And the hippo has a new pillow.",
+   "why": "Dave is the pillow now? Had to think to get it"
+  },
+  {
+   "line": "They can grow half a metre long.",
+   "why": "'They' unclear at first; teeth were just mentioned, half metre is hard to picture"
+  },
+  {
+   "line": "Now Dave is flat.",
+   "why": "Jumps from chase to flat with no step between; joke is quick"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer got that the yawn is a warning to go away, not tiredness."
+ }
+}

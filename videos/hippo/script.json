@@ -1,139 +1,77 @@
 {
- "title": "That Hippo Isn't Yawning at You",
+ "title": "Why Is That Hippo Yawning at You?",
  "format": "short",
- "tempo": 1.32,
- "topic": "too close to a hippo",
+ "tempo": 1.12,
+ "topic": "what a hippo's yawn means",
  "accent": "#FF7EB0",
  "music": {
   "seed": 283,
-  "bpm": 110,
+  "bpm": 100,
   "root": 41,
   "mood": "sneaky"
  },
- "screen": [
-  "a hippo with a huge open mouth and long teeth",
-  "Dave playing a tiny guitar to a hippo",
-  "a hippo running along the bottom of a river",
-  "a sandwich",
-  "the label Dave vs Nature, part 4"
- ],
- "daveSurvives": true,
- "loop": {
-  "stakes": "Dave's lunch is behind the hippo, and he won't leave without it",
-  "question": "What does the hippo really want?",
-  "headFake": "The chase seems to be about eating Dave, but he was only in its way; he gets his sandwich back and then the hippo marks its territory",
-  "nextHook": "Dave thinks the river is safe because hippos can't swim, but it is their home and they run along the bottom"
+ "screen": [],
+ "clear": {
+  "idea": "what it means when a hippo yawns at you",
+  "answer": "The hippo is not tired; it is warning you to go away"
  },
- "clock": [
-  {
-   "line": "song",
-   "on": "twenty",
-   "v": 20,
-   "rate": 1
-  },
-  {
-   "line": "run",
-   "on": "tree",
-   "v": 3,
-   "hit": true,
-   "rate": 0.3
-  },
-  {
-   "line": "swim",
-   "on": "swim",
-   "v": 30,
-   "gain": true,
-   "rate": 1
-  },
-  {
-   "line": "bottom",
-   "on": "run",
-   "v": 3,
-   "hit": true,
-   "rate": 0.3
-  },
-  {
-   "line": "want",
-   "on": "way",
-   "v": 600,
-   "gain": true,
-   "label": "SAFE!",
-   "rate": 1
-  }
- ],
+ "clock": [],
  "lines": [
   {
    "id": "hook",
-   "say": "That hippo isn't *yawning* at you. It's telling you to *leave*.",
-   "claims": [
-    "yawn",
-    "warn"
-   ]
-  },
-  {
-   "id": "lunch",
-   "say": "Dave can't leave. It's standing next to his *sandwich*.",
+   "say": "Why is that hippo *yawning* at you?",
    "claims": []
   },
   {
-   "id": "song",
-   "say": "We'd guess he has *twenty* seconds. So he sings it a *lullaby*.",
-   "claims": [],
-   "estimate": true
+   "id": "tired",
+   "say": "Dave thinks it's *tired*. So he brings it a *pillow*.",
+   "claims": []
   },
   {
-   "id": "wide",
-   "say": "It opens *wider*. Up to a hundred and fifty *degrees*. Its biggest teeth can reach *half* a metre.",
+   "id": "no",
+   "say": "But the hippo isn't *tired*. It's showing him its *teeth*.",
    "claims": [
-    "gape",
+    "yawn"
+   ]
+  },
+  {
+   "id": "teeth",
+   "say": "They can grow half a *metre* long.",
+   "claims": [
     "teeth"
    ]
   },
   {
-   "id": "why",
-   "say": "What does it *want*? Dave doesn't wait to *ask*.",
+   "id": "say",
+   "say": "It's a *warning*. It means, you're too *close*. Go *away*.",
+   "claims": [
+    "warn"
+   ]
+  },
+  {
+   "id": "stay",
+   "say": "Dave doesn't go away. So the hippo *runs* at him.",
    "claims": []
   },
   {
-   "id": "run",
-   "say": "A hippo can reportedly run at *thirty* kilometres an hour. Dave can run into a *tree*.",
+   "id": "fast",
+   "say": "And hippos are *fast*. Much faster than *Dave*.",
    "claims": [
     "fast"
    ]
   },
   {
-   "id": "swim",
-   "say": "So he jumps in the *river*. Because hippos can't *swim*. They can't even *float*!",
-   "claims": [
-    "swim"
-   ]
-  },
-  {
-   "id": "bottom",
-   "say": "*Terrible* idea. Rivers are where hippos *live*. They just *run* along the *bottom*.",
-   "claims": [
-    "bottom"
-   ]
-  },
-  {
-   "id": "want",
-   "say": "But it goes straight *past* him. It only wanted a *bath*. Dave was in the *way*.",
-   "claims": [
-    "way"
-   ]
-  },
-  {
-   "id": "back",
-   "say": "So he gets his *sandwich* back.",
+   "id": "pillow",
+   "say": "Now Dave is *flat*. And the hippo has a new *pillow*.",
    "claims": []
   },
   {
    "id": "end",
-   "say": "Then the hippo marks its *territory*. With flying *poo*. Suddenly, Dave isn't *hungry*.",
+   "say": "So when a hippo *yawns* at you, it isn't sleepy. It's telling you to *leave*.",
    "claims": [
-    "dung"
+    "yawn",
+    "warn"
    ]
   }
- ],
- "clockScale": "log"
+ ]
 }

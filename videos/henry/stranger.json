@@ -1,0 +1,28 @@
+{
+ "words": "acf588f6db49f63d",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Long ago people ate bread as plates at feasts, and Dave tried it.",
+ "learned": "Old bread plates you could eat after the meal.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "At home, Dave bites his own plate. But that one isn't bread. Ouch.",
+   "why": "sudden jump to home, unclear what plate it is"
+  },
+  {
+   "line": "Nobody has to wash it.",
+   "why": "'it' is unclear for a moment, after eating it is gone"
+  },
+  {
+   "line": "They give him a slice of old, hard bread. That is the plate!",
+   "why": "odd to hear bread called a plate before the idea is clear"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer got that the plates were old bread and could be eaten"
+ }
+}

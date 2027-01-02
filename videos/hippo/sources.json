@@ -1,11 +1,26 @@
 [
- { "id": "yawn", "claim": "A hippo's yawn is a threat display to ward off enemies", "url": "https://animals.sandiegozoo.org/animals/hippo", "quote": "To ward off enemies, a hippo may yawn" },
- { "id": "warn", "claim": "Hippos yawn to warn that you are too close", "url": "https://thekenyatimes.com/latest-kenya-times-news/kws-issues-five-tips-to-avoid-hippo-attacks/", "quote": "hippos use their yawn to warn their prey that they are getting too close and should keep their distance" },
- { "id": "gape", "claim": "A hippo's mouth can open up to about 150 degrees", "url": "https://animals.sandiegozoo.org/animals/hippo", "quote": "with their mouth open as wide as possible, up to a 150-degree angle" },
- { "id": "teeth", "claim": "Hippo canine teeth reach 51 cm", "url": "https://animals.sandiegozoo.org/animals/hippo", "quote": "with canines reaching 20 inches (51 centimeters) in length" },
- { "id": "fast", "claim": "Hippos are reported to reach 30 km/h", "url": "https://en.wikipedia.org/wiki/Hippopotamus", "quote": "Hippos are reported to reach 30 km/h (19 mph)" },
- { "id": "swim", "claim": "Hippos cannot swim and cannot float", "url": "https://animals.sandiegozoo.org/animals/hippo", "quote": "hippos can't swim-they can't even float" },
- { "id": "bottom", "claim": "They walk or run along the bottom of the river", "url": "https://www.nationalgeographic.com/animals/mammals/facts/hippopotamus", "quote": "they walk or run along the bottom of the riverbed" },
- { "id": "way", "claim": "Do not stand between a hippo and where it is trying to go", "url": "https://www.timeslive.co.za/news/south-africa/2026-12-02-hippos-in-st-lucia-an-expert-explains-the-risks/", "quote": "Avoid putting yourself between the animal and where it is trying to go" },
- { "id": "dung", "claim": "The dominant male marks his territory by flinging dung with his tail", "url": "https://animals.sandiegozoo.org/animals/hippo", "quote": "flinging his dung as far as possible with his fan-shaped tail" }
+ {
+  "id": "yawn",
+  "claim": "A hippo's yawn is a threat display to ward off enemies",
+  "url": "https://animals.sandiegozoo.org/animals/hippo",
+  "quote": "To ward off enemies, a hippo may yawn"
+ },
+ {
+  "id": "warn",
+  "claim": "Hippos yawn to warn that you are too close",
+  "url": "https://thekenyatimes.com/latest-kenya-times-news/kws-issues-five-tips-to-avoid-hippo-attacks/",
+  "quote": "hippos use their yawn to warn their prey that they are getting too close and should keep their distance"
+ },
+ {
+  "id": "teeth",
+  "claim": "Hippo canine teeth reach 51 cm",
+  "url": "https://animals.sandiegozoo.org/animals/hippo",
+  "quote": "with canines reaching 20 inches (51 centimeters) in length"
+ },
+ {
+  "id": "fast",
+  "claim": "Hippos are reported to reach 30 km/h",
+  "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+  "quote": "Hippos are reported to reach 30 km/h (19 mph)"
+ }
 ]

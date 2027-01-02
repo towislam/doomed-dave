@@ -1,15 +1,14 @@
 {
- "script": "18b811bc26de5503",
+ "script": "8ee9b637e7a5b837",
  "pass": true,
- "checked": "2026-12-29",
+ "checked": "2027-01-02",
  "by": "separate Claude session (Sonnet)",
  "problems": [],
  "notes": [
-  "The 150-degree figure in the source describes rival males gaping at each other. The line only says the mouth opens up to that angle, which is accurate, so no change is needed.",
-  "The speed line says \"reportedly\", which matches the source (\"reported to reach 30 km/h, but this has not been confirmed\").",
-  "The source says the dominant male flings dung with his tail to mark territory. The line says \"the hippo marks its territory\", which is fine for a cartoon hippo. \"The big male hippo\" would be slightly more exact.",
-  "Half a metre is a normal-speech rounding of 51 cm.",
-  "The jump into the river is shown as a \"terrible idea\" in the next line, and every post tells viewers to stay out of the water near real hippos. That is enough safety framing.",
-  "The TikTok caption promises \"bad news right after\" the can't-swim fact. The video delivers this with the hippos running along the riverbed and the poo ending, so it is not misleading."
+  "\"Half a metre long\" fits the source figure of 51 cm (20 inches) for canines, so it is fine as normal rounding.",
+  "\"Hippos are fast\" is supported by the Kenya Wildlife Service (KWS) advice. Wikipedia says the 30 km/h figure is unconfirmed, and the script rightly gives no number. \"Much faster than Dave\" is a cartoon joke.",
+  "The ending line says a yawning hippo \"isn't sleepy\". The San Diego Zoo source says a hippo \"may yawn\" as a threat display, so the wording is slightly absolute but acceptable. Optional softer wording: \"So when a hippo yawns at you, it may be telling you to leave.\"",
+  "The last line is a complete sentence and the story has a clear ending.",
+  "The posts carry safety reminders and do not promise anything the video does not show."
  ]
 }

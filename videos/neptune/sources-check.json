@@ -1,12 +1,10 @@
 {
- "checked": "2026-12-31",
- "sources": "641d389f40f5e6d4",
+ "checked": "2027-01-02",
+ "sources": "bded4e7828707020",
  "results": {
   "wind": "found",
-  "sonic": "found",
   "cold": "found",
-  "gems": "found",
-  "size": "found",
-  "year": "found"
+  "solid": "found",
+  "plane": "found"
  }
 }

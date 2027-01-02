@@ -1,0 +1,28 @@
+{
+ "words": "2ba2e3d7f1127a71",
+ "pass": true,
+ "checked": "2027-01-02",
+ "problems": [],
+ "about": "Why Pluto is not called a planet any more, and then Dave hugs it and gets stuck.",
+ "learned": "Pluto isn't a planet because it shares its path with other ice rocks.",
+ "topics": 1,
+ "confusing": [
+  {
+   "line": "Pluto is very cold. Now Dave is stuck to it.",
+   "why": "Stuck how? Link between cold and stuck is not explained"
+  },
+  {
+   "line": "Now it's called a dwarf planet.",
+   "why": "Not said what a dwarf planet is"
+  },
+  {
+   "line": "A planet must have its path around the Sun all to itself.",
+   "why": "'Path' and 'all to itself' is a bit abstract on first hearing"
+  }
+ ],
+ "easy": 8,
+ "same": {
+  "same": true,
+  "why": "Viewer correctly states Pluto shares its path with other ice rocks, so it isn't a planet."
+ }
+}

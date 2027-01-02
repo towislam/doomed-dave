@@ -1,36 +1,76 @@
 {
- "title": "Why Is This Lifeguard Wearing Tights?",
+ "title": "Can Tights Save You From a Deadly Jellyfish?",
  "format": "short",
- "tempo": 1.42,
- "topic": "swimming next to a box jellyfish",
+ "tempo": 1.12,
+ "topic": "wearing tights against a box jellyfish",
  "accent": "#FFE14D",
- "music": { "seed": 907, "bpm": 120, "root": 47, "mood": "silly" },
- "screen": ["Dave swimming in a see-through shower cap, next to a box jellyfish", "the eye clusters of the jellyfish", "a big lifeguard in tights", "a beach ball", "Dave wearing tights pulled up to his chin", "a sea turtle eating a jellyfish", "a plastic bag floating next to a jellyfish", "the label Dave vs Nature, part 7"],
- "daveSurvives": true,
- "loop": {
-  "stakes": "Dave only wants his beach ball back, and he has about forty seconds",
-  "question": "Why is the big lifeguard wearing tights?",
-  "headFake": "The tights and the turtle save Dave, but to a turtle his see-through shower cap looks just like a jellyfish",
-  "nextHook": "Dave paddles away slowly because jellyfish drift, and at once this one starts to swim"
+ "music": {
+  "seed": 907,
+  "bpm": 100,
+  "root": 47,
+  "mood": "silly"
  },
- "clock": [
-  { "line": "ask", "on": "forty", "v": 40, "rate": 1 },
-  { "line": "swim", "on": "swims", "v": 12, "hit": true, "rate": 0.8 },
-  { "line": "safe", "on": "safe", "v": 40, "gain": true, "label": "SAFE!", "rate": 0.5 },
-  { "line": "cap", "on": "cap", "v": 3, "hit": true, "rate": 0.3 }
- ],
+ "screen": [],
+ "clear": {
+  "idea": "whether thin tights can protect you from a deadly jellyfish sting, and why",
+  "answer": "Yes, tights help, because the jellyfish's stingers do not reach your skin"
+ },
+ "clock": [],
  "lines": [
-  { "id": "hook", "say": "Something with *twenty-four* eyes is right next to you in the sea. And you can *hardly* see it.", "claims": ["eyes", "clear"] },
-  { "id": "want", "say": "Dave only wants his *beach ball* back.", "claims": [] },
-  { "id": "ask", "say": "We'd guess he has *forty* seconds. And why is that lifeguard wearing *tights*?", "claims": [], "estimate": true },
-  { "id": "what", "say": "It's a *box jellyfish*. It's almost see-through, and its tentacles can be *three* metres long.", "claims": ["clear", "long"] },
-  { "id": "drift", "say": "But most jellyfish just *drift*. So Dave paddles off, nice and *slowly*.", "claims": ["drift"] },
-  { "id": "swim", "say": "This one *swims*. At up to about *seven* kilometres an hour.", "claims": ["fast"] },
-  { "id": "tights", "say": "So the lifeguard throws him the *tights*! Even something that thin can help stop the *stings*.", "claims": ["tights"] },
-  { "id": "safe", "say": "Dave pulls them *all* the way up. He's *safe*!", "claims": [], "joke": true },
-  { "id": "turtle", "say": "Then a *turtle* turns up. Some turtles *eat* box jellyfish. *Gulp*.", "claims": ["turtle"] },
-  { "id": "bag", "say": "But turtles can also mistake a floating *plastic bag* for a jellyfish.", "claims": ["bag"], "pause": 0.3 },
-  { "id": "cap", "say": "Dave. Take off the *shower cap*.", "claims": [] },
-  { "id": "follow", "say": "Follow Dave. Somebody has to bring his *towel*.", "claims": [] }
+  {
+   "id": "hook",
+   "say": "Can a pair of *tights* save you from a deadly *jellyfish*?",
+   "claims": []
+  },
+  {
+   "id": "this",
+   "say": "Some *box* jellyfish can *kill* you with one sting.",
+   "claims": [
+    "fatal"
+   ]
+  },
+  {
+   "id": "arms",
+   "say": "Their long arms are covered in tiny *needles*. They shoot *poison* into your skin.",
+   "claims": [
+    "needle"
+   ]
+  },
+  {
+   "id": "idea",
+   "say": "So Dave covers his skin. With his grandma's *tights*.",
+   "claims": []
+  },
+  {
+   "id": "laugh",
+   "say": "Everybody on the beach *laughs* at him.",
+   "claims": []
+  },
+  {
+   "id": "touch",
+   "say": "Then the jellyfish *touches* his leg. And nothing *happens*!",
+   "claims": [
+    "tights"
+   ]
+  },
+  {
+   "id": "why",
+   "say": "The needles only shoot when they feel *skin*. And tights aren't *skin*!",
+   "claims": [
+    "tights"
+   ]
+  },
+  {
+   "id": "queue",
+   "say": "Now everybody wants *tights*.",
+   "claims": []
+  },
+  {
+   "id": "end",
+   "say": "So yes, tights can *help* to protect you. The jellyfish doesn't know you're *there*.",
+   "claims": [
+    "tights"
+   ]
+  }
  ]
 }

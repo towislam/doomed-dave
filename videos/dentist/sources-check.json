@@ -1,14 +1,9 @@
 {
- "checked": "2027-01-01",
- "sources": "ccd0a50baae7dc61",
+ "checked": "2027-01-02",
+ "sources": "b1e1d345ca22b4d3",
  "results": {
   "necklace": "found",
   "worm": "found",
-  "smoke": "found",
-  "poison": "found",
-  "wriggle": "found",
-  "lute": "found",
-  "band": "found",
-  "grit": "found"
+  "band": "found"
  }
 }
